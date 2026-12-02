@@ -4,6 +4,7 @@ import { GlassesBackgroundSection } from "../components/glasses-background-secti
 import { GlassesCloudSection } from "../components/glasses-cloud-section";
 import { GlassesConnectionSection } from "../components/glasses-connection-section";
 import { GlassesGeminiSection } from "../components/glasses-gemini-section";
+import { GlassesScanSection } from "../components/glasses-scan-section";
 import { GlassesLogSection } from "../components/glasses-log-section";
 import { GlassesTestSection } from "../components/glasses-test-section";
 import { glassesSupported } from "../glasses-native";
@@ -27,6 +28,7 @@ export function GlassesScreen() {
   return (
     <SettingsContent>
       <GlassesConnectionSection glasses={glasses} />
+      <GlassesScanSection glasses={glasses} />
       <GlassesGeminiSection glasses={glasses} />
       <GlassesCloudSection glasses={glasses} />
       <GlassesBackgroundSection glasses={glasses} />
