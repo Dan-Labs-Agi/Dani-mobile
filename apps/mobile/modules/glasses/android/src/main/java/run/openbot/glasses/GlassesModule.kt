@@ -215,33 +215,6 @@ class GlassesModule : Module(), GlassesService.Ui {
     )
   }
 
-  // ---------------- GlassesService.Ui, called on the main thread ----------------
-
-  override fun onLog(line: String) {
-    sendEvent("onLog", mapOf("line" to line))
-  }
-
-  override fun onStateChanged() {
-    sendEvent("onState", snapshot())
-  }
-
-  /** The glasses report the loudness of the microphone, quiet at about 200 and speech above 2,000. */
-  override fun onLevel(level: Int) {
-    val percent = if (level <= 100) 0 else ((Math.log10(level / 100.0) / 2.3) * 100).toInt().coerceIn(0, 100)
-    sendEvent("onLevel", mapOf("level" to percent))
-  }
-}
-
-private fun org.json.JSONObject.toCloudApps(): Map<String, Any> {
-  val apps = optJSONArray("apps")
-  return mapOf(
-    "error" to optString("error"),
-    "apps" to (0 until (apps?.length() ?: 0)).map {
-      val app = apps!!.getJSONObject(it)
-      mapOf("toolkit" to app.optString("toolkit"), "connected" to app.optBoolean("connected"))
-    },
-  )
-
   private fun scanNearby(seconds: Int, promise: Promise) {
     val granted = context.checkSelfPermission(Manifest.permission.BLUETOOTH_SCAN) == PackageManager.PERMISSION_GRANTED
     if (!granted) return promise.reject("E_PERMISSION", "Nearby devices permission is missing", null)
@@ -275,4 +248,31 @@ private fun org.json.JSONObject.toCloudApps(): Map<String, Any> {
       promise.resolve(found.values.toList())
     }, seconds * 1000L)
   }
+
+  // ---------------- GlassesService.Ui, called on the main thread ----------------
+
+  override fun onLog(line: String) {
+    sendEvent("onLog", mapOf("line" to line))
+  }
+
+  override fun onStateChanged() {
+    sendEvent("onState", snapshot())
+  }
+
+  /** The glasses report the loudness of the microphone, quiet at about 200 and speech above 2,000. */
+  override fun onLevel(level: Int) {
+    val percent = if (level <= 100) 0 else ((Math.log10(level / 100.0) / 2.3) * 100).toInt().coerceIn(0, 100)
+    sendEvent("onLevel", mapOf("level" to percent))
+  }
+}
+
+private fun org.json.JSONObject.toCloudApps(): Map<String, Any> {
+  val apps = optJSONArray("apps")
+  return mapOf(
+    "error" to optString("error"),
+    "apps" to (0 until (apps?.length() ?: 0)).map {
+      val app = apps!!.getJSONObject(it)
+      mapOf("toolkit" to app.optString("toolkit"), "connected" to app.optBoolean("connected"))
+    },
+  )
 }
