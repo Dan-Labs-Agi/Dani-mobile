@@ -91,17 +91,20 @@ jobs:
       # A test APK for phones people hold today: skip the x86 emulator ABIs.
       - name: Build the x86_64 ABI only
         working-directory: apps/mobile/android
-        run: echo 'reactNativeArchitectures=x86_64' >> gradle.properties
+        run: |
+          sed -i '/^reactNativeArchitectures=/d' gradle.properties
+          echo 'reactNativeArchitectures=x86_64' >> gradle.properties
 
       - name: Assemble the release APK
         working-directory: apps/mobile/android
         shell: bash
         run: |
           set -o pipefail
-          ./gradlew assembleRelease --no-daemon --max-workers=1 --console=plain 2>&1 | tee "$RUNNER_TEMP/gradle.log"
+          ./gradlew assembleRelease -PreactNativeArchitectures=x86_64 --no-daemon --max-workers=1 --console=plain 2>&1 | tee "$RUNNER_TEMP/gradle.log"
           APK_PATH="$RUNNER_TEMP/dani-dex.apk"
           cp app/build/outputs/apk/release/app-release.apk "$APK_PATH"
           ls -la "$APK_PATH"
+          unzip -l "$APK_PATH" | grep 'lib/x86_64/libreactnative.so'
 
       - name: Save the Gradle log on failure
         if: failure()

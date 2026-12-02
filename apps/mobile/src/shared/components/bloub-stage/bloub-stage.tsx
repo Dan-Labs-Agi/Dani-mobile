@@ -16,6 +16,7 @@ import { type EdgeInsets, useSafeAreaInsets } from "react-native-safe-area-conte
 import { useReducedMotion } from "@/shared/lib/motion";
 import { isAndroid } from "@/shared/lib/platform";
 import { SPLASH_EASE_IN_OUT, SPLASH_EASE_OUT } from "@/shared/lib/splash-motion";
+import { BloubCrown, CROWN_HEIGHT, CROWN_WIDTH } from "./bloub-crown";
 import { BloubEyes, EYES_HEIGHT, EYES_WIDTH } from "./bloub-eyes";
 import { BLOUB_MOVE, BLOUB_MOVE_MS, BLOUB_RADIUS, bloubEyesFrame, bloubGradient, useBloubColors } from "./bloub-look";
 import { useBloubStage } from "./bloub-stage-context";
@@ -27,6 +28,9 @@ const VEIL = { duration: 360, easing: SPLASH_EASE_OUT };
 const STATUS_GAP = 32;
 const JELLY_STRETCH = 16;
 const ANDROID_SPLASH_EYES_SCALE = 0.78;
+/** Chief's face is small and calm: the eyes and crown are this share of the old full-size eyes. */
+const CHIEF_SCALE = 0.62;
+const CROWN_GAP = 6;
 
 function StageCaption({
   request,
@@ -235,7 +239,7 @@ export function BloubStage({ nativeSplashHidden, onLayout }: { nativeSplashHidde
       opacity: frame.opacity,
       transform: [
         { translateY: frame.center + raise.get() - EYES_HEIGHT / 2 },
-        { scale: frame.scale * moodScale.get() * splashScale.get() },
+        { scale: frame.scale * moodScale.get() * splashScale.get() * CHIEF_SCALE },
       ],
     };
   });
@@ -297,6 +301,12 @@ export function BloubStage({ nativeSplashHidden, onLayout }: { nativeSplashHidde
             gazeY={gazeY}
             eyeColor={eyeColor}
           />
+          <View
+            pointerEvents="none"
+            style={{ position: "absolute", top: -(CROWN_HEIGHT + CROWN_GAP), left: (EYES_WIDTH - CROWN_WIDTH) / 2 }}
+          >
+            <BloubCrown />
+          </View>
         </Animated.View>
       </View>
       {request ? (
