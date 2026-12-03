@@ -58,6 +58,22 @@ type PlushTransition = "pop" | "cut";
 
 const CHIEF_ART = require("../../../../assets/chief/dani-chief.webp");
 
+// The six original Dani Dex characters for every agent that is not Chief. The same agent always gets the same one.
+const CHARACTER_ART = [
+  require("../../../../assets/characters/bow.webp"),
+  require("../../../../assets/characters/cap.webp"),
+  require("../../../../assets/characters/shades.webp"),
+  require("../../../../assets/characters/sprout.webp"),
+  require("../../../../assets/characters/sweep.webp"),
+  require("../../../../assets/characters/tuft.webp"),
+];
+
+function characterArt(seed: string) {
+  let hash = 0;
+  for (const char of seed) hash = (hash * 31 + char.charCodeAt(0)) >>> 0;
+  return CHARACTER_ART[hash % CHARACTER_ART.length];
+}
+
 export function BloubAvatar({
   activityMood,
   ...props
@@ -142,16 +158,11 @@ export const BloubAvatarPreview = memo(function BloubAvatarPreview(
           accessibilityLabel="Chief"
         />
       ) : (
-        <PlushAvatar
-          seed={props.seed}
-          hue={props.hue}
-          color={props.color ?? null}
-          size={size}
-          mood={props.mood}
-          animateIdle={props.animateIdle}
-          paused={props.paused}
-          disconnected={props.disconnected}
-          transition={props.transition}
+        <Image
+          source={characterArt(props.seed)}
+          contentFit="contain"
+          style={{ width: size, height: size, opacity: props.disconnected ? 0.5 : 1 }}
+          accessibilityLabel="Agent"
         />
       )}
     </AgentPhoto>
