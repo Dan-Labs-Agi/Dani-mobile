@@ -4,6 +4,7 @@ name: Android APK direct
 on:
   push:
     branches:
+      - main
       - feat/direct-apk
   workflow_dispatch:
 
@@ -119,3 +120,15 @@ jobs:
           path: ${{ runner.temp }}/dani-dex.apk
           if-no-files-found: error
           retention-days: 7
+
+      # One permanent link that always serves the newest green build from main.
+      - name: Publish to the stable download link
+        if: github.ref == 'refs/heads/main'
+        working-directory: apps/mobile
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: |
+          printf '{"sha":"%s","run":"%s","built":"%s"}\n' "$GITHUB_SHA" "$GITHUB_RUN_ID" "$(date -u +%FT%TZ)" > "$RUNNER_TEMP/latest.json"
+          bunx wrangler@4 r2 object put dani-dex-releases/android/dani-dex.apk --file "$RUNNER_TEMP/dani-dex.apk" --content-type application/vnd.android.package-archive --remote
+          bunx wrangler@4 r2 object put dani-dex-releases/android/latest.json --file "$RUNNER_TEMP/latest.json" --content-type application/json --remote
