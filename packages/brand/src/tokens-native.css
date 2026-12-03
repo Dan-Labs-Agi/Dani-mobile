@@ -46,7 +46,7 @@
     --openbot-bg-grouped: #f2f2f2;
     --openbot-text-grouped-secondary: #69696e;
     --openbot-border-grouped: #dddddf;
-    --openbot-radius-grouped: 16px;
+    --openbot-radius-grouped: 20px;
     --openbot-bg-chrome-glass: rgba(250, 250, 252, 0.94);
     --openbot-border-chrome-glass: rgba(20, 20, 20, 0.1);
     --openbot-file-blue: #1f6fd1;
@@ -116,7 +116,7 @@
     --openbot-bg-grouped: #16161a;
     --openbot-text-grouped-secondary: #96969b;
     --openbot-border-grouped: #232329;
-    --openbot-radius-grouped: 16px;
+    --openbot-radius-grouped: 20px;
     --openbot-bg-chrome-glass: rgba(38, 38, 40, 0.96);
     --openbot-border-chrome-glass: rgba(255, 255, 255, 0.08);
     --openbot-file-blue: #74b9ff;
