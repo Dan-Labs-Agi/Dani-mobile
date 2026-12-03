@@ -15,7 +15,6 @@ import { supportLog } from "@/features/support/model/support-log";
 import { clearSupportLog, phoneFeedback, supportLogFileText } from "@/features/support/model/support-log-capture";
 import { useText } from "@/shared/lib/text";
 
-
 export function SupportSettingsScreen() {
   const { t } = useText();
   const entries = useSyncExternalStore(supportLog.subscribe, supportLog.entries);
