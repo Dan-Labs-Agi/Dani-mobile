@@ -319,6 +319,13 @@ const styles = StyleSheet.create({
     borderCurve: "continuous",
   },
   glow: { position: "absolute", left: 0, right: 0, top: 0 },
-  eyes: { position: "absolute", top: 0, width: EYES_WIDTH, height: EYES_HEIGHT, alignItems: "center", justifyContent: "center" },
+  eyes: {
+    position: "absolute",
+    top: 0,
+    width: EYES_WIDTH,
+    height: EYES_HEIGHT,
+    alignItems: "center",
+    justifyContent: "center",
+  },
   chief: { width: 240, height: 270 },
 });

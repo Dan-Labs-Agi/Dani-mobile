@@ -92,7 +92,11 @@ function LiveBloubAvatar({
     (workspace) => !workspace.servers.some((server) => server.id === serverId && showsOnline(server)),
   );
   const chief = useMobileWorkspaceSelector(
-    (workspace) => workspace.agents.find((agent) => agent.id === agentId)?.name.trim().toLowerCase() === "chief",
+    (workspace) =>
+      workspace.agents
+        .find((agent) => agent.id === agentId)
+        ?.name.trim()
+        .toLowerCase() === "chief",
   );
   return (
     <BloubAvatarPreview
@@ -138,17 +142,17 @@ export const BloubAvatarPreview = memo(function BloubAvatarPreview(
           accessibilityLabel="Chief"
         />
       ) : (
-      <PlushAvatar
-        seed={props.seed}
-        hue={props.hue}
-        color={props.color ?? null}
-        size={size}
-        mood={props.mood}
-        animateIdle={props.animateIdle}
-        paused={props.paused}
-        disconnected={props.disconnected}
-        transition={props.transition}
-      />
+        <PlushAvatar
+          seed={props.seed}
+          hue={props.hue}
+          color={props.color ?? null}
+          size={size}
+          mood={props.mood}
+          animateIdle={props.animateIdle}
+          paused={props.paused}
+          disconnected={props.disconnected}
+          transition={props.transition}
+        />
       )}
     </AgentPhoto>
   );
