@@ -1,12 +1,13 @@
-import { isNewerMobileVersion } from "@openbot/contracts/mobile-features";
 import { useEffect, useState } from "react";
 import { AppState } from "react-native";
-import { currentAppVersion } from "@/shared/lib/mobile-features";
 import { isAndroid } from "@/shared/lib/platform";
 
 /** Where the Android build publishes itself. The file is replaced in place on every build. */
 export const DIRECT_UPDATE_URL = "https://dl.dani.danlab.dev/android/latest.json";
-export const DIRECT_APK_URL = "https://dl.dani.danlab.dev/android/dani-dex-new.apk";
+export const DIRECT_APK_URL = "https://dl.dani.danlab.dev/android/dani-dex.apk";
+
+/** The commit this build was made from. CI sets it. Local and dev builds have none and never prompt. */
+export const BUILD_SHA = process.env.EXPO_PUBLIC_BUILD_SHA ?? "";
 
 const CHECK_TIMEOUT_MS = 10_000;
 const CHECK_INTERVAL_MS = 5 * 60_000;
@@ -19,8 +20,8 @@ async function fetchDirectVersion(): Promise<string | null> {
     if (!response.ok) return null;
     const body: unknown = await response.json();
     if (typeof body !== "object" || body === null) return null;
-    const version = (body as { version?: unknown }).version;
-    return typeof version === "string" ? version : null;
+    const sha = (body as { sha?: unknown }).sha;
+    return typeof sha === "string" && sha.length >= 7 ? sha : null;
   } catch {
     return null;
   } finally {
@@ -28,7 +29,7 @@ async function fetchDirectVersion(): Promise<string | null> {
   }
 }
 
-/** The newest version of the directly installed Android app, or null when none is newer. */
+/** The short commit of a newer directly installed Android build, or null when this build is the newest. */
 export function useDirectLatestVersion(): string | null {
   const [latest, setLatest] = useState<string | null>(null);
   useEffect(() => {
@@ -38,8 +39,7 @@ export function useDirectLatestVersion(): string | null {
       if (Date.now() - last < CHECK_INTERVAL_MS) return;
       last = Date.now();
       void fetchDirectVersion().then((version) => {
-        const current = currentAppVersion();
-        setLatest(version && current && isNewerMobileVersion(version, current) ? version : null);
+        setLatest(version && BUILD_SHA && version !== BUILD_SHA ? version.slice(0, 7) : null);
       });
     };
     check();
