@@ -97,6 +97,8 @@ jobs:
       - name: Assemble the release APK
         working-directory: apps/mobile/android
         shell: bash
+        env:
+          EXPO_PUBLIC_BUILD_SHA: ${{ github.sha }}
         run: |
           set -o pipefail
           ./gradlew assembleRelease --no-daemon --max-workers=1 --console=plain 2>&1 | tee "$RUNNER_TEMP/gradle.log"
