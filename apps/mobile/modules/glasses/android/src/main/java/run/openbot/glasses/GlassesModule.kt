@@ -1,6 +1,14 @@
 package run.openbot.glasses
 
 import android.Manifest
+import android.bluetooth.BluetoothManager
+import android.bluetooth.le.ScanCallback
+import android.bluetooth.le.ScanResult
+import android.bluetooth.le.ScanSettings
+import android.os.Handler
+import android.os.Looper
+import android.os.ParcelUuid
+import expo.modules.kotlin.Promise
 import android.content.ComponentName
 import android.content.Context
 import android.content.Intent
@@ -76,6 +84,15 @@ class GlassesModule : Module(), GlassesService.Ui {
     AsyncFunction("detach") { detach() }.runOnQueue(Queues.MAIN)
 
     AsyncFunction("getState") { snapshot() }
+
+    /**
+     * Lists the glasses that advertise nearby for a few seconds. It only reports what Bluetooth
+     * really heard: Dani glasses (service id or Dani- name), Dan glasses (DAN- name or service id).
+     * Nothing is made up. Needs the Nearby devices permission.
+     */
+    AsyncFunction("scanNearby") { seconds: Int, promise: Promise ->
+      scanNearby(seconds.coerceIn(3, 20), promise)
+    }
 
     AsyncFunction("getLog") { service?.logText().orEmpty() }
 
@@ -196,6 +213,40 @@ class GlassesModule : Module(), GlassesService.Ui {
       "permissionsGranted" to hasPermissions(),
       "ignoringBattery" to ignoringBattery(),
     )
+  }
+
+  private fun scanNearby(seconds: Int, promise: Promise) {
+    val granted = context.checkSelfPermission(Manifest.permission.BLUETOOTH_SCAN) == PackageManager.PERMISSION_GRANTED
+    if (!granted) return promise.reject("E_PERMISSION", "Nearby devices permission is missing", null)
+    val adapter = (context.getSystemService(Context.BLUETOOTH_SERVICE) as BluetoothManager).adapter
+    if (adapter == null) return promise.reject("E_NO_BLUETOOTH", "This phone has no Bluetooth", null)
+    if (!adapter.isEnabled) return promise.reject("E_BLUETOOTH_OFF", "Bluetooth is off", null)
+    val scanner = adapter.bluetoothLeScanner ?: return promise.reject("E_BLUETOOTH_OFF", "Bluetooth is off", null)
+    val danDani = ParcelUuid.fromString("7b9a0001-3c2e-4f6a-8d1b-2e5f6a7b8c9d")
+    val danLabs = ParcelUuid.fromString("d4a10001-6c3b-4a5e-9e0b-0a7a5e5d0001")
+    val found = LinkedHashMap<String, Map<String, Any>>()
+    val callback = object : ScanCallback() {
+      override fun onScanResult(callbackType: Int, result: ScanResult) {
+        val record = result.scanRecord
+        val name = record?.deviceName ?: ""
+        val uuids = record?.serviceUuids.orEmpty()
+        val kind = when {
+          uuids.contains(danDani) || name.startsWith("Dani-", ignoreCase = true) -> "dani"
+          uuids.contains(danLabs) || name.startsWith("DAN-", ignoreCase = true) -> "dan"
+          else -> return
+        }
+        found[result.device.address] = mapOf("name" to name, "address" to result.device.address, "rssi" to result.rssi, "kind" to kind)
+      }
+    }
+    try {
+      scanner.startScan(null, ScanSettings.Builder().setScanMode(ScanSettings.SCAN_MODE_LOW_LATENCY).build(), callback)
+    } catch (error: SecurityException) {
+      return promise.reject("E_PERMISSION", "Bluetooth scan blocked", error)
+    }
+    Handler(Looper.getMainLooper()).postDelayed({
+      runCatching { scanner.stopScan(callback) }
+      promise.resolve(found.values.toList())
+    }, seconds * 1000L)
   }
 
   // ---------------- GlassesService.Ui, called on the main thread ----------------

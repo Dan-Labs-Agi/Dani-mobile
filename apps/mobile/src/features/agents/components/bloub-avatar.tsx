@@ -56,6 +56,8 @@ interface BloubAvatarProps extends AgentPhotoProps {
 
 type PlushTransition = "pop" | "cut";
 
+const CHIEF_ART = require("../../../../assets/chief/dani-chief.webp");
+
 export function BloubAvatar({
   activityMood,
   ...props
@@ -89,8 +91,16 @@ function LiveBloubAvatar({
   const disconnected = useMobileWorkspaceSelector(
     (workspace) => !workspace.servers.some((server) => server.id === serverId && showsOnline(server)),
   );
+  const chief = useMobileWorkspaceSelector(
+    (workspace) =>
+      workspace.agents
+        .find((agent) => agent.id === agentId)
+        ?.name.trim()
+        .toLowerCase() === "chief",
+  );
   return (
     <BloubAvatarPreview
+      chief={chief}
       agentId={agentId}
       serverId={serverId}
       avatarUrl={avatarUrl}
@@ -108,6 +118,7 @@ function LiveBloubAvatar({
 }
 
 interface AvatarPreviewOptions {
+  chief?: boolean;
   disconnected?: boolean;
   mood?: AvatarMood;
   transition?: PlushTransition;
@@ -123,17 +134,26 @@ export const BloubAvatarPreview = memo(function BloubAvatarPreview(
       size={size}
       rings={props.rings ? !props.disconnected && avatarMoodPresentation(props.mood ?? "idle").rings : undefined}
     >
-      <PlushAvatar
-        seed={props.seed}
-        hue={props.hue}
-        color={props.color ?? null}
-        size={size}
-        mood={props.mood}
-        animateIdle={props.animateIdle}
-        paused={props.paused}
-        disconnected={props.disconnected}
-        transition={props.transition}
-      />
+      {props.chief ? (
+        <Image
+          source={CHIEF_ART}
+          contentFit="contain"
+          style={{ width: size, height: size, opacity: props.disconnected ? 0.5 : 1 }}
+          accessibilityLabel="Chief"
+        />
+      ) : (
+        <PlushAvatar
+          seed={props.seed}
+          hue={props.hue}
+          color={props.color ?? null}
+          size={size}
+          mood={props.mood}
+          animateIdle={props.animateIdle}
+          paused={props.paused}
+          disconnected={props.disconnected}
+          transition={props.transition}
+        />
+      )}
     </AgentPhoto>
   );
 });

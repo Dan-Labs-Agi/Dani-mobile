@@ -42,6 +42,15 @@ export interface CloudApps {
   apps: { toolkit: string; connected: boolean }[];
 }
 
+/** What the phone heard while scanning. Only real advertisements: nothing is listed that was not seen. */
+export interface NearbyGlasses {
+  name: string;
+  address: string;
+  rssi: number;
+  /** dani: glasses on the first protocol. dan: the newer prototype, untested. */
+  kind: "dani" | "dan";
+}
+
 // A type literal, not an interface: the event map of `NativeModule` needs an index signature.
 type GlassesEvents = {
   onState: (state: GlassesState) => void;
@@ -54,6 +63,8 @@ declare class GlassesModule extends NativeModule<GlassesEvents> {
   attach(): Promise<void>;
   detach(): Promise<void>;
   getState(): Promise<GlassesState>;
+  /** Rejects with E_BLUETOOTH_OFF, E_NO_BLUETOOTH or E_PERMISSION. */
+  scanNearby(seconds: number): Promise<NearbyGlasses[]>;
   getLog(): Promise<string>;
   connect(): Promise<void>;
   disconnect(): Promise<void>;
