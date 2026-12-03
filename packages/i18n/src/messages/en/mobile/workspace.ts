@@ -3,9 +3,9 @@ import { defineMessages } from "../../../message";
 export const messages = defineMessages("mobile.workspace", {
   "mobile.workspace.status.notConnected": "Not connected",
   "mobile.workspace.status.online": "Online",
-  "mobile.workspace.status.offline": "Offline",
+  "mobile.workspace.status.offline": "Offline. Open Dani Dex on your computer.",
   "mobile.workspace.status.error": "Connection error",
-  "mobile.workspace.status.reconnecting": "Reconnecting",
+  "mobile.workspace.status.reconnecting": "Reconnecting to your computer",
   "mobile.workspace.status.attempt": "Attempt {attempt}/{limit}",
   "mobile.workspace.status.attemptPrefix": "Attempt ",
   "mobile.workspace.status.retryIn": "Retry in {seconds} seconds",
