@@ -490,7 +490,7 @@ export class RemoteTeamDirectoryClient {
       const publicWebsiteInvite =
         this.#authentication.kind === "browser" &&
         origin === "https://dani.danlab.dev" &&
-        inviteOrigin === "https://api.openbot.run";
+        inviteOrigin === OPENBOT_CONTROL_PLANE_ORIGIN;
       if (inviteOrigin !== origin && !publicWebsiteInvite) {
         return yield* directoryFailure(sourceText("error.remote.inviteOtherService"));
       }
