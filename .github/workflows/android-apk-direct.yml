@@ -132,5 +132,5 @@ jobs:
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
         run: |
           printf '{"sha":"%s","run":"%s","built":"%s"}\n' "$GITHUB_SHA" "$GITHUB_RUN_ID" "$(date -u +%FT%TZ)" > "$RUNNER_TEMP/latest.json"
-          bunx wrangler@4 r2 object put dani-dex-releases/android/dani-dex.apk --file "$RUNNER_TEMP/dani-dex.apk" --content-type application/vnd.android.package-archive --remote
-          bunx wrangler@4 r2 object put dani-dex-releases/android/latest.json --file "$RUNNER_TEMP/latest.json" --content-type application/json --remote
+          bunx wrangler@4 r2 object put dani-dex-releases/android/dani-dex.apk --file "$RUNNER_TEMP/dani-dex.apk" --content-type application/vnd.android.package-archive --cache-control "no-cache, max-age=0" --remote
+          bunx wrangler@4 r2 object put dani-dex-releases/android/latest.json --file "$RUNNER_TEMP/latest.json" --content-type application/json --cache-control "no-cache, max-age=0" --remote

@@ -7,7 +7,7 @@
 <p align="center">Your agents, anywhere. Connect to Dani Dex on your computer and follow your agents from your phone.</p>
 
 <p align="center">
-  <a href="https://github.com/Dan-Labs-Agi/Dani-mobile/releases/download/preview-v2-5/dani-dex-v2.apk"><b>Download the APK</b></a>
+  <a href="https://dl.dani.danlab.dev/android/dani-dex.apk"><b>Download the APK</b></a>
   (arm64, about 134 MB)
 </p>
 
