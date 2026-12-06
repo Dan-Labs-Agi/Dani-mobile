@@ -605,6 +605,8 @@ export const messages = defineMessages("mobile.agent", {
   "mobile.agent.home.chatListWidth": "Chat list width",
   "mobile.agent.home.waiting": "Your computer is offline",
   "mobile.agent.home.waitingBody": "Open Dani Dex on your computer, sign in with the same account as this phone and keep it running. The agent list loads once it connects.",
+  "mobile.agent.home.offlineReason": "Last result: {reason}",
+  "mobile.agent.home.retryConnection": "Retry connection",
   "mobile.agent.home.noAgents": "No agents on this server",
   "mobile.agent.home.noAgentsBody": "Add an agent to start working from your phone.",
   "mobile.agent.home.chatOptions": "Chat options",
