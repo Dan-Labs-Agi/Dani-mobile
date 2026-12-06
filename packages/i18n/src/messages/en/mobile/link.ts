@@ -13,6 +13,7 @@ export const messages = defineMessages("mobile.link", {
   "mobile.link.pairing.accountService":
     "This link connects to the account service at {origin}, not to the Dani Dex account service.",
   "mobile.link.pairing.connect": "Connect",
+  "mobile.link.connectTimedOut": "Connecting took too long. Check that Dani Dex is open on your computer and try again.",
   "mobile.link.plugin.title": "Open plugin page",
   "mobile.link.plugin.description": "View this plugin on the Dani Dex website.",
   "mobile.link.plugin.openFailed": "Could not open the plugin page.",

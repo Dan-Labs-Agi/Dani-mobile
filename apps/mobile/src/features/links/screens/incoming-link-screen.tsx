@@ -17,6 +17,17 @@ import { haptics } from "@/shared/lib/haptics";
 import { useText } from "@/shared/lib/text";
 import { forgetIncomingLink, pendingSignInLinkId, readIncomingLink } from "../model/incoming-links";
 
+const PAIRING_LIMIT_MS = 25_000;
+
+/** A connect that never answers must end with a message, not a button stuck on "Connecting". */
+function withPairingLimit<T>(operation: Promise<T>, timedOut: string): Promise<T> {
+  let timer: ReturnType<typeof setTimeout> | undefined;
+  const limit = new Promise<never>((_resolve, reject) => {
+    timer = setTimeout(() => reject(new Error(timedOut)), PAIRING_LIMIT_MS);
+  });
+  return Promise.race([operation, limit]).finally(() => clearTimeout(timer));
+}
+
 export function IncomingLinkScreen() {
   const { request } = useLocalSearchParams<{ request?: string }>();
   return <IncomingLinkContent key={request ?? "invalid"} request={request} />;
@@ -25,7 +36,7 @@ export function IncomingLinkScreen() {
 function IncomingLinkContent({ request }: { request?: string }) {
   const { t, errorMessage } = useText();
   const insets = useSafeAreaInsets();
-  const { session, connect, signOut } = useMobileSession();
+  const { session, connect } = useMobileSession();
   const [link] = useState(() => readIncomingLink(request));
   const [error, setError] = useState<string | null>(null);
   const [busy, setBusy] = useState(false);
@@ -66,11 +77,11 @@ function IncomingLinkContent({ request }: { request?: string }) {
     setError(null);
     try {
       const url = link.url;
-      if (session) await signOut();
-      const next = await mobileAnalytics.operation(
-        "mobile_pairing_action",
-        { action: "redeem", entry_point: "link" },
-        () => redeemMobileConnectUrl(url),
+      const next = await withPairingLimit(
+        mobileAnalytics.operation("mobile_pairing_action", { action: "redeem", entry_point: "link" }, () =>
+          redeemMobileConnectUrl(url, { replaceSession: Boolean(session) }),
+        ),
+        t("mobile.link.connectTimedOut"),
       );
       connect(next);
       forgetIncomingLink(request);
