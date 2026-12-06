@@ -14,7 +14,7 @@ export type IncomingLink =
   | { kind: "template"; url: string; templateId: string }
   | { kind: "invalid" };
 
-function parseIncomingLink(value: string): IncomingLink {
+export function parseIncomingLink(value: string): IncomingLink {
   if (isInviteLink(value)) return { kind: "invite", url: value };
   try {
     const templateId = parseAgentTemplateUrl(value);

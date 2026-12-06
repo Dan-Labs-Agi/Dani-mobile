@@ -14,6 +14,11 @@ export async function installDirectApk(): Promise<void> {
     const target = new File(Paths.cache, "dani-dex-update.apk");
     if (target.exists) target.delete();
     const apk = await File.downloadFileAsync(`${DIRECT_APK_URL}?t=${Date.now()}`, target);
+    const expected = Number((await fetch(DIRECT_APK_URL, { method: "HEAD" })).headers.get("content-length"));
+    if (expected > 0 && apk.size !== expected) {
+      apk.delete();
+      throw new Error(`The download was incomplete (${apk.size} of ${expected} bytes).`);
+    }
     const contentUri = await getContentUriAsync(apk.uri);
     await IntentLauncher.startActivityAsync("android.intent.action.VIEW", {
       data: contentUri,

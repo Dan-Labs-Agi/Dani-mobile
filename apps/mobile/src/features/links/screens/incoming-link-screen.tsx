@@ -25,7 +25,7 @@ export function IncomingLinkScreen() {
 function IncomingLinkContent({ request }: { request?: string }) {
   const { t, errorMessage } = useText();
   const insets = useSafeAreaInsets();
-  const { session, connect } = useMobileSession();
+  const { session, connect, signOut } = useMobileSession();
   const [link] = useState(() => readIncomingLink(request));
   const [error, setError] = useState<string | null>(null);
   const [busy, setBusy] = useState(false);
@@ -60,12 +60,13 @@ function IncomingLinkContent({ request }: { request?: string }) {
   }
 
   async function pair() {
-    if (link.kind !== "pairing" || session || locked.current) return;
+    if (link.kind !== "pairing" || locked.current) return;
     locked.current = true;
     setBusy(true);
     setError(null);
     try {
       const url = link.url;
+      if (session) await signOut();
       const next = await mobileAnalytics.operation(
         "mobile_pairing_action",
         { action: "redeem", entry_point: "link" },
@@ -114,7 +115,7 @@ function IncomingLinkContent({ request }: { request?: string }) {
     );
   }
 
-  const pairingService = link.kind === "pairing" && !session ? parseMobileConnectUrl(link.url)?.apiUrl : undefined;
+  const pairingService = link.kind === "pairing" ? parseMobileConnectUrl(link.url)?.apiUrl : undefined;
   const accountService = pairingService && pairingService !== OPENBOT_CONTROL_PLANE_ORIGIN ? pairingService : null;
 
   return (
@@ -145,7 +146,7 @@ function IncomingLinkContent({ request }: { request?: string }) {
         </Typography.Paragraph>
       ) : null}
       {error ? <Typography.Paragraph className="text-danger-text">{error}</Typography.Paragraph> : null}
-      {link.kind === "pairing" && !session ? (
+      {link.kind === "pairing" ? (
         <Button isDisabled={busy} onPress={() => void pair()}>
           <Button.Label>{busy ? t("common.connecting") : t("mobile.link.pairing.connect")}</Button.Label>
         </Button>

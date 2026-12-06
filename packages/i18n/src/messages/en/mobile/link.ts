@@ -8,7 +8,7 @@ export const messages = defineMessages("mobile.link", {
   "mobile.link.invite.cancel": "Cancel invitation",
   "mobile.link.pairing.title": "Connect this phone",
   "mobile.link.pairing.alreadySignedIn":
-    "You are already signed in. Sign out in Settings before connecting another account.",
+    "This phone is already signed in. Connecting signs out the current account and signs in with the account on your desktop.",
   "mobile.link.pairing.description": "Continue only if you requested this Mobile Connect link from your desktop.",
   "mobile.link.pairing.accountService":
     "This link connects to the account service at {origin}, not to the Dani Dex account service.",
