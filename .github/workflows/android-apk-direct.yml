@@ -2,10 +2,7 @@ name: Android APK direct
 
 # Builds the Android app as an APK on this runner and saves it as a build artifact. The APK is signed with the debug key: it is for testing, not for Google Play.
 on:
-  push:
-    branches:
-      - main
-      - feat/direct-apk
+  # Manual only: merging a fix must not publish a build. Run this when a release is wanted.
   workflow_dispatch:
 
 permissions:
