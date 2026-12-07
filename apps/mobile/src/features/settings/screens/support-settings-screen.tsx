@@ -5,18 +5,18 @@ import * as Sharing from "expo-sharing";
 import { Typography } from "heroui-native";
 import { useState, useSyncExternalStore } from "react";
 import { Alert, Linking } from "react-native";
+import { currentBuildLabel } from "@/features/app-update/components/direct-update-banner";
+import { checkDirectUpdate, useDirectUpdateState } from "@/features/app-update/model/direct-update";
+import { installDirectApk } from "@/features/app-update/model/install-apk";
 import {
   SettingsContent,
   SettingsNote,
   SettingsRow,
   SettingsSection,
 } from "@/features/settings/components/settings-content";
-import { currentBuildLabel } from "@/features/app-update/components/direct-update-banner";
-import { checkDirectUpdate, useDirectUpdateState } from "@/features/app-update/model/direct-update";
-import { installDirectApk } from "@/features/app-update/model/install-apk";
-import { isAndroid } from "@/shared/lib/platform";
 import { supportLog } from "@/features/support/model/support-log";
 import { clearSupportLog, phoneFeedback, supportLogFileText } from "@/features/support/model/support-log-capture";
+import { isAndroid } from "@/shared/lib/platform";
 import { useText } from "@/shared/lib/text";
 
 export function SupportSettingsScreen() {
