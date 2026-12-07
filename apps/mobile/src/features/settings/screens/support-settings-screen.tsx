@@ -86,7 +86,10 @@ export function SupportSettingsScreen() {
           </SettingsRow>
         </SettingsSection>
       ) : null}
-      <SettingsSection title="Free chat" footer="Works without your computer. Free models may use chats to improve themselves.">
+      <SettingsSection
+        title="Free chat"
+        footer="Works without your computer. Free models may use chats to improve themselves."
+      >
         <SettingsRow onPress={() => router.push("/free-chat")}>
           <Typography.Paragraph>Chat without your computer</Typography.Paragraph>
         </SettingsRow>
