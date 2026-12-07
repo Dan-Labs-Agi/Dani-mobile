@@ -11,17 +11,17 @@ export const messages = {
   "error.mcp.signInFileUnreadable": "O arquivo de login MCP não pode ser lido.",
   "error.mcp.signInFileTooLarge": "O arquivo de login MCP é muito grande.",
   "error.mcp.unsupported": "Este servidor não oferece suporte a servidores MCP.",
-  "error.mcp.signInOnHost": "O login em um servidor MCP só funciona no Dani Dex do computador anfitrião.",
+  "error.mcp.signInOnHost": "O login em um servidor MCP só funciona no dani-dex do computador anfitrião.",
   "error.mcp.signInPageOnServer":
     "Esta página de login abre apenas no servidor. Peça a um proprietário ou administrador do servidor para fazer login.",
   "error.mcp.signInPageOnServerSwitch":
     "Esta página de login abre apenas no servidor. Mude para este servidor e depois escolha Entrar de novo.",
   "error.mcp.signInAppUnsupported":
-    "Este servidor não é compatível com apps de login. Atualize o Dani Dex no computador anfitrião.",
-  "error.mcp.redirectRelayed": "O Dani Dex enviou o login para o servidor. Você pode fechar esta janela.",
+    "Este servidor não é compatível com apps de login. Atualize o dani-dex no computador anfitrião.",
+  "error.mcp.redirectRelayed": "O dani-dex enviou o login para o servidor. Você pode fechar esta janela.",
   "error.mcp.relayEnded": "Este login terminou. Inicie-o novamente.",
   "error.mcp.signInLinkNotReady": "A página de login ainda não está aberta. Tente novamente em instantes.",
   "error.mcp.relayNoState":
-    "A página de login do servidor não protege o endereço de retorno, então o Dani Dex não a abre neste computador.",
+    "A página de login do servidor não protege o endereço de retorno, então o dani-dex não a abre neste computador.",
   "error.mcp.relayAddressInvalid": "Este não é o endereço do fim deste login. Copie o endereço completo do navegador.",
 } as const satisfies PartialTranslation<typeof source>;

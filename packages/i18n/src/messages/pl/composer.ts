@@ -7,15 +7,6 @@ export const messages = {
   "composer.feedbackFix.body":
     "Poprawiasz zgłoszenie #{number}. Wyślij prośbę albo anuluj, aby zostawić zgłoszenie bez zmian.",
   "composer.feedbackFix.cancel": "Anuluj",
-  "composer.browserTab.opened": "{name} otworzył(a) {title} w przeglądarce.",
-  "composer.browserTab.openedMany": {
-    one: "{name} otworzył(a) {count} stronę w przeglądarce.",
-    few: "{name} otworzył(a) {count} strony w przeglądarce.",
-    many: "{name} otworzył(a) {count} stron w przeglądarce.",
-    other: "{name} otworzył(a) {count} strony w przeglądarce.",
-  },
-  "composer.browserTab.open": "Otwórz stronę",
-  "composer.browserTab.hide": "Ukryj",
   "composer.providerWait.offlineTitle": "Brak połączenia z internetem",
   "composer.providerWait.offline": "{provider} nie może odpowiedzieć, dopóki ten komputer nie wróci do sieci.",
   "composer.providerWait.silent": "Czas bez aktualizacji od {provider}: {duration}.",
@@ -78,12 +69,12 @@ export const messages = {
   "composer.voice.transcribing": "Transkrypcja promptu głosowego",
   "composer.voice.start": "Utwórz prompt głosem",
   "composer.voice.blocked":
-    "Dostęp do mikrofonu jest zablokowany. Pozwól Dani Dex używać mikrofonu w ustawieniach systemowych.",
+    "Dostęp do mikrofonu jest zablokowany. Pozwól dani-dex używać mikrofonu w ustawieniach systemowych.",
   "composer.voice.noMicrophone": "Brak dostępnego mikrofonu.",
-  "composer.voice.startFailed": "Dani Dex nie mógł rozpocząć nagrywania głosu.",
+  "composer.voice.startFailed": "dani-dex nie mógł rozpocząć nagrywania głosu.",
   "composer.voice.microphoneUnavailable":
-    "Dani Dex nie mógł otworzyć mikrofonu. Zamknij inne aplikacje, które go używają, sprawdź, czy jest podłączony i dozwolony w ustawieniach systemowych, a potem spróbuj ponownie.",
-  "composer.voice.transcribeFailed": "Dani Dex nie mógł przetranskrybować tego nagrania.",
+    "dani-dex nie mógł otworzyć mikrofonu. Zamknij inne aplikacje, które go używają, sprawdź, czy jest podłączony i dozwolony w ustawieniach systemowych, a potem spróbuj ponownie.",
+  "composer.voice.transcribeFailed": "dani-dex nie mógł przetranskrybować tego nagrania.",
   "composer.reply.toYou": "Odpowiedź na twoją wiadomość",
   "composer.reply.toAgent": "Odpowiedź na wiadomość agenta",
   "composer.reply.attachment": "Załącznik",
@@ -113,9 +104,6 @@ export const messages = {
   "composer.voice.limitSoon": "Nagrywanie zatrzyma się za {seconds} sekund.",
   "composer.voice.limitReached":
     "Nagrywanie zatrzymało się po osiągnięciu limitu 10 minut. Nagrana treść jest w wiadomości.",
-  "composer.voice.languageNotice":
-    "Dyktowanie zna 25 języków europejskich, na przykład angielski. Inne języki wymagają większego modelu ({size}), a tekst pojawia się po zatrzymaniu.",
-  "composer.voice.languageNotice.action": "Mówię w innym języku",
   "composer.send.saveQueued": "Zapisz wiadomość z kolejki",
   "composer.send.voice": "Wyślij wiadomość głosową",
   "composer.send.message": "Wyślij wiadomość",

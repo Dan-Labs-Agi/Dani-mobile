@@ -3,28 +3,28 @@ import type { messages as source } from "../../en/error/provider";
 
 export const messages = {
   "error.provider.mcpConfig":
-    "Dani Dex не удалось зарегистрировать серверы MCP в конфигурации Codex. Проверьте, что файл config.toml Codex корректен и доступен для записи, затем перезапустите Dani Dex.",
+    "dani-dex не удалось зарегистрировать серверы MCP в конфигурации Codex. Проверьте, что файл config.toml Codex корректен и доступен для записи, затем перезапустите dani-dex.",
   "error.provider.computerUseConfig":
-    "Dani Dex не смог зарегистрировать управление компьютером в конфигурации Codex. Убедитесь, что ваш config.toml для Codex корректен и доступен для записи, затем перезапустите Dani Dex. Чтобы продолжить без него, отключите управление компьютером в настройках агента.",
-  "error.provider.codexUnresponsive": "Codex перестал отвечать, поэтому Dani Dex завершил его процесс.",
-  "error.provider.acpUnresponsive": "{provider} не ответил вовремя, поэтому Dani Dex завершил его процесс.",
+    "dani-dex не смог зарегистрировать управление компьютером в конфигурации Codex. Убедитесь, что ваш config.toml для Codex корректен и доступен для записи, затем перезапустите dani-dex. Чтобы продолжить без него, отключите управление компьютером в настройках агента.",
+  "error.provider.codexUnresponsive": "Codex перестал отвечать, поэтому dani-dex завершил его процесс.",
+  "error.provider.acpUnresponsive": "{provider} не ответил вовремя, поэтому dani-dex завершил его процесс.",
   "error.provider.acpSignInLost":
-    "{provider} потерял вход в аккаунт, поэтому Dani Dex завершил его процесс. Отправьте сообщение ещё раз.",
+    "{provider} потерял вход в аккаунт, поэтому dani-dex завершил его процесс. Отправьте сообщение ещё раз.",
   "error.provider.acpRefusedUntilRestart":
-    "{provider} отклонил сообщение, поэтому Dani Dex завершил его процесс. Отправьте сообщение ещё раз.",
+    "{provider} отклонил сообщение, поэтому dani-dex завершил его процесс. Отправьте сообщение ещё раз.",
   "error.provider.acpServerLost": "{provider} потерял соединение. Отправьте сообщение ещё раз.",
-  "error.provider.acpServerLostEnded": "{provider} потерял соединение, поэтому Dani Dex завершил его процесс.",
+  "error.provider.acpServerLostEnded": "{provider} потерял соединение, поэтому dani-dex завершил его процесс.",
   "error.provider.acpSettingsTimedOut": "{provider} не ответил вовремя. Повторите попытку чуть позже.",
   "error.provider.acpPlanUsedUp":
     "{provider} сообщает, что лимит вашего тарифа исчерпан. Выберите другую модель или перейдите на более высокий тариф {provider}.",
   "error.provider.acpMcpNotLoaded":
-    "{provider} не загрузил инструменты Dani Dex, поэтому этот агент не может ими пользоваться и связываться с коллегами. Политика команды {provider} может блокировать локальные MCP-серверы. Попросите администратора команды разрешить их и повторите попытку.",
+    "{provider} не загрузил инструменты dani-dex, поэтому этот агент не может ими пользоваться и связываться с коллегами. Политика команды {provider} может блокировать локальные MCP-серверы. Попросите администратора команды разрешить их и повторите попытку.",
   "error.provider.acpToolsNotLoaded":
-    "{provider} выполнил это сообщение без инструментов Dani Dex, поэтому агент не смог связаться с коллегами, воспользоваться браузером или прикрепить файлы. Повторите попытку.",
+    "{provider} выполнил это сообщение без инструментов dani-dex, поэтому агент не смог связаться с коллегами, воспользоваться браузером или прикрепить файлы. Повторите попытку.",
   "error.provider.acpOwnMcpServerFailed":
-    "{provider} не удалось запустить MCP-сервер {name}, поэтому ответ остановлен. Этот сервер находится в ваших собственных настройках {provider}, а не в Dani Dex. Удалите или исправьте его там, затем начните новый чат.",
+    "{provider} не удалось запустить MCP-сервер {name}, поэтому ответ остановлен. Этот сервер находится в ваших собственных настройках {provider}, а не в dani-dex. Удалите или исправьте его там, затем начните новый чат.",
   "error.provider.endpointsReadOnly":
-    "Сохранённые эндпоинты записаны более новой версией Dani Dex, либо файл не читается. Чтобы изменить их, обновите Dani Dex.",
+    "Сохранённые эндпоинты записаны более новой версией dani-dex, либо файл не читается. Чтобы изменить их, обновите dani-dex.",
   "error.provider.endpointNoSecureStorage":
     "На этом компьютере нет защищённого хранилища, поэтому API-ключ или заголовок сохранить нельзя. Удалите их или используйте эндпоинт без учётных данных.",
   "error.provider.endpointDuplicate":
@@ -35,14 +35,14 @@ export const messages = {
   "error.provider.endpointSecretUnreadable":
     "Этот компьютер не может прочитать сохранённые API-ключ и заголовки. Введите их заново, чтобы ничего не потерять.",
   "error.provider.discoveryTimeout": "{host} не ответил вовремя.",
-  "error.provider.discoveryUnreachable": "Dani Dex не смог подключиться к {host}.",
+  "error.provider.discoveryUnreachable": "dani-dex не смог подключиться к {host}.",
   "error.provider.discoveryRedirect": "{host} прислал перенаправление. Введите конечный адрес сервера.",
   "error.provider.discoveryRefused": "{host} отклонил запрос. Проверьте API-ключ и заголовки.",
   "error.provider.discoveryHttp": "{host} ответил с HTTP {status}.",
   "error.provider.discoveryTooLarge": "Список моделей от {host} слишком большой.",
   "error.provider.discoveryInvalid": "{host} не прислал список моделей, совместимый с OpenAI.",
   "error.provider.detectionSettingsReadOnly":
-    "Настройки обнаружения записаны более новой версией Dani Dex, либо файл не читается. Чтобы изменить их, обновите Dani Dex.",
+    "Настройки обнаружения записаны более новой версией dani-dex, либо файл не читается. Чтобы изменить их, обновите dani-dex.",
   "error.provider.detectionEntryInvalid":
     "Адрес должен быть URL http:// или https:// без пароля, а папка — абсолютным путём.",
   "error.provider.detectionEntriesTooMany": "Слишком много адресов или папок.",
@@ -50,7 +50,7 @@ export const messages = {
   "error.provider.credentialFileTooLarge": "Файл учётных данных провайдера слишком большой.",
   "error.provider.environmentNameInvalid":
     "{name} — недопустимое имя переменной. Используйте буквы, цифры и _ и не начинайте с цифры.",
-  "error.provider.environmentNameReserved": "Dani Dex задаёт {name} для этого провайдера. Удалите эту переменную.",
+  "error.provider.environmentNameReserved": "dani-dex задаёт {name} для этого провайдера. Удалите эту переменную.",
   "error.provider.environmentNameDuplicate": "{name} встречается в списке больше одного раза.",
   "error.provider.environmentValueTooLong": "Значение {name} слишком длинное.",
   "error.provider.environmentTooMany": "У провайдера может быть не больше {limit} переменных.",
@@ -69,15 +69,6 @@ export const messages = {
   "error.provider.opencodePackageMismatch": "Пакет OpenCode не соответствует каталогу сред выполнения.",
   "error.provider.opencodeChecksum": "Контрольная сумма среды выполнения OpenCode не совпадает.",
   "error.provider.opencodeLicenseChecksum": "Контрольная сумма лицензии OpenCode не совпадает.",
-  "error.provider.kilocodeArchivePath": "В архиве KiloCode неожиданный путь.",
-  "error.provider.kilocodePackageMismatch": "Пакет KiloCode не соответствует каталогу среды выполнения.",
-  "error.provider.kilocodeChecksum": "Контрольная сумма среды выполнения KiloCode не совпадает.",
-  "error.provider.kilocodeLicenseChecksum": "Контрольная сумма лицензии KiloCode не совпадает.",
-  "error.provider.kilocodeNotStarted": "Не удалось запустить KiloCode. Выполните `kilo --version` в терминале.",
-  "error.provider.kilocodeMissing": "KiloCode не загружен. Загрузите его в Dani Dex, чтобы продолжить.",
-  "error.provider.kilocodeVersionUnreadable": "Не удалось прочитать версию CLI Kilo Code.",
-  "error.provider.kilocodeNoModels":
-    "KiloCode не сообщил ни одной модели. Dani Dex не будет подбирать запасную модель.",
   "error.provider.grokChecksum": "Контрольная сумма среды выполнения Grok не совпадает.",
   "error.provider.grokLicenseChecksum": "Контрольная сумма лицензии Grok не совпадает.",
   "error.provider.grokNoticesChecksum": "Контрольная сумма уведомлений Grok не совпадает.",
@@ -87,14 +78,14 @@ export const messages = {
   "error.provider.bunLicenseChecksum": "Контрольная сумма лицензии Bun не совпадает.",
   "error.provider.bunxDamaged": "Запуск менеджера пакетов Bun отсутствует или повреждён.",
   "error.provider.releaseSourcesUnreachable":
-    "Dani Dex не смог связаться с источниками релизов провайдеров. Проверьте соединение и повторите попытку.",
+    "dani-dex не смог связаться с источниками релизов провайдеров. Проверьте соединение и повторите попытку.",
   "error.provider.runtimesUnsupported": "Среды выполнения провайдеров недоступны на этой платформе.",
-  "error.provider.closing": "Dani Dex закрывается.",
+  "error.provider.closing": "dani-dex закрывается.",
   "error.provider.removeWhileOn": "Выключите провайдера, прежде чем удалять его загрузку.",
   "error.provider.removeWhileDownloading": "Дождитесь окончания загрузки, затем удалите её.",
   "error.provider.removeIncomplete": "Программа использует файлы этого CLI. Закройте её и повторите попытку.",
   "error.provider.removeDownloadsFailed": "Не удалось удалить загруженные CLI: {providers}.",
-  "error.provider.cliOverride": "Удалите явно заданный путь к CLI, прежде чем обновлять в Dani Dex.",
+  "error.provider.cliOverride": "Удалите явно заданный путь к CLI, прежде чем обновлять в dani-dex.",
   "error.provider.runtimeUpdateIncomplete": "Обновление среды выполнения не завершено.",
   "error.provider.downloadHttp": "Загрузка среды выполнения не удалась: HTTP {status}.",
   "error.provider.downloadNoData": "Загрузка среды выполнения не вернула данных.",
@@ -111,7 +102,7 @@ export const messages = {
   "error.provider.unexpectedVersion": "Среда выполнения провайдера вернула неожиданную версию.",
   "error.provider.metadataNoData": "Загрузка метаданных среды выполнения не вернула данных.",
   "error.provider.metadataTooLarge": "Метаданные среды выполнения слишком большие.",
-  "error.provider.requestFailed": "Dani Dex не удалось загрузить {url}. {reason}",
+  "error.provider.requestFailed": "dani-dex не удалось загрузить {url}. {reason}",
   "error.provider.installRecordMismatch": "Запись об установке среды выполнения не совпадает.",
   "error.provider.runtimeChecksum": "Контрольная сумма среды выполнения провайдера не совпадает.",
   "error.provider.codexReleaseShape": "У релиза Codex неожиданная структура.",
@@ -152,30 +143,30 @@ export const messages = {
   "error.provider.noModelNamed": "У {provider} нет доступной модели.",
   "error.provider.acpModelsNotLoaded": "{provider} не смог загрузить свои модели. Отправьте сообщение ещё раз.",
   "error.provider.acpNoModels":
-    "ACP CLI не сообщил ни одной модели ACP. Dani Dex не будет подбирать запасную модель наугад.",
+    "ACP CLI не сообщил ни одной модели ACP. dani-dex не будет подбирать запасную модель наугад.",
   "error.provider.endpointRemoveBusy":
     "Дождитесь, пока завершатся текущий ход и очередь, прежде чем удалять этот эндпоинт.",
-  "error.provider.codexOutdated": "Codex CLI {version} слишком старый. Dani Dex требует версию 0.156.0 или новее.",
+  "error.provider.codexOutdated": "Codex CLI {version} слишком старый. dani-dex требует версию 0.156.0 или новее.",
   "error.provider.codexNotStarted": "Codex CLI найден, но запустить его не удалось.",
   "error.provider.codexNotStartedHint":
     "Codex CLI найден, но запустить его не удалось. Выполните `codex --version` в новом терминале.",
   "error.provider.codexManagedNotStarted":
-    "ChatGPT загружен, но запустить его не удалось. Загрузите его заново в Dani Dex.",
-  "error.provider.codexMissing": "ChatGPT не загружен. Загрузите его в Dani Dex, чтобы продолжить.",
-  "error.provider.claudeOutdated": "Claude Code {version} слишком старый. Dani Dex требует версию 2.1.232 или новее.",
+    "ChatGPT загружен, но запустить его не удалось. Загрузите его заново в dani-dex.",
+  "error.provider.codexMissing": "ChatGPT не загружен. Загрузите его в dani-dex, чтобы продолжить.",
+  "error.provider.claudeOutdated": "Claude Code {version} слишком старый. dani-dex требует версию 2.1.232 или новее.",
   "error.provider.claudeNotStarted": "Claude CLI найден, но запустить его не удалось.",
   "error.provider.claudeNotStartedHint":
     "Claude CLI найден, но запустить его не удалось. Выполните `claude --version` в новом терминале.",
   "error.provider.claudeManagedNotStarted":
-    "Claude загружен, но запустить его не удалось. Загрузите его заново в Dani Dex.",
-  "error.provider.claudeMissing": "Claude не загружен. Загрузите его в Dani Dex, чтобы продолжить.",
-  "error.provider.grokOutdated": "Grok CLI {version} слишком старый. Dani Dex требует версию 1.0.5 или новее.",
+    "Claude загружен, но запустить его не удалось. Загрузите его заново в dani-dex.",
+  "error.provider.claudeMissing": "Claude не загружен. Загрузите его в dani-dex, чтобы продолжить.",
+  "error.provider.grokOutdated": "Grok CLI {version} слишком старый. dani-dex требует версию 1.0.5 или новее.",
   "error.provider.grokNotStarted": "Grok CLI найден, но запустить его не удалось.",
   "error.provider.grokNotStartedHint":
     "Grok CLI найден, но запустить его не удалось. Выполните `grok --version` в новом терминале.",
-  "error.provider.grokMissing": "Grok не загружен. Загрузите его в Dani Dex, чтобы продолжить.",
+  "error.provider.grokMissing": "Grok не загружен. Загрузите его в dani-dex, чтобы продолжить.",
   "error.provider.opencodeNotStarted": "OpenCode не удалось запустить. Выполните `opencode --version` в терминале.",
-  "error.provider.opencodeMissing": "OpenCode не загружен. Загрузите его в Dani Dex, чтобы продолжить.",
+  "error.provider.opencodeMissing": "OpenCode не загружен. Загрузите его в dani-dex, чтобы продолжить.",
   "error.provider.codexVersionUnreadable": "Не удалось прочитать версию Codex CLI.",
   "error.provider.claudeVersionUnreadable": "Не удалось прочитать версию Claude CLI.",
   "error.provider.grokVersionUnreadable": "Не удалось прочитать версию Grok CLI.",
@@ -183,7 +174,7 @@ export const messages = {
   "error.provider.bunVersionUnreadable": "Не удалось прочитать версию среды выполнения Bun.",
   "error.provider.connectBeforeProfile": "Подключите выбранного провайдера, прежде чем создавать профиль.",
   "error.provider.cliNotReady": "{provider} CLI не готов или в нём не выполнен вход.",
-  "error.provider.cliTimedOut": "{provider} не ответил вовремя. Возможно, компьютер занят. Dani Dex повторит попытку.",
+  "error.provider.cliTimedOut": "{provider} не ответил вовремя. Возможно, компьютер занят. dani-dex повторит попытку.",
   "error.provider.cliTimedOutRefresh":
     "{provider} не ответил вовремя. Возможно, компьютер занят. Обновите провайдеров, чтобы повторить попытку.",
   "error.provider.stoppedBeforeStart": "{provider} остановился до начала этого сообщения. Отправьте сообщение ещё раз.",
@@ -192,15 +183,15 @@ export const messages = {
   "error.provider.sessionResumeTimedOut":
     "{provider} не открыл этот чат вовремя, поэтому это сообщение не началось. На компьютере, где работает dani-dex, откройте «Провайдеры», выберите {provider} и нажмите «Перезапустить». Затем попробуйте ещё раз.",
   "error.provider.serviceUnreachable":
-    "{provider} не может подключиться к своему сервису. Проверьте подключение к интернету. Dani Dex повторит попытку.",
+    "{provider} не может подключиться к своему сервису. Проверьте подключение к интернету. dani-dex повторит попытку.",
   "error.provider.serviceUnreachableRefresh":
     "{provider} не может подключиться к своему сервису. Проверьте подключение к интернету, затем обновите провайдеров.",
   "error.provider.acpStartTimedOut": "{provider} не завершил запуск за {seconds} с. Возможно, компьютер занят.",
   "error.provider.acpModelsTimedOut": "{provider} не вывел список моделей за {seconds} с. Возможно, компьютер занят.",
   "error.provider.startStopped":
-    "{provider} несколько раз подряд не запустился, поэтому Dani Dex перестал пытаться. Обновите провайдеров, чтобы повторить попытку.",
+    "{provider} несколько раз подряд не запустился, поэтому dani-dex перестал пытаться. Обновите провайдеров, чтобы повторить попытку.",
   "error.provider.startPaused":
-    "{provider} не запустился несколько раз подряд. Dani Dex попробует снова при следующем сообщении или автозадаче. Чтобы попробовать сейчас, обновите провайдеров.",
+    "{provider} не запустился несколько раз подряд. dani-dex попробует снова при следующем сообщении или автозадаче. Чтобы попробовать сейчас, обновите провайдеров.",
   "error.provider.tempDiskSpace":
     "Для запуска {provider} нужно не меньше 1 ГБ свободного места на диске. Освободите место, затем обновите провайдеров.",
   "error.provider.noCodeSignIn": "В {provider} нельзя войти с помощью кода.",
@@ -212,16 +203,16 @@ export const messages = {
   "error.provider.codeLoginUnsupported":
     "Этот сервер не поддерживает вход по вставленному коду. Войдите на компьютере сервера в его браузере.",
   "error.provider.claudeLoginNotSaved":
-    "Claude не удалось сохранить вход на Mac. Перезапустите Mac, на котором работает Dani Dex, и снова подключите Claude.",
+    "Claude не удалось сохранить вход на Mac. Перезапустите Mac, на котором работает dani-dex, и снова подключите Claude.",
   "error.provider.cliBusyRetry": "{provider} CLI обрабатывает ход. Дождитесь его завершения и повторите попытку.",
   "error.provider.cliSigningIn": "{provider} CLI выполняет вход. Завершите или отмените вход, затем обновите.",
   "error.provider.cliBusyUpdate": "{provider} CLI обрабатывает ход. Дождитесь его завершения, затем обновите.",
-  "error.provider.cliSelectFailed": "Dani Dex не смог выбрать установленный управляемый CLI.",
+  "error.provider.cliSelectFailed": "dani-dex не смог выбрать установленный управляемый CLI.",
   "error.provider.noAuthenticatedAccount": "{provider} не вернул аккаунт с выполненным входом.",
   "error.provider.codexModelProvider":
     "Codex на этом компьютере использует другого поставщика моделей, и этот поставщик не использует вход в ChatGPT или ключ API OpenAI. Агенты ChatGPT уже могут использовать этого поставщика. Чтобы использовать аккаунт ChatGPT, снова выберите OpenAI как поставщика моделей Codex.",
   "error.provider.signInExpired": "Срок входа в {provider} истёк. Войдите снова, чтобы продолжить.",
-  "error.provider.cliActivateFailed": "Dani Dex не смог активировать управляемый CLI.",
+  "error.provider.cliActivateFailed": "dani-dex не смог активировать управляемый CLI.",
   "error.provider.noMainlandChinaSignIn": "У {provider} нет входа для материкового Китая.",
   "error.provider.cliNewVersionNotStarted": "Новая версия не запустилась.",
   "error.provider.cliBusyReconnect":
@@ -249,8 +240,6 @@ export const messages = {
     "Срок действия API-ключа OpenCode истёк. Создайте новый ключ в OpenCode Console, вставьте его в настройках OpenCode, затем повторите попытку.",
   "error.provider.opencodeKeyRefused":
     "OpenCode Go отклонил сохранённый API-ключ. Возможно, срок действия ключа истёк. Создайте новый ключ в OpenCode Console, вставьте его в настройках OpenCode, затем повторите попытку.",
-  "error.provider.opencodeOwnGoKeyRefused":
-    "OpenCode не использовал ключ, сохранённый в dani-dex. Он использовал другой ключ OpenCode Go, который OpenCode хранит сам, и OpenCode Go отклонил этот ключ. Чтобы удалить этот ключ, выполните `opencode auth logout opencode-go` в терминале на компьютере, где работает агент, и выберите ключ. Затем повторите попытку.",
   "error.provider.opencodeGoRequestRefused":
     "OpenCode Go отклонил запрос. Новый API-ключ это не исправит. Возможно, ваш план OpenCode Go не активен или OpenCode Go блокирует вашу сеть: некоторые сервисы блокируют VPN, прокси или некоторые страны. Проверьте в OpenCode Console, что план активен, или отключите VPN, затем повторите попытку. Также можно выбрать другую модель.",
   "error.provider.opencodeServiceFailure":
@@ -263,11 +252,11 @@ export const messages = {
   "error.provider.opencodeInvalidUpload":
     "Провайдер моделей OpenCode сообщил о некорректном запросе на загрузку. Выберите другую модель и продолжайте. Проверьте сохранённые регулярные задачи, прежде чем создавать их заново.\n{detail}",
   "error.provider.opencodeUnreadableContent":
-    "Эта модель не может прочитать файл или изображение в этом чате. Dani Dex начал новый сеанс OpenCode с историей чата. Отправьте сообщение ещё раз без файла или выберите модель, которая читает файлы. Если вы добавили эту модель в своего провайдера, снимите отметку «Изображения» в разделе «Принимает» в его настройках.",
+    "Эта модель не может прочитать файл или изображение в этом чате. dani-dex начал новый сеанс OpenCode с историей чата. Отправьте сообщение ещё раз без файла или выберите модель, которая читает файлы. Если вы добавили эту модель в своего провайдера, снимите отметку «Изображения» в разделе «Принимает» в его настройках.",
   "error.provider.opencodeOutOfMemory":
-    "Серверу модели не хватило памяти для этого чата. Начните новый чат или загрузите модель с меньшей длиной контекста и укажите такое же окно в настройках её провайдера в Dani Dex.",
+    "Серверу модели не хватило памяти для этого чата. Начните новый чат или загрузите модель с меньшей длиной контекста и укажите такое же окно в настройках её провайдера в dani-dex.",
   "error.provider.opencodeContextTooSmall":
-    "Этот чат не помещается в контекстное окно модели. В Ollama или LM Studio загрузите модель с большей длиной контекста и укажите такое же окно в настройках её провайдера в Dani Dex. Или выберите модель побольше.",
+    "Этот чат не помещается в контекстное окно модели. В Ollama или LM Studio загрузите модель с большей длиной контекста и укажите такое же окно в настройках её провайдера в dani-dex. Или выберите модель побольше.",
   "error.provider.opencodeFreeLimit":
     "Бесплатные модели OpenCode исчерпали лимит использования. Этот лимит общий для всех бесплатных моделей. Чтобы продолжить, вставьте ключ OpenCode Go в настройках OpenCode или выберите модель другого провайдера.",
   "error.provider.opencodeProviderFailed":
@@ -287,19 +276,15 @@ export const messages = {
   "error.provider.opencodeSafetyBlocked":
     "Провайдер модели заблокировал это сообщение из-за своих правил безопасности. Отправьте запрос снова другими словами. Если он заблокирует и следующие сообщения, начните новый чат или выберите другую модель.",
   "error.provider.opencodeNetwork":
-    "OpenCode не смог подключиться к провайдеру моделей. Проверьте сетевое подключение компьютера, где работает Dani Dex, и повторите попытку.\n{detail}",
+    "OpenCode не смог подключиться к провайдеру моделей. Проверьте сетевое подключение компьютера, где работает dani-dex, и повторите попытку.\n{detail}",
   "error.provider.codexStateBusy":
     "ChatGPT ещё готовит локальную историю после предыдущего запуска. Подождите несколько минут и повторите попытку.",
   "error.provider.codexThreadInUse":
     "Этот чат открыт в другом приложении Codex, например в приложении Codex для компьютера, Codex CLI или расширении IDE. Писать в чат Codex может только одно приложение одновременно. Закройте чат в том приложении, затем отправьте сообщение ещё раз.",
   "error.provider.realtimeLimitZero":
-    "Linux остановил провайдера, потому что у Dani Dex ограничение процессорного времени реального времени равно 0. Это ограничение задаёт ваша система. Установите и запустите rtkit (`rtkit-daemon`), выполните `systemctl --user restart xdg-desktop-portal`, затем перезапустите Dani Dex. Один перезапуск xdg-desktop-portal не поможет, пока rtkit не установлен.",
+    "Linux остановил провайдера, потому что у dani-dex ограничение процессорного времени реального времени равно 0. Это ограничение задаёт ваша система. Установите и запустите rtkit (`rtkit-daemon`), выполните `systemctl --user restart xdg-desktop-portal`, затем перезапустите dani-dex. Один перезапуск xdg-desktop-portal не поможет, пока rtkit не установлен.",
   "error.provider.cpuUnsupported":
     "Процессор этого компьютера не может запустить этого провайдера. Используйте другого провайдера.",
-  "error.provider.largeMemoryPages":
-    "Этот провайдер не может работать на этом ядре Linux, потому что ядро использует страницы памяти больше 4 КиБ, как на Raspberry Pi 5 или в Asahi Linux. Используйте ядро со страницами 4 КиБ или другого провайдера.",
-  "error.provider.ipv6Missing":
-    "Этому провайдеру нужен IPv6, а на этом компьютере IPv6 выключен. Включите IPv6 и повторите попытку. В WSL удалите ipv6.disable=1 из .wslconfig и выполните wsl --shutdown.",
   "error.provider.windowsBlocked":
     "Параметры безопасности Windows, например интеллектуальное управление приложениями, не дали запустить этого провайдера. Используйте другого провайдера.",
   "error.provider.opencodeDatabaseNewer":
@@ -310,12 +295,8 @@ export const messages = {
     "Модель OpenCode завершила ход без ответа. Повторите попытку или выберите другую модель.",
   "error.provider.opencodeReasoningWithoutAnswer":
     "Модель OpenCode завершила ход после рассуждения, без ответа. Повторите попытку или выберите другую модель.",
-  "error.provider.opencodeToolCallsAsText":
-    "Модель OpenCode записала свои действия текстом и не выполнила их. Повторите попытку или выберите другую модель.",
   "error.provider.acpNoAnswer":
     "{provider} завершил ход без ответа. Отправьте сообщение ещё раз или начните новый чат.",
-  "error.provider.teammateResultsNoAnswer":
-    "{provider} получил результаты от коллег по команде, а затем завершил ход без ответа. Попросите агента продолжить.",
   "error.provider.noAnswerAfterSteps":
     "{provider} выполнил несколько шагов, а затем завершил ход без ответа. Прежде чем снова отправить тот же запрос, спросите агента, что он сделал.",
   "error.provider.acpRefusedNoReason": "{provider} остановился без ответа. Отправьте сообщение ещё раз.",
@@ -326,15 +307,15 @@ export const messages = {
   "error.provider.noneReady": "Ни один провайдер агентов не готов.",
   "error.provider.claudeTurnActive": "Дождитесь завершения текущего хода Claude, прежде чем обновлять его контекст.",
   "error.provider.codexLoginRequired": "Codex требует входа с подпиской ChatGPT. Выполните `codex login`.",
-  "error.provider.cliUpdateFailed": "Dani Dex не смог обновить {provider} CLI. {reason}",
+  "error.provider.cliUpdateFailed": "dani-dex не смог обновить {provider} CLI. {reason}",
   "error.provider.tryAgain": "Повторите попытку.",
   "error.provider.noAgentProcess": "У {provider} нет запущенного процесса для этого агента.",
   "error.provider.stoppedBeforeAgentProcess": "{provider} остановился до запуска процесса агента.",
   "error.provider.archiveUnreadable": "Архив среды выполнения не читается или имеет неподдерживаемый формат.",
-  "error.provider.antigravityMissing": "Gemini не загружен. Загрузите его в Dani Dex, чтобы продолжить.",
+  "error.provider.antigravityMissing": "Gemini не загружен. Загрузите его в dani-dex, чтобы продолжить.",
   "error.provider.antigravityNotStarted": "Сервер Gemini найден, но его версию прочитать не удаётся.",
   "error.provider.antigravityOverrideInvalid":
-    "Сервер Gemini из OPENBOT_ANTIGRAVITY_PATH не найден или не является исполняемым. Исправьте путь или удалите переменную, затем перезапустите Dani Dex.",
+    "Сервер Gemini из OPENBOT_ANTIGRAVITY_PATH не найден или не является исполняемым. Исправьте путь или удалите переменную, затем перезапустите dani-dex.",
   "error.provider.antigravityVersionUnreadable": "Не удалось прочитать версию сервера Gemini.",
   "error.provider.antigravitySignIn": "Войдите через Google, чтобы использовать Gemini.",
   "error.provider.antigravityModelAtCapacity":
@@ -353,13 +334,11 @@ export const messages = {
     "Gemini отклонил этот запрос. Выберите другую модель и отправьте сообщение снова. Если ошибка повторится, начните новый чат.\n{detail}",
   "error.provider.antigravityNetwork": "Gemini потерял соединение с Google. Отправьте сообщение ещё раз. ({cause})",
   "error.provider.antigravitySessionRejected":
-    "Gemini отклонил этот запрос и не указал причину. Причиной может быть элемент истории чата, например изображение, которое открыл агент. Dani Dex начал новый сеанс Gemini с историей чата. Повторите попытку. Если ошибка не исчезнет, выберите другую модель.",
+    "Gemini отклонил этот запрос и не указал причину. Причиной может быть элемент истории чата, например изображение, которое открыл агент. dani-dex начал новый сеанс Gemini с историей чата. Повторите попытку. Если ошибка не исчезнет, выберите другую модель.",
   "error.provider.antigravityHistoryUnreadable":
-    "Gemini не смог прочитать сохранённую историю этого чата. Dani Dex начал новый сеанс Gemini с историей чата. Отправьте сообщение ещё раз.",
+    "Gemini не смог прочитать сохранённую историю этого чата. dani-dex начал новый сеанс Gemini с историей чата. Отправьте сообщение ещё раз.",
   "error.provider.acpTurnStuck":
     "{provider} не завершил предыдущий ход, поэтому не принял это сообщение. dani-dex начал новый сеанс {provider} с историей чата. Отправьте сообщение ещё раз.",
-  "error.provider.antigravityLicenseRefused":
-    "Google сообщает, что у вашего аккаунта нет лицензии на эту модель. Выберите другую модель и отправьте сообщение снова.\n{detail}",
   "error.provider.antigravityLocationUnsupported":
     "Google не разрешает Gemini работать из сетевого местоположения компьютера, на котором работает этот агент. Используйте Gemini на другом компьютере или выберите другого провайдера для этого агента.\n{detail}",
   "error.provider.antigravityTurnStopped":
@@ -375,28 +354,26 @@ export const messages = {
   "error.provider.cursorArchivePath": "В архиве Cursor неожиданный файл.",
   "error.provider.cursorChecksum": "Контрольная сумма среды выполнения Cursor не совпадает.",
   "error.provider.cursorReleaseShape": "У релиза Cursor неожиданная структура.",
-  "error.provider.cursorMissing": "Cursor не загружен. Загрузите его в Dani Dex, чтобы продолжить.",
+  "error.provider.cursorMissing": "Cursor не загружен. Загрузите его в dani-dex, чтобы продолжить.",
   "error.provider.cursorNotStarted": "Агент Cursor найден, но его версию прочитать не удаётся.",
   "error.provider.cursorVersionUnreadable": "Не удалось прочитать версию агента Cursor.",
   "error.provider.cursorSignIn": "Войдите через Cursor или задайте CURSOR_API_KEY, чтобы использовать Cursor.",
   "error.provider.cursorSignInUnusable":
     "Cursor не смог подключиться к своему серверу с вашим входом. Проверьте подключение к интернету, затем снова войдите в Cursor.",
-  "error.provider.cursorNoModels":
-    "Cursor не прислал список моделей. Выберите «Подключить», чтобы снова войти в Cursor. Если это сообщение не исчезает, проверьте, что ваш тариф Cursor включает модели.",
   "error.provider.clineArchivePath": "В архиве Cline неожиданный путь.",
   "error.provider.clinePackageMismatch": "Пакет Cline не соответствует каталогу сред выполнения.",
   "error.provider.clineChecksum": "Контрольная сумма среды выполнения Cline не совпадает.",
   "error.provider.clineLicenseChecksum": "Контрольная сумма лицензии Cline не совпадает.",
-  "error.provider.clineMissing": "Cline не загружен. Загрузите его в Dani Dex, чтобы продолжить.",
-  "error.provider.clineOutdated": "Cline CLI {version} слишком старый. Dani Dex требует версию 3.0.68 или новее.",
+  "error.provider.clineMissing": "Cline не загружен. Загрузите его в dani-dex, чтобы продолжить.",
+  "error.provider.clineOutdated": "Cline CLI {version} слишком старый. dani-dex требует версию 3.0.68 или новее.",
   "error.provider.clineNotStarted": "Cline не удалось запустить. Выполните `cline --version` в терминале.",
   "error.provider.clineVersionUnreadable": "Не удалось прочитать версию Cline CLI.",
   "error.provider.clineSignIn": "Войдите через Cline или задайте CLINE_API_KEY, чтобы использовать Cline.",
   "error.provider.kimiArchivePath": "В архиве Kimi неожиданный путь.",
   "error.provider.kimiChecksum": "Контрольная сумма среды выполнения Kimi не совпадает.",
   "error.provider.kimiLicenseChecksum": "Контрольная сумма лицензии Kimi не совпадает.",
-  "error.provider.kimiMissing": "Kimi не загружен. Загрузите его в Dani Dex, чтобы продолжить.",
-  "error.provider.kimiOutdated": "Kimi CLI {version} слишком старый. Dani Dex требует версию 1.52.0 или новее.",
+  "error.provider.kimiMissing": "Kimi не загружен. Загрузите его в dani-dex, чтобы продолжить.",
+  "error.provider.kimiOutdated": "Kimi CLI {version} слишком старый. dani-dex требует версию 1.52.0 или новее.",
   "error.provider.kimiNotStarted": "Kimi не удалось запустить. Выполните `kimi --version` в терминале.",
   "error.provider.kimiVersionUnreadable": "Не удалось прочитать версию Kimi CLI.",
   "error.provider.kimiSignIn": "Войдите через Kimi Code, чтобы использовать Kimi.",
@@ -412,71 +389,57 @@ export const messages = {
   "error.provider.hermesTurnFailed":
     "Hermes не смог завершить этот ход. Если в его ответе указана причина, следуйте ему. Если нет, возможно, MCP-сервер этого агента недоступен: проверьте его в разделе Каталог, Приложения и отправьте сообщение ещё раз.",
   "error.provider.hermesRefused":
-    "Hermes отклонил это сообщение до начала работы. Отправьте его ещё раз. Если Hermes отклоняет каждое сообщение, перезапустите Dani Dex на компьютере, где работает этот агент.",
+    "Hermes отклонил это сообщение до начала работы. Отправьте его ещё раз. Если Hermes отклоняет каждое сообщение, перезапустите dani-dex на компьютере, где работает этот агент.",
   "error.provider.hermesConnectionLost":
     "Hermes потерял соединение во время этого сообщения, поэтому не знает, завершена ли работа. Проверьте, что сделал агент, прежде чем отправить сообщение ещё раз.",
   "error.provider.copilotThinkingRejected":
     "GitHub Copilot не смог использовать эту модель: модель не приняла его настройку размышлений. Выберите другую модель для этого агента и отправьте сообщение ещё раз.",
-  "error.provider.copilotAnswerIncomplete":
-    "Модель остановилась, не закончив ответ. Отправьте сообщение ещё раз или выберите другую модель для этого агента.",
   "error.provider.usageLimitReached": "Аккаунт достиг лимита использования.",
   "error.provider.claudeContextFull":
-    "Этот чат стал слишком длинным для Claude. Dani Dex начал новую сессию Claude Code с историей чата. Повторите попытку.",
+    "Этот чат стал слишком длинным для Claude. dani-dex начал новую сессию Claude Code с историей чата. Повторите попытку.",
   "error.provider.claudeApiKeyNoCredit":
     "На API-ключе Anthropic нет кредитов API. Тариф Claude не оплачивает запросы с API-ключом. Пополните кредиты в Anthropic Console или войдите в Claude в настройках и выберите аккаунт Claude в меню моделей агента.",
   "error.provider.claudeAccountNoCredit":
     "На аккаунте Claude слишком мало кредитов. Некоторые запросы, например в быстром режиме, расходуют кредиты использования, даже когда в тарифе Claude ещё есть лимит. Пополните кредиты использования в аккаунте Claude или выберите другую модель в меню моделей агента.",
-  "error.provider.claudeCustomEndpointBilling":
-    "Claude Code отправляет запросы на {host}, а не в Anthropic: этот адрес API задан в настройках Claude Code или в переменных окружения. {host} отклонил запрос из-за баланса аккаунта, а не из-за тарифа Claude. Пополните баланс аккаунта {host} или выберите другую модель в меню моделей агента.\n{detail}",
   "error.provider.claudeServiceBlocked":
     "Сервис Claude заблокировал этот запрос. Обычно это короткий сбой на стороне Claude, а не проблема с вашим аккаунтом. Отправьте сообщение снова через несколько минут.",
   "error.provider.foreignReasoning":
-    "{provider} не принял предыдущие рассуждения в этом чате, потому что их получил другой аккаунт или API-ключ. Dani Dex начал новую сессию {provider} с историей чата. Повторите попытку.",
+    "{provider} не принял предыдущие рассуждения в этом чате, потому что их получил другой аккаунт или API-ключ. dani-dex начал новую сессию {provider} с историей чата. Повторите попытку.",
   "error.provider.blankHistoryText":
-    "Модель не приняла этот чат, потому что в его сохранённой истории есть пустое сообщение. Dani Dex начал новую сессию {provider} с историей чата. Повторите попытку.",
+    "Модель не приняла этот чат, потому что в его сохранённой истории есть пустое сообщение. dani-dex начал новую сессию {provider} с историей чата. Повторите попытку.",
   "error.provider.codexHistoryItemMissing":
-    "Codex не смог продолжить этот чат, потому что в его сохранённой истории не хватает элемента. Dani Dex начал новую сессию Codex с историей чата. Повторите попытку.",
+    "Codex не смог продолжить этот чат, потому что в его сохранённой истории не хватает элемента. dani-dex начал новую сессию Codex с историей чата. Повторите попытку.",
   "error.provider.codexRequestRefused":
-    "{provider} отклонил запрос этого чата и не указал причину. Это может произойти в длинном чате с большим количеством изображений. Dani Dex начал новый сеанс {provider} с историей чата. Попробуйте снова.",
+    "{provider} отклонил запрос этого чата и не указал причину. Это может произойти в длинном чате с большим количеством изображений. dani-dex начал новый сеанс {provider} с историей чата. Попробуйте снова.",
   "error.provider.codexSafetyBlocked":
     "{provider} заблокировал это сообщение из-за своих правил безопасности: {reason} Агент больше не видит это сообщение, поэтому оно не мешает вашим следующим сообщениям. Отправьте запрос снова другими словами.",
   "error.provider.codexSafetyBlockedKept":
     "{provider} заблокировал это сообщение из-за своих правил безопасности: {reason} Если {provider} блокирует и ваши следующие сообщения, начните новый чат.",
   "error.provider.codexAudioRefused":
     "Эта модель не может слушать аудио, поэтому она не приняла звук в этом чате. dani-dex начал новый сеанс Codex с историей чата. Чтобы продолжить, отправьте запрос снова и попросите агента работать без звука. Чтобы проверить звук, выберите в меню моделей агента модель, которая может слушать аудио.",
-  "error.provider.codexAccountSettingsUnreadable":
-    "Codex не смог загрузить настройки вашего аккаунта ChatGPT, поэтому агент остановился. Повторите попытку. Если он снова остановится, выберите «Переподключить» для ChatGPT в разделе «Настройки сервера → Провайдеры».",
   "error.provider.imageTooSmall":
-    "Модель не приняла изображение в этом чате, потому что изображение слишком маленькое. Dani Dex начал новый сеанс {provider} с историей чата. Попробуйте снова.",
+    "Модель не приняла изображение в этом чате, потому что изображение слишком маленькое. dani-dex начал новый сеанс {provider} с историей чата. Попробуйте снова.",
   "error.provider.imageTooLarge":
-    "Модель не приняла изображение в этом чате, потому что изображение слишком большое. Dani Dex начал новый сеанс {provider} с историей чата. Попробуйте снова.",
+    "Модель не приняла изображение в этом чате, потому что изображение слишком большое. dani-dex начал новый сеанс {provider} с историей чата. Попробуйте снова.",
   "error.provider.imageCountLimit":
     "Модель не приняла этот чат, потому что в нем слишком много изображений. dani-dex начал новый сеанс {provider} с историей чата. Попробуйте снова.",
-  "error.provider.imageCountLimitRepeated":
-    "Модель снова не приняла этот чат: в нем слишком много изображений. Задача открывает больше изображений, чем принимает модель, и новый сеанс не поможет. Выберите «Новый чат» и попросите агента открывать меньше изображений на каждом шаге или выберите модель, которая принимает больше изображений.",
   "error.provider.imageUnreadable":
-    "Модель не смогла прочитать изображение в этом чате. Dani Dex начал новый сеанс {provider} с историей чата. Попробуйте снова. Если вы отправили изображение, отправьте другое.",
+    "Модель не смогла прочитать изображение в этом чате. dani-dex начал новый сеанс {provider} с историей чата. Попробуйте снова. Если вы отправили изображение, отправьте другое.",
   "error.provider.requestTooLarge":
-    "Этот чат стал слишком большим, чтобы отправить его модели. Часто причина — изображения в чате. Dani Dex начал новый сеанс {provider} с историей чата. Попробуйте снова.",
+    "Этот чат стал слишком большим, чтобы отправить его модели. Часто причина — изображения в чате. dani-dex начал новый сеанс {provider} с историей чата. Попробуйте снова.",
   "error.provider.opencodeSessionRejected":
     "OpenCode отклонил запрос и не указал причину. Это может произойти в длинном чате или после смены модели. dani-dex начал новый сеанс OpenCode с историей чата. Повторите попытку. Если ошибка не исчезнет, выберите другую модель или меньший уровень усилий.",
   "error.provider.opencodeInputRefused":
     "Модель отклонила содержимое этого чата и не указала причину. Причиной может быть файл в чате, например PDF или изображение. dani-dex начал новый сеанс OpenCode с историей чата. Отправьте сообщение ещё раз без файла или выберите другую модель.",
   "error.provider.opencodeCompactionFailed":
-    "Модель не смогла сжать этот длинный чат, чтобы освободить место в окне контекста. Dani Dex начал новый сеанс OpenCode с историей чата. Повторите попытку. Если ошибка не исчезнет, выберите более сильную модель.",
+    "Модель не смогла сжать этот длинный чат, чтобы освободить место в окне контекста. dani-dex начал новый сеанс OpenCode с историей чата. Повторите попытку. Если ошибка не исчезнет, выберите более сильную модель.",
   "error.provider.museMcpStartupFault":
-    "Muse не удалось запустить сервер MCP, и он заблокировал MCP в этом сеансе. Dani Dex начал новый сеанс Muse с историей чата. Повторите попытку. Если ошибка повторяется, отключите Управление компьютером или неисправный сервер MCP для этого агента.",
+    "Muse не удалось запустить сервер MCP, и он заблокировал MCP в этом сеансе. dani-dex начал новый сеанс Muse с историей чата. Повторите попытку. Если ошибка повторяется, отключите Управление компьютером или неисправный сервер MCP для этого агента.",
   "error.provider.claudeSessionMissing":
     "Claude Code не нашёл сохранённую сессию этого чата. dani-dex начал новую сессию Claude Code с историей чата. Повторите попытку.",
-  "error.provider.opencodeSessionMissing":
-    "OpenCode не нашёл сохранённую сессию этого чата. dani-dex начал новую сессию OpenCode с историей чата. Повторите попытку.",
   "error.provider.grokSignIn": "Выполните `grok login` или задайте XAI_API_KEY, чтобы использовать Grok.",
-  "error.provider.acpSignInNoStart":
-    "Провайдер не запустился, поэтому вход не смог начаться. Повторите попытку или перезапустите dani-dex.",
   "error.provider.acpSignInTimedOut": "Время входа истекло.",
   "error.provider.acpSignInStopped": "Вход прервался, не завершившись.",
-  "error.provider.geminiNoBrowserUseCode":
-    "На этом компьютере нет браузера для входа в Google. Выберите «Войти по коду», откройте ссылку на любом устройстве, затем вставьте код.",
   "error.provider.geminiBrowserUnavailable":
     "Gemini не удалось открыть страницу входа. Установите браузер и xdg-utils, затем подключитесь из сеанса рабочего стола на этом хосте. Сервер без рабочего стола не может завершить этот вход.",
   "error.provider.geminiBrowserOpenFailed":
@@ -484,7 +447,7 @@ export const messages = {
   "error.provider.acpSignInFailed": "Вход не завершён.",
   "error.provider.acpSignInFailedReason": "Вход не завершён: {reason}",
   "error.provider.acpSignInNetwork":
-    "Не удалось связаться с сервером провайдера при входе. Проверьте подключение к сети и настройки DNS компьютера, на котором работает Dani Dex, и повторите попытку.",
+    "Не удалось связаться с сервером провайдера при входе. Проверьте подключение к сети и настройки DNS компьютера, на котором работает dani-dex, и повторите попытку.",
   "error.provider.acpSignOutFailed": "Выход не завершён.",
   "error.provider.acpSignOutFailedReason": "Выход не завершён: {reason}",
   "error.provider.acpSignInMethodMissing":
@@ -499,7 +462,7 @@ export const messages = {
   "error.provider.geminiAccountSettingsUnreadable":
     "Gemini не может открыть файл настроек этого аккаунта, поэтому не может войти. Удалите этот аккаунт и добавьте его снова.",
   "error.provider.geminiSettingsUnreadable":
-    "Gemini не может открыть свой файл настроек на этом компьютере, поэтому не может войти. Закройте другие приложения, которые используют Gemini, затем закройте и снова откройте Dani Dex.",
+    "Gemini не может открыть свой файл настроек на этом компьютере, поэтому не может войти. Закройте другие приложения, которые используют Gemini, затем закройте и снова откройте dani-dex.",
   "error.provider.geminiVerificationRequired":
     "Google нужно подтвердить ваш аккаунт, прежде чем Gemini сможет ответить. Подтвердите аккаунт Google в браузере, затем отправьте сообщение снова.",
   "error.provider.keyProviderRefused":
@@ -513,7 +476,7 @@ export const messages = {
   "error.provider.modelServiceRefusedReason":
     "Сервис модели отклонил запрос: {reason}. Выберите другую модель или проверьте свой доступ к этой модели в сервисе.",
   "error.provider.messageTooLarge":
-    "Dani Dex остановил {provider}, потому что он отправил сообщение больше {limit} МБ.",
+    "dani-dex остановил {provider}, потому что он отправил сообщение больше {limit} МБ.",
   "error.provider.customAgentIdInvalid":
     "ID агента должен состоять из строчных букв, цифр или `-` и не может совпадать с ID встроенного провайдера.",
   "error.provider.customAgentEnvInvalid":
@@ -526,10 +489,10 @@ export const messages = {
     "Аргумент не может содержать перевод строки. Используйте не более 32 аргументов.",
   "error.provider.customAgentWindowsScript":
     "В аргументах команды .cmd или .bat допустимы только буквы, цифры и символы - _ . , : = @ + / \\.",
-  "error.provider.customAgentNotFound": "Dani Dex не находит {command}. Введите полный путь к команде.",
+  "error.provider.customAgentNotFound": "dani-dex не находит {command}. Введите полный путь к команде.",
   "error.provider.customAgentCheckTimedOut": "Агент не ответил за 20 секунд.",
   "error.provider.customAgentCheckStopped": "Агент остановился, не ответив.",
-  "error.provider.customAgentProtocolVersion": "Агент использует ACP версии {version}. Dani Dex использует версию 1.",
+  "error.provider.customAgentProtocolVersion": "Агент использует ACP версии {version}. dani-dex использует версию 1.",
   "error.provider.customAgentCheckFailed": "Агент не ответил как агент ACP.",
   "error.provider.customAgentRemoveBusy":
     "Дождитесь, пока завершатся текущий ход и очередь, прежде чем удалять этого своего агента.",
@@ -537,7 +500,7 @@ export const messages = {
   "error.provider.customAgentMissing": "Этот свой агент сейчас не сохранён. Выберите другую модель.",
   "error.provider.customAgentSignIn": "Войдите собственной командой агента и повторите попытку.",
   "error.provider.customAgentsReadOnly":
-    "Сохранённые свои агенты записаны более новой версией Dani Dex, либо файл не читается. Чтобы изменить их, обновите Dani Dex.",
+    "Сохранённые свои агенты записаны более новой версией dani-dex, либо файл не читается. Чтобы изменить их, обновите dani-dex.",
   "error.provider.customAgentNoSecureStorage":
     "На этом компьютере нет защищённого хранилища, поэтому значения среды сохранить нельзя. Удалите их и повторите попытку.",
   "error.provider.customAgentNotSaved": "Этот свой агент не сохранён. Обновите список и повторите попытку.",
@@ -545,16 +508,16 @@ export const messages = {
     "{reason}. Режим «Рабочее пространство» блокирует это. Попробуйте «Полный доступ».",
   "error.provider.customAgentTooMany": "Можно сохранить не более {count} своих агентов.",
   "error.provider.customAgentEnvValueMissing": "Введите значение для {name}.",
-  "error.provider.off": "{provider} выключен в Dani Dex. Сначала включите его в настройках провайдеров.",
+  "error.provider.off": "{provider} выключен в dani-dex. Сначала включите его в настройках провайдеров.",
   "error.provider.inUse": "{provider} использует агент. Смените его модель, прежде чем выключать этого провайдера.",
   "error.provider.useBusy": "Дождитесь окончания проверки провайдера или входа и повторите попытку.",
   "error.provider.useSettingsReadOnly":
-    "Не удаётся прочитать сохранённые настройки провайдеров. Обновите Dani Dex, прежде чем их менять.",
-  "error.provider.useChangeFailed": "Dani Dex не удалось изменить настройку провайдера.",
+    "Не удаётся прочитать сохранённые настройки провайдеров. Обновите dani-dex, прежде чем их менять.",
+  "error.provider.useChangeFailed": "dani-dex не удалось изменить настройку провайдера.",
   "error.provider.accountsUnsupported": "{provider} поддерживает только один аккаунт.",
   "error.provider.accountNeedsConnection": "Подключите {provider}, прежде чем добавлять ещё один аккаунт.",
   "error.provider.usageResetUnsupported": "{provider} не может сбрасывать лимиты использования.",
-  "error.provider.signOutUnsupported": "Dani Dex не может отключить вход в {provider}.",
+  "error.provider.signOutUnsupported": "dani-dex не может отключить вход в {provider}.",
   "error.provider.usageResetNotConnected":
     "Снова войдите в этот аккаунт {provider}, прежде чем сбрасывать его использование.",
   "error.provider.accountLimit": "Максимум аккаунтов {provider}: {limit}.",
@@ -565,15 +528,15 @@ export const messages = {
   "error.provider.accountUsesKey":
     "Этот аккаунт {provider} использует сохранённый API-ключ и не имеет входа. Измените ключ в Настройки сервера → Провайдеры.",
   "error.provider.accountNeedsKey":
-    "Новому аккаунту {provider} нужен API-ключ. Обновите Dani Dex на этом устройстве, затем добавьте аккаунт ещё раз.",
+    "Новому аккаунту {provider} нужен API-ключ. Обновите dani-dex на этом устройстве, затем добавьте аккаунт ещё раз.",
   "error.provider.accountKeyRefused": "{provider} не принял этот API-ключ. Проверьте ключ и попробуйте ещё раз.",
   "error.provider.accountKeyUnreachable":
-    "Dani Dex не смог связаться с {provider}, чтобы проверить API-ключ. Проверьте подключение к интернету и попробуйте ещё раз.",
+    "dani-dex не смог связаться с {provider}, чтобы проверить API-ключ. Проверьте подключение к интернету и попробуйте ещё раз.",
   "error.provider.accountKeySignedOut":
     "{provider} больше не принимает API-ключ этого аккаунта. Укажите для аккаунта новый ключ.",
   "error.provider.accountInUse": "Агент с этим аккаунтом сейчас работает. Попробуйте ещё раз, когда агент остановится.",
   "error.provider.accountsReadOnly":
-    "Не удаётся прочитать сохранённые аккаунты провайдеров. Обновите Dani Dex, прежде чем их менять.",
+    "Не удаётся прочитать сохранённые аккаунты провайдеров. Обновите dani-dex, прежде чем их менять.",
   "error.provider.accountSignedOut": "Выполнен выход из аккаунта {provider}. Войдите снова.",
   "error.provider.sessionSettingUnavailable": "Этот параметр недоступен в текущей сессии провайдера.",
   "error.provider.sessionSettingInvalid": "Это значение недоступно для параметра.",
@@ -582,15 +545,10 @@ export const messages = {
   "error.provider.piOutdated":
     "Pi {version} слишком старый. Установите Pi 1.1.0 или новее для поддержки нативного RPC и MCP.",
   "error.provider.nativeMissing": "CLI {provider} не установлен. Скачайте его в настройках.",
-  "error.provider.nativeNotStarted":
-    "dani-dex нашёл установленный вами {provider}, но он не запустился. Обновите или переустановите {provider}, затем попробуйте снова.",
-  "error.provider.nativeManagedNotStarted":
-    "{provider} не запустился на компьютере, на котором работает этот сервер. Перезапустите dani-dex на этом компьютере. Если он всё ещё не запускается, выберите Справка > Сообщить о проблеме.",
+  "error.provider.nativeNotStarted": "Не удалось запустить CLI {provider}.",
   "error.provider.nativeVersionUnreadable": "Не удалось прочитать версию CLI {provider}.",
   "error.provider.piSessionBusy": "Дождитесь окончания текущего хода Pi.",
   "error.provider.acpSessionBusy": "{provider} ещё завершает остановленный ход. Повторите попытку чуть позже.",
-  "error.provider.acpSettingsConflict":
-    "{provider} изменил этот чат, пока dani-dex применял его настройки. Повторите попытку.",
   "error.provider.acpSessionStale":
     "{provider} не удалось загрузить последнюю версию этого чата. Отправьте сообщение ещё раз.",
   "error.provider.acpModelNotOffered":
@@ -621,7 +579,7 @@ export const messages = {
   "error.provider.museConnectionFailed":
     "Не удалось подключиться к Muse. Возобновите диалог, чтобы восстановить его сохранённую историю.",
   "error.provider.museUnknownSession": "Неизвестная сессия Muse.",
-  "error.provider.museInvalidToolResult": "Некорректный результат инструмента Dani Dex.",
+  "error.provider.museInvalidToolResult": "Некорректный результат инструмента dani-dex.",
   "error.provider.museMcpRequired": "Muse должен поддерживать серверы MCP для сессии.",
   "error.provider.museSessionMismatch": "Muse вернул другую сессию.",
   "error.provider.museCompactRejected": "Muse не принял сжатие контекста.",

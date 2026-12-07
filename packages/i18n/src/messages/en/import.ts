@@ -148,7 +148,7 @@ export const messages = defineMessages("import", {
   "import.hermes.reason.routineSchedule": "Dani Dex cannot run its schedule, or its time has passed.",
   "import.hermes.reason.routineScript": "It runs a script, not the agent.",
   "import.hermes.reason.terminalBackend": "Dani Dex runs commands on this computer, so the agent uses its terminal.",
-  "import.hermes.reason.gateway": "Connect these again in Dani Dex. The routines keep their text.",
+  "import.hermes.reason.gateway": "Connect these again in dani-dex. The routines keep their text.",
   "import.hermes.reason.secrets": "Not copied. Enter each key again in Dani Dex when a tool needs it.",
   "import.hermes.reason.history": "Chat history stays in Hermes. The memories keep what it learned.",
 });

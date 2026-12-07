@@ -11,17 +11,17 @@ export const messages = {
   "error.mcp.signInFileUnreadable": "Il file di accesso MCP non è leggibile.",
   "error.mcp.signInFileTooLarge": "Il file di accesso MCP è troppo grande.",
   "error.mcp.unsupported": "I server MCP non sono supportati da questo server.",
-  "error.mcp.signInOnHost": "L'accesso a un server MCP funziona solo in Dani Dex sul computer host.",
+  "error.mcp.signInOnHost": "L'accesso a un server MCP funziona solo in dani-dex sul computer host.",
   "error.mcp.signInPageOnServer":
     "Questa pagina di accesso si apre solo sul server. Chiedi a un proprietario o a un amministratore del server di accedere.",
   "error.mcp.signInPageOnServerSwitch":
     "Questa pagina di accesso si apre solo sul server. Passa a questo server, poi scegli di nuovo Accedi.",
-  "error.mcp.signInAppUnsupported": "Questo server non supporta le app di accesso. Aggiorna Dani Dex sull'host.",
-  "error.mcp.redirectRelayed": "Dani Dex ha inviato l'accesso al server. Puoi chiudere questa finestra.",
+  "error.mcp.signInAppUnsupported": "Questo server non supporta le app di accesso. Aggiorna dani-dex sull'host.",
+  "error.mcp.redirectRelayed": "dani-dex ha inviato l'accesso al server. Puoi chiudere questa finestra.",
   "error.mcp.relayEnded": "Questo accesso è terminato. Avvialo di nuovo.",
   "error.mcp.signInLinkNotReady": "La pagina di accesso non è ancora aperta. Riprova tra un momento.",
   "error.mcp.relayNoState":
-    "La pagina di accesso del server non protegge il proprio indirizzo di ritorno, quindi Dani Dex non la apre su questo computer.",
+    "La pagina di accesso del server non protegge il proprio indirizzo di ritorno, quindi dani-dex non la apre su questo computer.",
   "error.mcp.relayAddressInvalid":
     "Questo non è l'indirizzo alla fine di questo accesso. Copia l'indirizzo completo dal browser.",
 } as const satisfies PartialTranslation<typeof source>;

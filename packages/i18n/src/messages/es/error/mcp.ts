@@ -11,18 +11,18 @@ export const messages = {
   "error.mcp.signInFileUnreadable": "El archivo de inicio de sesión de MCP no se puede leer.",
   "error.mcp.signInFileTooLarge": "El archivo de inicio de sesión de MCP es demasiado grande.",
   "error.mcp.unsupported": "Este servidor no admite servidores MCP.",
-  "error.mcp.signInOnHost": "Solo puedes iniciar sesión en un servidor MCP desde Dani Dex en el equipo host.",
+  "error.mcp.signInOnHost": "Solo puedes iniciar sesión en un servidor MCP desde dani-dex en el equipo host.",
   "error.mcp.signInPageOnServer":
     "Esta página de inicio de sesión solo se abre en el servidor. Pide a un propietario o administrador del servidor que inicie sesión.",
   "error.mcp.signInPageOnServerSwitch":
     "Esta página de inicio de sesión solo se abre en el servidor. Cambia a este servidor y luego elige Iniciar sesión otra vez.",
-  "error.mcp.signInAppUnsupported": "Este servidor no admite apps de inicio de sesión. Actualiza Dani Dex en el host.",
-  "error.mcp.redirectRelayed": "Dani Dex envió el inicio de sesión al servidor. Puedes cerrar esta ventana.",
+  "error.mcp.signInAppUnsupported": "Este servidor no admite apps de inicio de sesión. Actualiza dani-dex en el host.",
+  "error.mcp.redirectRelayed": "dani-dex envió el inicio de sesión al servidor. Puedes cerrar esta ventana.",
   "error.mcp.relayEnded": "Este inicio de sesión terminó. Vuelve a iniciarlo.",
   "error.mcp.signInLinkNotReady":
     "La página de inicio de sesión aún no está abierta. Inténtalo de nuevo en un momento.",
   "error.mcp.relayNoState":
-    "La página de inicio de sesión del servidor no protege su dirección de retorno, así que Dani Dex no la abre en este equipo.",
+    "La página de inicio de sesión del servidor no protege su dirección de retorno, así que dani-dex no la abre en este equipo.",
   "error.mcp.relayAddressInvalid":
     "Esta no es la dirección del final de este inicio de sesión. Copia la dirección completa del navegador.",
 } as const satisfies PartialTranslation<typeof source>;

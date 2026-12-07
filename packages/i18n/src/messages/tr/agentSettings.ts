@@ -43,14 +43,13 @@ export const messages = {
   "agentSettings.folders.inShared": "{folder} klasörü paylaşılan klasörde olduğu için {agent} onu zaten değiştirebilir",
   "agentSettings.folders.inFolder": "{folder} klasörü, zaten eklenmiş olan {parent} klasörünün içinde",
   "agentSettings.folders.protected":
-    "{folder} klasörü eklenemez: Dani Dex verilerini veya diğer ajanların dosyalarını içeriyor",
+    "{folder} klasörü eklenemez: dani-dex verilerini veya diğer ajanların dosyalarını içeriyor",
   "agentSettings.folders.missing": "{folder} bu bilgisayarda bir klasör değil",
   "agentSettings.folders.limit": {
     one: "En fazla {count} klasör ekleyebilirsiniz",
     other: "En fazla {count} klasör ekleyebilirsiniz",
   },
   "agentSettings.folders.browse.places": "Git",
-  "agentSettings.folders.browse.path": "Klasör yolu",
   "agentSettings.folders.browse.home": "Ana klasör",
   "agentSettings.folders.browse.parent": "Yukarı: {folder}",
   "agentSettings.folders.browse.failed": "Bu klasör açılamadı.",
@@ -97,7 +96,6 @@ export const messages = {
   "agentSettings.backupModels.limited": "Kullanım sınırına ulaşıldı · atlandı",
   "agentSettings.backupModels.unavailable": "Şu an uygun değil · atlandı",
   "agentSettings.backupModels.withAccount": "{model} · {account}",
-  "agentSettings.backupModels.withProvider": "{model} · {provider}",
   "agentSettings.backupModels.note":
     "Bir kullanım sınırı {name} işe başladıktan sonra onu durdurursa, {name} aynı işe sıradaki ilk kullanılabilir modelle devam eder. Sınır bittiğinde veya bir sağlayıcı hatasından 10 dakika sonra {model} modeline geri döner.",
   "agentSettings.groups.brain": "Beyin",
@@ -127,7 +125,17 @@ export const messages = {
   "agentSettings.avatar.replaceImage": "Görseli değiştir",
   "agentSettings.avatar.uploadImage": "Görsel yükle",
   "agentSettings.avatar.imageHint": "PNG, JPEG, GIF veya WebP · kare kırpma",
+  "agentSettings.avatar.resetToId": "Kimliğe sıfırla",
   "agentSettings.avatar.shape": "Şekil",
+  "agentSettings.avatar.shuffle": "Rastgele yüz",
+  "agentSettings.avatar.style": "Avatar stili",
+  "agentSettings.avatar.stylePlush": "Peluş",
+  "agentSettings.avatar.styleFlat": "Düz",
+  "agentSettings.avatar.shapes": "Avatar şekilleri",
+  "agentSettings.avatar.shapeOption": "Şekil {number}",
+  "agentSettings.avatar.eyes": "Gözler",
+  "agentSettings.avatar.eyesLabel": "Avatar gözleri",
+  "agentSettings.avatar.eyesOption": "Gözler {number}",
   "agentSettings.avatar.color": "Renk",
   "agentSettings.avatar.colorLabel": "Avatar rengi",
   "agentSettings.avatar.autoColor": "Otomatik avatar rengi",
@@ -146,7 +154,7 @@ export const messages = {
   "agentSettings.runtime.fullAccessNote":
     "Ajan, çalışma alanından ve paylaşılan klasörden tam bilgisayar erişimiyle çalışır.",
   "agentSettings.runtime.askNote":
-    "Bir Dani Dex aracı kullanmadan veya bir site yayımlamadan önce ve sağlayıcısı onay istediğinde size sorar.",
+    "Bir dani-dex aracı kullanmadan veya bir site yayımlamadan önce ve sağlayıcısı onay istediğinde size sorar.",
   "agentSettings.runtime.fullNote": "Size sorduğu sorular hariç, sormadan hareket eder.",
   "agentSettings.access.workspace": "Yalnızca çalışma alanı",
   "agentSettings.access.ask": "Önce sor",
@@ -179,13 +187,9 @@ export const messages = {
   "agentSettings.deleteHistory.button": "Sil",
   "agentSettings.deleteHistory.confirmTitle": "{name} ile sohbet geçmişi silinsin mi?",
   "agentSettings.deleteHistory.confirmDescription":
-    "Bu sohbetin tüm mesajları ve dosyaları Dani Dex'tan silinir ve ajan onları unutur. Bu işlem geri alınamaz. Yan konular, talimatlar, model, araçlar, anılar, çalışma alanı ve tarayıcı değişmez.",
+    "Bu sohbetin tüm mesajları ve dosyaları dani-dex'tan silinir ve ajan onları unutur. Bu işlem geri alınamaz. Yan konular, talimatlar, model, araçlar, anılar, çalışma alanı ve tarayıcı değişmez.",
   "agentSettings.deleteHistory.confirm": "Geçmişi sil",
   "agentSettings.deleteHistory.failed": "Geçmiş silinemedi.",
-  "agentSettings.deleteAgent.title": "Ajanı sil",
-  "agentSettings.deleteAgent.description":
-    "Ajan, sohbeti, bellekleri, rutinleri ve çalışma alanı dani-dex’tan silinir.",
-  "agentSettings.deleteAgent.button": "Sil",
   "agentSettings.fullAccess.title": "Bu ajana tam erişim verilsin mi?",
   "agentSettings.fullAccess.askTitle": "Bu ajan çalışma alanının dışında çalışabilsin mi?",
   "agentSettings.fullAccess.description":
@@ -212,7 +216,7 @@ export const messages = {
   "agentSettings.runtime.workspaceEnforcedClaude":
     "Dışarıdaki bir dosya düzenlemesi önce size sorar. Bir komut dışarıya yazamaz.",
   "agentSettings.runtime.workspaceUnlimited":
-    "Bilgisayar Kullanımı ve Dani Dex tarayıcısı sınırlandırılmamıştır; Bilgisayar Kullanımını aşağıdan kapatabilirsiniz.",
+    "Bilgisayar Kullanımı ve dani-dex tarayıcısı sınırlandırılmamıştır; Bilgisayar Kullanımını aşağıdan kapatabilirsiniz.",
   "agentSettings.computerUse.title": "Bilgisayar Kullanımı",
   "agentSettings.computerUse.description": "Bu ajanın bu bilgisayardaki uygulamaları kontrol etmesine izin verin",
   "agentSettings.automation.title": "Yerel betikler",
@@ -223,7 +227,7 @@ export const messages = {
     "Sohbeti uzadığında ajanın yeni bir sohbet başlatmasına izin verir. Önce notlarını kaydeder.",
   "agentSettings.quickAcknowledgement.title": "Uzun görevlerden önce planı göster",
   "agentSettings.quickAcknowledgement.description": "Uzun bir görevden önce ajan planını gösterir.",
-  "agentSettings.builtinMemory.title": "Dani Dex belleği",
+  "agentSettings.builtinMemory.title": "dani-dex belleği",
   "agentSettings.builtinMemory.description":
     "Ajan kendi belleklerini kaydeder ve okur. Yalnızca Mem0 gibi bir bellek uygulaması kullanmak için kapatın. Kayıtlı bellekler kalır.",
   "agentSettings.browserProfile.label": "Tarayıcı profili",

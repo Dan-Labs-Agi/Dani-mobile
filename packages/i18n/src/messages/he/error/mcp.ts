@@ -14,10 +14,10 @@ export const messages = {
   "error.mcp.signInOnHost": "התחברות לשרת MCP פועלת רק ב-dani-dex במחשב המארח.",
   "error.mcp.signInPageOnServer": "דף ההתחברות הזה נפתח רק בשרת. יש לבקש מבעלים או ממנהל של השרת להתחבר.",
   "error.mcp.signInPageOnServerSwitch": "דף ההתחברות הזה נפתח רק בשרת. יש לעבור לשרת הזה, ואז לבחור שוב התחברות.",
-  "error.mcp.signInAppUnsupported": "השרת הזה אינו תומך באפליקציות התחברות. יש לעדכן את Dani Dex במארח.",
-  "error.mcp.redirectRelayed": "Dani Dex שלח את ההתחברות לשרת. אפשר לסגור את החלון הזה.",
+  "error.mcp.signInAppUnsupported": "השרת הזה אינו תומך באפליקציות התחברות. יש לעדכן את dani-dex במארח.",
+  "error.mcp.redirectRelayed": "dani-dex שלח את ההתחברות לשרת. אפשר לסגור את החלון הזה.",
   "error.mcp.relayEnded": "ההתחברות הזו הסתיימה. יש להתחיל אותה מחדש.",
   "error.mcp.signInLinkNotReady": "דף ההתחברות עוד לא נפתח. אפשר לנסות שוב בעוד רגע.",
-  "error.mcp.relayNoState": "דף ההתחברות של השרת אינו מגן על כתובת החזרה שלו, ולכן Dani Dex אינו פותח אותו במחשב הזה.",
+  "error.mcp.relayNoState": "דף ההתחברות של השרת אינו מגן על כתובת החזרה שלו, ולכן dani-dex אינו פותח אותו במחשב הזה.",
   "error.mcp.relayAddressInvalid": "זו אינה הכתובת שבסוף ההתחברות הזו. יש להעתיק את הכתובת המלאה מהדפדפן.",
 } as const satisfies PartialTranslation<typeof source>;

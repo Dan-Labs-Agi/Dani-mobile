@@ -24,7 +24,7 @@ export const messages = {
   "marketplace.description.apps": "에이전트가 사용하는 도구와 서비스를 연결하세요.",
   "marketplace.description.agents": "자체 지침과 스킬을 갖춘 바로 사용할 수 있는 에이전트입니다.",
   "marketplace.description.skills": "에이전트에게 작업이나 도구 사용법을 알려 주는 지침입니다.",
-  "marketplace.plugins.missing": "이 플러그인은 Dani Dex 카탈로그에 없어요.",
+  "marketplace.plugins.missing": "이 플러그인은 dani-dex 카탈로그에 없어요.",
   "marketplace.agents.loadingDetail": "에이전트 상세 정보 불러오는 중…",
   "marketplace.agents.skills": "스킬",
   "marketplace.agents.routines": "루틴",
@@ -34,9 +34,9 @@ export const messages = {
   "marketplace.agents.yours": "내 에이전트",
   "marketplace.agents.all": "모든 에이전트",
   "marketplace.agents.missing": "이 에이전트는 마켓플레이스에 없어요.",
-  "marketplace.agents.trust.reviewed": "다른 Dani Dex 사용자가 만들었어요. 공개 전에 dani-dex이 검토했어요.",
+  "marketplace.agents.trust.reviewed": "다른 dani-dex 사용자가 만들었어요. 공개 전에 dani-dex이 검토했어요.",
   "marketplace.agents.trust.reviewedBeforeAdd":
-    "다른 Dani Dex 사용자가 만들었어요. 공개 전에 dani-dex이 검토했어요.추가하면 나를 대신해 작업할 수 있어요.",
+    "다른 dani-dex 사용자가 만들었어요. 공개 전에 dani-dex이 검토했어요.추가하면 나를 대신해 작업할 수 있어요.",
   "marketplace.agents.trust.pending": "dani-dex이 검토하기 전에 제작자가 공유했어요.",
   "marketplace.agents.trust.pendingBeforeAdd":
     "dani-dex이 검토하기 전에 제작자가 공유했어요.추가하면 나를 대신해 작업할 수 있어요.",
@@ -82,8 +82,6 @@ export const messages = {
   "marketplace.app.attention": "확인 필요",
   "marketplace.app.partialTitle": "{name}이(가) 완료되지 않았어요",
   "marketplace.app.partialDescription": "일부 앱 또는 스킬이 설치되지 않았어요. 다시 연결하면 설치돼요.",
-  "marketplace.app.pausedTitle": "{name}이(가) 꺼져 있어요",
-  "marketplace.app.pausedDescription": "에이전트가 {name}의 도구를 받지 못해요. 다시 연결하면 켜져요.",
   "marketplace.app.notConnected": "연결 안 됨",
   "marketplace.app.paused": "일시 중지됨",
   "marketplace.app.custom": "MCP 서버",
@@ -95,48 +93,6 @@ export const messages = {
   "marketplace.app.whatsappTagline": "WhatsApp의 내 채팅 및 허용한 사람",
   "marketplace.app.bitwardenTagline": "공유 폴더의 로그인 정보로 사이트에 로그인",
   "marketplace.app.protonPassTagline": "공유 보관함의 로그인 정보로 사이트에 로그인",
-  "marketplace.xApp.title": "X",
-  "marketplace.xApp.tagline": "X에서 @openbot_을 멘션해 게시물에 답글을 달면 에이전트가 작업합니다",
-  "marketplace.xApp.description":
-    "X는 이 서버에 에이전트 하나를 추가하며, 이 에이전트의 이름도 X입니다. X에서 아무 게시물에나 답글을 달고 @openbot_을 멘션해 원하는 작업을 적으세요. 요약, 번역, 답글 초안 작성, 메모 저장, 리마인더 설정을 할 수 있습니다. Chrome용 dani-dex 확장 프로그램이 게시물을 읽어 X 에이전트에 보내고, 내 답글은 평소처럼 X에 게시됩니다. 응답은 dani-dex의 X 채팅에서 기다립니다. X 에이전트는 X에서 게시, 좋아요, 팔로우, 메시지 전송을 하지 않습니다.",
-  "marketplace.xApp.developer": "dani-dex",
-  "marketplace.xApp.notSetUp": "설정 안 됨",
-  "marketplace.xApp.setUp": "설정",
-  "marketplace.xApp.howTitle": "작동 방식",
-  "marketplace.xApp.howReplyTitle": "X에서 답글 달기.",
-  "marketplace.xApp.howReply":
-    "아무 게시물에나 답글을 달고 @openbot_을 멘션해 원하는 작업을 적으세요. 예: “@openbot_ 이거 요약해 줘”.",
-  "marketplace.xApp.howSendTitle": "확장 프로그램이 보냅니다.",
-  "marketplace.xApp.howSend":
-    "Chrome용 dani-dex이 게시물과 그 위의 게시물을 읽어 X 에이전트에 보냅니다. 내 답글은 평소처럼 X에 게시됩니다.",
-  "marketplace.xApp.howWorkTitle": "X가 작업합니다.",
-  "marketplace.xApp.howWork": "응답은 dani-dex의 X 채팅에서 기다립니다. X에는 dani-dex의 내용이 표시되지 않습니다.",
-  "marketplace.xApp.agentTitle": "에이전트",
-  "marketplace.xApp.agentDescription": "X는 X에서 보낸 각 게시물에 자체 채팅에서 답합니다.",
-  "marketplace.xApp.extensionTitle": "Chrome에서",
-  "marketplace.xApp.extensionDescription": "X는 Chrome용 dani-dex 확장 프로그램을 통해서만 작동합니다.",
-  "marketplace.xApp.extensionName": "Chrome용 dani-dex",
-  "marketplace.xApp.extensionNote":
-    "사이드 패널을 열고 이 서버에 로그인하세요. @openbot_으로 답글을 달 때만 게시물을 읽습니다.",
-  "marketplace.xApp.getExtension": "확장 프로그램 받기",
-  "marketplace.xApp.stepExtension": "확장 프로그램",
-  "marketplace.xApp.stepAgent": "에이전트",
-  "marketplace.xApp.next": "다음",
-  "marketplace.xApp.extensionStepTitle": "Chrome에 dani-dex 추가",
-  "marketplace.xApp.extensionStepDescription":
-    "확장 프로그램은 @openbot_으로 답글을 달 때 X의 게시물을 읽어 이 서버로 보냅니다.",
-  "marketplace.xApp.extensionStepStore": "Chrome Web Store에서 dani-dex 페이지 열기",
-  "marketplace.xApp.extensionStepAdd": "“Chrome에 추가” 클릭",
-  "marketplace.xApp.extensionStepSignIn": "dani-dex 사이드 패널을 열고 이 서버에 로그인",
-  "marketplace.xApp.agentStepTitle": "X 에이전트 추가",
-  "marketplace.xApp.agentStepDescription": "X는 X에서 보낸 게시물을 받습니다. dani-dex이 이 서버에 추가합니다.",
-  "marketplace.xApp.agentDoesReceive": "X에서 @openbot_으로 답글을 단 모든 게시물을 받습니다",
-  "marketplace.xApp.agentDoesWork": "요약, 번역, 답글 초안 작성, 메모 저장, 리마인더 설정",
-  "marketplace.xApp.agentDoesNoPost": "X에 게시하지 않습니다. 응답은 채팅에서 기다립니다",
-  "marketplace.xApp.addAgent": "에이전트 추가",
-  "marketplace.xApp.doneTitle": "X 준비 완료",
-  "marketplace.xApp.doneDescription":
-    "X에서 게시물에 답글을 달고 @openbot_을 멘션하세요. 응답은 X 채팅에서 기다립니다.",
   "marketplace.app.onePasswordCategory": "로그인 및 자격 증명 관리",
   "marketplace.app.yourApps": "내 앱",
   "marketplace.app.addCustom": "사용자 지정 추가",
@@ -170,9 +126,9 @@ export const messages = {
   "marketplace.app.setup.desktopConnected": "{address}에 연결됐어요.",
   "marketplace.app.setup.open": "로그인이나 키가 필요 없어요.",
   "marketplace.app.blocked.update":
-    "{host}의 Dani Dex 버전이 오래되어 앱을 연결할 수 없습니다. {host}의 dani-dex을 업데이트하거나 소유자에게 업데이트를 요청하세요.",
+    "{host}의 dani-dex 버전이 오래되어 앱을 연결할 수 없습니다. {host}의 dani-dex을 업데이트하거나 소유자에게 업데이트를 요청하세요.",
   "marketplace.app.blocked.member":
-    "{host}에서는 소유자나 관리자만 앱을 연결할 수 있습니다. 이들에게 {name} 연결을 요청하거나, 멤버도 앱을 연결할 수 있도록 {host}의 Dani Dex 업데이트를 요청하세요.",
+    "{host}에서는 소유자나 관리자만 앱을 연결할 수 있습니다. 이들에게 {name} 연결을 요청하거나, 멤버도 앱을 연결할 수 있도록 {host}의 dani-dex 업데이트를 요청하세요.",
   "marketplace.app.blocked.mac": "{name}은(는) dani-dex을 실행하는 Mac에서만 작동합니다.",
   "marketplace.app.connectAgain": "다시 연결",
   "marketplace.app.automation.askOnInstall": "설치할 때 macOS에 접근 요청",
@@ -238,7 +194,7 @@ export const messages = {
   "marketplace.plugin.cobrain.prompt.saveNote": "오늘 한 일과 남은 일을 Cobrain에 노트로 저장해 줘.",
   "marketplace.plugin.honcho.tagline": "모든 AI 도구에 걸친 나의 기억",
   "marketplace.plugin.honcho.description":
-    "Plastic Labs의 Honcho는 연결한 다른 AI 도구와 공유할 수 있는, 나에 대한 장기 기억을 에이전트에게 제공합니다. 에이전트는 배운 내용을 저장하고, Honcho는 이를 바탕으로 추론하여 나의 선호, 목표, 일하는 방식에 대한 모델을 만듭니다. 에이전트는 시작하기 전에 Honcho에게 질문합니다. Dani Dex 에이전트에도 자체 기억이 있습니다. Honcho는 다른 도구에서도 나를 따라오는 기억입니다. 에이전트가 저장한 메시지는 내 Honcho 계정으로 전송됩니다.",
+    "Plastic Labs의 Honcho는 연결한 다른 AI 도구와 공유할 수 있는, 나에 대한 장기 기억을 에이전트에게 제공합니다. 에이전트는 배운 내용을 저장하고, Honcho는 이를 바탕으로 추론하여 나의 선호, 목표, 일하는 방식에 대한 모델을 만듭니다. 에이전트는 시작하기 전에 Honcho에게 질문합니다. dani-dex 에이전트에도 자체 기억이 있습니다. Honcho는 다른 도구에서도 나를 따라오는 기억입니다. 에이전트가 저장한 메시지는 내 Honcho 계정으로 전송됩니다.",
   "marketplace.plugin.honcho.app": "하나의 MCP 서버로 Honcho 워크스페이스에 장기 기억을 저장하고 조회합니다.",
   "marketplace.plugin.honcho.prompt.recall":
     "시작하기 전에 내가 어떻게 일하는 것을 좋아하는지 Honcho가 무엇을 알고 있는지 물어봐 주세요.",
@@ -248,7 +204,7 @@ export const messages = {
   "marketplace.plugin.honcho.hint.apiKey": "app.honcho.dev에서 키를 만드세요.",
   "marketplace.plugin.hindsight.tagline": "시간이 지나며 배우는 기억",
   "marketplace.plugin.hindsight.description":
-    "Vectorize의 Hindsight는 Hindsight Cloud에 있는 장기 기억을 에이전트에게 제공합니다. 에이전트는 사실과 사건을 보존하고, 의미, 시간, 엔터티로 불러오며, 이를 되돌아보며 멘털 모델을 만듭니다. 기억은 뱅크에 보관되며, 에이전트는 프로젝트나 사람마다 뱅크를 만들 수 있습니다. Dani Dex 에이전트에도 자체 기억이 있습니다. Hindsight는 연결한 다른 AI 도구와 공유할 수 있는 기억입니다. 에이전트가 보존한 내용은 내 Hindsight Cloud 계정으로 전송됩니다.",
+    "Vectorize의 Hindsight는 Hindsight Cloud에 있는 장기 기억을 에이전트에게 제공합니다. 에이전트는 사실과 사건을 보존하고, 의미, 시간, 엔터티로 불러오며, 이를 되돌아보며 멘털 모델을 만듭니다. 기억은 뱅크에 보관되며, 에이전트는 프로젝트나 사람마다 뱅크를 만들 수 있습니다. dani-dex 에이전트에도 자체 기억이 있습니다. Hindsight는 연결한 다른 AI 도구와 공유할 수 있는 기억입니다. 에이전트가 보존한 내용은 내 Hindsight Cloud 계정으로 전송됩니다.",
   "marketplace.plugin.hindsight.app":
     "하나의 MCP 서버로 Hindsight Cloud 뱅크의 기억을 보존하고, 불러오고, 되돌아봅니다.",
   "marketplace.plugin.hindsight.prompt.recall":

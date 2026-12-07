@@ -11,16 +11,16 @@ export const messages = {
   "error.mcp.signInFileUnreadable": "Nie można odczytać pliku logowania MCP.",
   "error.mcp.signInFileTooLarge": "Plik logowania MCP jest za duży.",
   "error.mcp.unsupported": "Ten serwer nie obsługuje serwerów MCP.",
-  "error.mcp.signInOnHost": "Logowanie do serwera MCP działa tylko w Dani Dex na komputerze hosta.",
+  "error.mcp.signInOnHost": "Logowanie do serwera MCP działa tylko w dani-dex na komputerze hosta.",
   "error.mcp.signInPageOnServer":
     "Ta strona logowania otwiera się tylko na serwerze. Poproś właściciela lub administratora serwera o zalogowanie się.",
   "error.mcp.signInPageOnServerSwitch":
     "Ta strona logowania otwiera się tylko na serwerze. Przełącz się na ten serwer, a potem ponownie wybierz Zaloguj się.",
-  "error.mcp.signInAppUnsupported": "Ten serwer nie obsługuje aplikacji logowania. Zaktualizuj Dani Dex na hoście.",
-  "error.mcp.redirectRelayed": "Dani Dex wysłał logowanie do serwera. Możesz zamknąć to okno.",
+  "error.mcp.signInAppUnsupported": "Ten serwer nie obsługuje aplikacji logowania. Zaktualizuj dani-dex na hoście.",
+  "error.mcp.redirectRelayed": "dani-dex wysłał logowanie do serwera. Możesz zamknąć to okno.",
   "error.mcp.relayEnded": "To logowanie się zakończyło. Rozpocznij je ponownie.",
   "error.mcp.signInLinkNotReady": "Strona logowania nie jest jeszcze otwarta. Spróbuj ponownie za chwilę.",
   "error.mcp.relayNoState":
-    "Strona logowania serwera nie chroni swojego adresu powrotu, więc Dani Dex nie otworzy jej na tym komputerze.",
+    "Strona logowania serwera nie chroni swojego adresu powrotu, więc dani-dex nie otworzy jej na tym komputerze.",
   "error.mcp.relayAddressInvalid": "To nie jest adres z końca tego logowania. Skopiuj pełny adres z przeglądarki.",
 } as const satisfies PartialTranslation<typeof source>;

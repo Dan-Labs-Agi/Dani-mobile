@@ -53,7 +53,7 @@ export const messages = {
     "Папка {folder} находится в рабочем пространстве, поэтому {agent} уже может её изменять",
   "agentSettings.folders.inShared": "Папка {folder} находится в общей папке, поэтому {agent} уже может её изменять",
   "agentSettings.folders.inFolder": "Папка {folder} находится в уже добавленной папке {parent}",
-  "agentSettings.folders.protected": "Нельзя добавить папку {folder}: в ней данные Dani Dex или файлы других агентов",
+  "agentSettings.folders.protected": "Нельзя добавить папку {folder}: в ней данные dani-dex или файлы других агентов",
   "agentSettings.folders.missing": "На этом компьютере нет папки {folder}",
   "agentSettings.folders.limit": {
     one: "Можно добавить не больше {count} папки",
@@ -62,7 +62,6 @@ export const messages = {
     other: "Можно добавить не больше {count} папки",
   },
   "agentSettings.folders.browse.places": "Перейти",
-  "agentSettings.folders.browse.path": "Путь к папке",
   "agentSettings.folders.browse.home": "Домашняя папка",
   "agentSettings.folders.browse.parent": "Вверх: {folder}",
   "agentSettings.folders.browse.failed": "Не удалось открыть эту папку.",
@@ -118,7 +117,6 @@ export const messages = {
   "agentSettings.backupModels.limited": "Лимит использования исчерпан · пропущена",
   "agentSettings.backupModels.unavailable": "Сейчас недоступна · пропущена",
   "agentSettings.backupModels.withAccount": "{model} · {account}",
-  "agentSettings.backupModels.withProvider": "{model} · {provider}",
   "agentSettings.backupModels.note":
     "Если лимит использования остановит {name} после начала работы, {name} продолжит ту же работу на первой доступной модели из списка. Когда лимит закончится или через 10 минут после ошибки провайдера, {name} вернётся к {model}.",
   "agentSettings.groups.brain": "Мозг",
@@ -150,7 +148,17 @@ export const messages = {
   "agentSettings.avatar.replaceImage": "Заменить изображение",
   "agentSettings.avatar.uploadImage": "Загрузить изображение",
   "agentSettings.avatar.imageHint": "PNG, JPEG, GIF или WebP · квадратная обрезка",
+  "agentSettings.avatar.resetToId": "Сбросить до ID",
   "agentSettings.avatar.shape": "Форма",
+  "agentSettings.avatar.shuffle": "Случайное лицо",
+  "agentSettings.avatar.style": "Стиль аватара",
+  "agentSettings.avatar.stylePlush": "Плюш",
+  "agentSettings.avatar.styleFlat": "Плоский",
+  "agentSettings.avatar.shapes": "Формы аватара",
+  "agentSettings.avatar.shapeOption": "Форма {number}",
+  "agentSettings.avatar.eyes": "Глаза",
+  "agentSettings.avatar.eyesLabel": "Глаза аватара",
+  "agentSettings.avatar.eyesOption": "Глаза {number}",
   "agentSettings.avatar.color": "Цвет",
   "agentSettings.avatar.colorLabel": "Цвет аватара",
   "agentSettings.avatar.autoColor": "Автоматический цвет аватара",
@@ -170,7 +178,7 @@ export const messages = {
   "agentSettings.runtime.fullAccessNote":
     "Агент работает с полным доступом к компьютеру из своего рабочего пространства и общей папки.",
   "agentSettings.runtime.askNote":
-    "Агент спрашивает вас, прежде чем использовать инструмент Dani Dex или опубликовать сайт, а также когда его провайдер запрашивает одобрение.",
+    "Агент спрашивает вас, прежде чем использовать инструмент dani-dex или опубликовать сайт, а также когда его провайдер запрашивает одобрение.",
   "agentSettings.runtime.fullNote": "Агент действует без подтверждения, кроме вопросов, которые он задаёт вам.",
 
   "agentSettings.access.workspace": "Рабочее пространство",
@@ -206,13 +214,9 @@ export const messages = {
   "agentSettings.deleteHistory.button": "Удалить",
   "agentSettings.deleteHistory.confirmTitle": "Удалить историю чата с {name}?",
   "agentSettings.deleteHistory.confirmDescription":
-    "Все сообщения и файлы этого чата будут удалены из Dani Dex, и агент их забудет. Это нельзя отменить. Побочные ветки, инструкции, модель, инструменты, воспоминания, рабочая папка и браузер не изменятся.",
+    "Все сообщения и файлы этого чата будут удалены из dani-dex, и агент их забудет. Это нельзя отменить. Побочные ветки, инструкции, модель, инструменты, воспоминания, рабочая папка и браузер не изменятся.",
   "agentSettings.deleteHistory.confirm": "Удалить историю",
   "agentSettings.deleteHistory.failed": "Не удалось удалить историю.",
-  "agentSettings.deleteAgent.title": "Удалить агента",
-  "agentSettings.deleteAgent.description":
-    "Агент, его чат, память, регулярные задачи и рабочее пространство удаляются из dani-dex.",
-  "agentSettings.deleteAgent.button": "Удалить",
 
   "agentSettings.fullAccess.title": "Дать этому агенту полный доступ?",
   "agentSettings.fullAccess.askTitle": "Разрешить этому агенту работать за пределами рабочего пространства?",
@@ -262,7 +266,7 @@ export const messages = {
   "agentSettings.runtime.workspaceEnforcedClaude":
     "Изменение файла за пределами рабочего пространства сначала требует вашего подтверждения. Команда не может записывать за его пределами.",
   "agentSettings.runtime.workspaceUnlimited":
-    "Управление компьютером и браузер Dani Dex не ограничены; управление компьютером можно отключить ниже.",
+    "Управление компьютером и браузер dani-dex не ограничены; управление компьютером можно отключить ниже.",
   "agentSettings.computerUse.title": "Управление компьютером",
   "agentSettings.computerUse.description": "Разрешить этому агенту управлять приложениями на этом компьютере",
   "agentSettings.automation.title": "Локальные скрипты",
@@ -273,7 +277,7 @@ export const messages = {
     "Агент может начать новый чат, когда его чат становится длинным. Сначала он сохраняет заметки.",
   "agentSettings.quickAcknowledgement.title": "Показывать план перед долгими задачами",
   "agentSettings.quickAcknowledgement.description": "Перед долгой задачей агент показывает свой план.",
-  "agentSettings.builtinMemory.title": "Память Dani Dex",
+  "agentSettings.builtinMemory.title": "Память dani-dex",
   "agentSettings.builtinMemory.description":
     "Агент сохраняет и читает свою память. Выключите, чтобы использовать только приложение памяти, например Mem0. Сохранённая память остаётся.",
   "agentSettings.browserProfile.label": "Профиль браузера",

@@ -11,17 +11,17 @@ export const messages = {
   "error.mcp.signInFileUnreadable": "Файл входа MCP не читается.",
   "error.mcp.signInFileTooLarge": "Файл входа MCP слишком большой.",
   "error.mcp.unsupported": "Этот сервер не поддерживает серверы MCP.",
-  "error.mcp.signInOnHost": "Войти в сервер MCP можно только в Dani Dex на компьютере-хосте.",
+  "error.mcp.signInOnHost": "Войти в сервер MCP можно только в dani-dex на компьютере-хосте.",
   "error.mcp.signInPageOnServer":
     "Эта страница входа открывается только на сервере. Попросите владельца или администратора сервера выполнить вход.",
   "error.mcp.signInPageOnServerSwitch":
     "Эта страница входа открывается только на сервере. Переключитесь на этот сервер, затем снова выберите «Войти».",
-  "error.mcp.signInAppUnsupported": "Этот сервер не поддерживает приложения входа. Обновите Dani Dex на хосте.",
-  "error.mcp.redirectRelayed": "Dani Dex отправил вход на сервер. Это окно можно закрыть.",
+  "error.mcp.signInAppUnsupported": "Этот сервер не поддерживает приложения входа. Обновите dani-dex на хосте.",
+  "error.mcp.redirectRelayed": "dani-dex отправил вход на сервер. Это окно можно закрыть.",
   "error.mcp.relayEnded": "Этот вход завершён. Начните его снова.",
   "error.mcp.signInLinkNotReady": "Страница входа ещё не открыта. Повторите попытку через несколько секунд.",
   "error.mcp.relayNoState":
-    "Страница входа сервера не защищает свой обратный адрес, поэтому Dani Dex не открывает её на этом компьютере.",
+    "Страница входа сервера не защищает свой обратный адрес, поэтому dani-dex не открывает её на этом компьютере.",
   "error.mcp.relayAddressInvalid":
     "Это не тот адрес, которым завершается этот вход. Скопируйте полный адрес из браузера.",
 } as const satisfies PartialTranslation<typeof source>;

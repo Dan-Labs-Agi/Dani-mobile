@@ -177,7 +177,6 @@ export const messages = {
   "chat.marker.settingLink": "Toonde een instelling",
   "chat.settingLink.desktopOnly": "Open hem in de dani-dex-app op je computer.",
   "chat.settingLink.agentChatOnly": "Open hem in je chat met deze agent.",
-  "chat.settingLink.adminOnly": "Alleen de servereigenaar of een beheerder kan deze instelling wijzigen.",
   "chat.marker.skillSuggestion": "Stelde een vaardigheid voor",
   "chat.marker.mcpSignIn": "Vroeg je in te loggen bij een MCP-server",
   "chat.marker.serverInstall": "Heeft een opdracht gemaakt om een server te installeren",
@@ -485,7 +484,7 @@ export const messages = {
   "chat.suggestion.detailsNamed": "{name} openen in de marktplaats",
   "chat.suggestion.dismissed": "Suggestie {name} genegeerd.",
   "chat.suggestion.undo": "Ongedaan maken",
-  "chat.suggestion.localOnly": "Koppel {name} in Dani Dex op je eigen computer.",
+  "chat.suggestion.localOnly": "Koppel {name} in dani-dex op je eigen computer.",
   "chat.suggestion.unavailable": "Deze server kan {name} niet koppelen.",
   "chat.suggestion.notAllowed": "Alleen de servereigenaar of een beheerder kan {name} verbinden.",
   "chat.mcpSignIn.signIn": "Inloggen",
@@ -530,26 +529,17 @@ export const messages = {
   "chat.feedbackSent.keep": "Bewaren",
   "chat.feedbackSent.removing": "Verwijderen…",
   "chat.feedbackSent.removeFailed":
-    "Dani Dex kon hem niet verwijderen. Controleer je verbinding en probeer het opnieuw.",
-  "chat.feedbackSent.removeSignedOut": "Log in bij Dani Dex om hem te verwijderen.",
+    "dani-dex kon hem niet verwijderen. Controleer je verbinding en probeer het opnieuw.",
+  "chat.feedbackSent.removeSignedOut": "Log in bij dani-dex om hem te verwijderen.",
   "chat.feedbackSent.removeNotYours":
-    "Dani Dex kan deze melding niet verwijderen. Hij is verstuurd voordat meldingen verwijderd konden worden, of met een ander account.",
-  "chat.feedbackSent.removeUnavailable": "Dani Dex kan nu geen meldingen verwijderen. Probeer het later opnieuw.",
+    "dani-dex kan deze melding niet verwijderen. Hij is verstuurd voordat meldingen verwijderd konden worden, of met een ander account.",
+  "chat.feedbackSent.removeUnavailable": "dani-dex kan nu geen meldingen verwijderen. Probeer het later opnieuw.",
   "chat.feedbackSent.removeLimited": "Te veel pogingen. Wacht een minuut en probeer het dan opnieuw.",
-  "chat.feedbackSent.removeNotFound": "Dani Dex kan deze melding niet vinden in de chat.",
+  "chat.feedbackSent.removeNotFound": "dani-dex kan deze melding niet vinden in de chat.",
   "chat.feedbackSent.removeMoved":
-    "Dani Dex kan deze melding niet verwijderen. Hij is naar een andere plek op GitHub verplaatst. Vraag het dani-dex-team om hem te verwijderen.",
+    "dani-dex kan deze melding niet verwijderen. Hij is naar een andere plek op GitHub verplaatst. Vraag het dani-dex-team om hem te verwijderen.",
   "chat.feedbackWithdrawn.title": "Melding verwijderd",
   "chat.feedbackWithdrawn.badge": "Verwijderd",
   "chat.feedbackWithdrawn.body":
     "Je melding staat niet meer op GitHub. Vraag de agent om een verbeterde melding te sturen.",
-  "chat.remoteContent.pictureNotLoaded":
-    "Afbeelding van {host}. Niet geladen, omdat externe inhoud uit staat op deze server.",
-  "chat.remoteContent.loadPicture": "Afbeelding laden",
-  "chat.remoteContent.diagramNotDrawn":
-    "Dit diagram kan een afbeelding van een andere website laden. Het is niet getekend, omdat externe inhoud uit staat op deze server.",
-  "chat.remoteContent.loadDiagram": "Diagram laden",
-  "chat.remoteContent.pageStatic":
-    "Getoond zonder scripts en externe inhoud, omdat externe inhoud uit staat op deze server.",
-  "chat.remoteContent.runPage": "Pagina starten",
 } as const satisfies PartialTranslation<typeof source>;

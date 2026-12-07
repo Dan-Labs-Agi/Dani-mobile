@@ -14,7 +14,7 @@ export const messages = defineMessages("settings", {
   "settings.appearance.transparentWindow.description":
     "Show the blurred desktop behind the window. Websites and menus then use the app theme.",
   "settings.interfaceSize.title": "Interface size",
-  "settings.interfaceSize.description": "The size of text and controls in Dani Dex.",
+  "settings.interfaceSize.description": "The size of text and controls in dani-dex.",
   "settings.interfaceFont.title": "Interface font",
   "settings.interfaceFont.description": "The font of menus, chats and settings.",
   "settings.interfaceFont.default": "Default (Inter)",
@@ -27,6 +27,8 @@ export const messages = defineMessages("settings", {
   "settings.backgroundBlur.description": "Blur behind menus and dialogs. It starts off on a computer with no GPU.",
   "settings.movingFaces.title": "Moving agent faces",
   "settings.movingFaces.description": "Agent faces blink and move. They start still on a computer with no GPU.",
+  "settings.startupAnimation.title": "Startup animation",
+  "settings.startupAnimation.description": "Show the agent animation while Dani Dex opens.",
   "settings.logoColor.title": "Logo color",
   "settings.logoColor.description": "Shown in the Dock, the taskbar and the Dynamic Island.",
   "settings.logoColor.buildNote": "This build keeps its own logo color. The choice applies to the release app.",
@@ -107,8 +109,7 @@ export const messages = defineMessages("settings", {
   "settings.quitGuard.always": "Always",
   "settings.quitGuard.never": "Never",
   "settings.externalLinks.title": "Open external links in",
-  "settings.externalLinks.description":
-    "Links in chats, sign-in pages and billing pages open here. With dani-dex, only links in the main window's chats with agents on this computer open in dani-dex. Other links open in the default browser.",
+  "settings.externalLinks.description": "Links in chats, sign-in pages and billing pages open here.",
   "settings.externalLinks.defaultBrowser": "Default browser",
   "settings.externalLinks.openbot": "Dani Dex",
   "settings.externalLinks.defaultBrowserNamed": "Default browser ({name})",
@@ -179,7 +180,7 @@ export const messages = defineMessages("settings", {
     "The most messages and routine runs that local scripts can send each agent in one hour.",
   "settings.backgroundProcesses.title": "Background processes",
   "settings.backgroundProcesses.description":
-    "Programs that agents started and left running, such as dev servers. They keep running after the chat ends and after you quit Dani Dex.",
+    "Programs that agents started and left running, such as dev servers. They keep running after the chat ends and after you quit dani-dex.",
   "settings.backgroundProcesses.empty": "No programs from agents are running.",
   "settings.backgroundProcesses.loadFailed": "The background processes could not be read.",
   "settings.backgroundProcesses.noAgent": "No agent",
@@ -238,8 +239,9 @@ export const messages = defineMessages("settings", {
   "settings.notch.show.description": "Show agent activity and items that need attention at the top of each display.",
   "settings.notch.xwayland.title": "Restart needed",
   "settings.notch.xwayland.description":
-    "On Wayland, dani-dex must use XWayland to show the Dynamic Island above other apps. Until then, the island does not show.",
-  "settings.notch.xwayland.unsupported": "On this Wayland desktop, the Dynamic Island cannot show above other apps.",
+    "On Wayland, Dani Dex must use XWayland to show the Dynamic Island above other apps. Until then, the island does not show.",
+  "settings.notch.xwayland.unsupported":
+    "On Wayland without XWayland, the Dynamic Island cannot show above other apps.",
   "settings.notch.xwayland.restart": "Restart",
   "settings.notch.idle.title": "Show idle island",
   "settings.notch.idle.description": "Show the Dani Dex logo and greeting when no status is active.",
@@ -269,11 +271,8 @@ export const messages = defineMessages("settings", {
   "settings.agentDock.xwayland.description":
     "On Wayland, Dani Dex must use XWayland to show the dock above other apps. Until then, the dock shows in the Dani Dex window.",
   "settings.agentDock.xwayland.unsupported":
-    "On this Wayland desktop, the dock cannot show above other apps. It shows in the dani-dex window.",
+    "On Wayland without XWayland, the dock cannot show above other apps. It shows in the Dani Dex window.",
   "settings.agentDock.xwayland.restart": "Restart",
-  "settings.agentDock.noCompositor.title": "Shown in the dani-dex window",
-  "settings.agentDock.noCompositor.description":
-    "Your desktop cannot show see-through windows, so the dock shows in the dani-dex window. To show it above other apps, turn on desktop effects (a compositor) in your system settings, then restart dani-dex.",
   "settings.agentDock.display.title": "Display",
   "settings.agentDock.display.description":
     "If that display is not connected, the dock goes to the display of the Dani Dex window.",
@@ -321,7 +320,7 @@ export const messages = defineMessages("settings", {
   "settings.tab.computerUse.description":
     "Let agents on this computer's Dani Dex see and use its apps. Agents on another server use that server's computer.",
   "settings.tab.profile.title": "Profile",
-  "settings.tab.profile.description": "Manage how you appear in Dani Dex.",
+  "settings.tab.profile.description": "Manage how you appear in dani-dex.",
   "settings.tab.mobileConnect.title": "Mobile Connect",
   "settings.tab.mobileConnect.description": "Sign in securely on your phone.",
   "settings.tab.dynamicIsland.title": "Dynamic Island",
@@ -356,9 +355,6 @@ export const messages = defineMessages("settings", {
   "settings.mobileConnect.phones.title": "Your phones",
   "settings.mobileConnect.phones.description": "Phones that use Dani Dex with this account.",
   "settings.mobileConnect.phones.add": "Add phone",
-  "settings.mobileConnect.glasses.title": "Glasses",
-  "settings.mobileConnect.glasses.description": "Use Dani glasses with your agents from this computer.",
-  "settings.mobileConnect.glasses.button": "Connect Glasses, coming soon",
   "settings.mobileConnect.phones.empty.title": "No phones yet",
   "settings.mobileConnect.phones.empty.description": "Chat with your agents and follow their work from your phone.",
   "settings.mobileConnect.devices.lastActive": "Last active: {time}",
@@ -432,7 +428,7 @@ export const messages = defineMessages("settings", {
   "settings.mobileConnect.route.private.title": "Private network",
   "settings.mobileConnect.route.private.tailscale": "Tailscale found",
   "settings.mobileConnect.route.private.description":
-    "Tailscale or this Wi-Fi. Devices still sign in with Dani Dex. Chats and files never go through Dani Dex servers, and devices connect only on that network.",
+    "Tailscale or this Wi-Fi. Devices still sign in with dani-dex. Chats and files never go through Dani Dex servers, and devices connect only on that network.",
   "settings.mobileConnect.route.error.load": "Could not load how devices connect.",
   "settings.mobileConnect.route.error.save": "Could not change how devices connect.",
   "settings.mobileConnect.disconnectInfo.description":
@@ -509,7 +505,7 @@ export const messages = defineMessages("settings", {
   "settings.profile.models.title": "Model usage",
   "settings.profile.account.title": "Account",
   "settings.profile.email.title": "Email",
-  "settings.profile.email.description": "Used to sign in to Dani Dex.",
+  "settings.profile.email.description": "Used to sign in to dani-dex.",
   "settings.profile.sessions.title": "Account sessions",
   "settings.profile.sessions.description":
     "Sessions stay signed in until you log out or disconnect them. Disconnecting also ends this account's active remote connections.",
@@ -557,7 +553,7 @@ export const messages = defineMessages("settings", {
   "settings.updates.status.staged": "{target} is rolling out to some computers. Check for updates to get it now.",
   "settings.updates.status.checkFailed": "Dani Dex could not check for updates. Try again.",
   "settings.updates.status.unsupported": "Updates are unavailable in this build.",
-  "settings.updates.actionFailed": "Could not update Dani Dex.",
+  "settings.updates.actionFailed": "Could not update dani-dex.",
   "settings.updates.autoInstall.title": "Install updates automatically",
   "settings.updates.autoInstall.description":
     "Dani Dex restarts into a downloaded update when the agents are idle. Members of your servers are disconnected for a short time.",
@@ -696,14 +692,6 @@ export const messages = defineMessages("settings", {
     "Sends each recording to Groq when you stop. Fast, and knows many languages. Uses your own API key, and Groq bills each use.",
   "settings.voice.model.groqLarge.description":
     "Sends each recording to Groq when you stop. More accurate than turbo, but slower. Uses your own API key, and Groq bills each use.",
-  "settings.voice.model.cartesiaInk.description":
-    "Sends each recording to Cartesia when you stop. Uses your own API key, and Cartesia bills each use.",
-  "settings.voice.model.fishPro.description":
-    "Sends each recording to Fish Audio when you stop. The more accurate model. Uses your own API key, and Fish Audio bills each use.",
-  "settings.voice.model.fish.description":
-    "Sends each recording to Fish Audio when you stop. Best for short recordings. Uses your own API key, and Fish Audio bills each use.",
-  "settings.voice.model.gradium.description":
-    "Sends each recording to Gradium when you stop. Knows English, French, German, Spanish and Portuguese. Uses your own API key, and Gradium bills each use.",
   "settings.voice.apiKey.placeholder": "Paste the key",
   "settings.voice.apiKey.save": "Save key",
   "settings.voice.apiKey.remove": "Remove key",
@@ -729,28 +717,9 @@ export const messages = defineMessages("settings", {
     "The best quality, in more than 90 languages, and slow. Sends the reply text to ElevenLabs. Uses your own API key, and ElevenLabs bills each use.",
   "settings.voice.speech.model.xai.description":
     "Sends the reply text to xAI. Uses your own API key, and xAI bills each use.",
-  "settings.voice.speech.model.cartesia.description":
-    "Sends the reply text to Cartesia. Uses your own API key, and Cartesia bills each use.",
-  "settings.voice.speech.model.fish.description":
-    "Sends the reply text to Fish Audio. Uses your own API key, and Fish Audio bills each use.",
-  "settings.voice.speech.model.gradium.description":
-    "Sends the reply text to Gradium. Uses your own API key, and Gradium bills each use.",
-  "settings.voice.speech.model.sarvam.description":
-    "Sends the reply text to Sarvam. Uses your own API key, and Sarvam bills each use.",
-  "settings.voice.speech.model.gemini.description":
-    "Sends the reply text to Google Gemini. Uses your own API key from Google AI Studio, which has a free tier.",
   "settings.voice.speech.serverSpeaks": "Your voice server reads replies aloud now.",
   "settings.voice.speech.section": "Spoken replies",
   "settings.voice.speech.model.description": "Reads replies aloud on this computer, in 31 languages.",
-  "settings.voice.duplex.title": "Full-duplex voice (beta)",
-  "settings.voice.duplex.description":
-    "Talk and listen at the same time. Speak over a reply to cut it off. Uses the free OpenCode chat tier.",
-  "settings.voice.duplexChat.title": "Full-duplex chat model",
-  "settings.voice.duplexChat.description":
-    "The chat model that answers in a full-duplex voice conversation. OpenCode is free. Groq and Gemini use your own API key.",
-  "settings.voice.duplexChat.model.opencode": "OpenCode (free)",
-  "settings.voice.duplexChat.model.groq": "Groq (your key)",
-  "settings.voice.duplexChat.model.gemini": "Gemini (your key)",
   "settings.voice.speech.readReplies.title": "Read replies aloud",
   "settings.voice.speech.readReplies.description":
     "When you dictate a message, the reply is read aloud. Dictate again to stop it.",
@@ -760,11 +729,6 @@ export const messages = defineMessages("settings", {
   "settings.voice.speech.codexLive.serverDescription":
     "Voice conversations with any agent use OpenAI live voice with the Codex sign-in of the server. Your voice, your requests and the agent's replies go to OpenAI.",
   "settings.voice.speech.speed.title": "Speed",
-  "settings.voice.cloud.model": "Model",
-  "settings.voice.cloud.free": "Free",
-  "settings.voice.cloud.paid": "Paid, uses your key",
-  "settings.voice.cloud.voiceId": "Voice ID",
-  "settings.voice.cloud.voiceIdPlaceholder": "Custom voice ID (optional)",
   "settings.voice.speech.voice.title": "Voice",
   "settings.voice.speech.voice.female": "Female voice {number}",
   "settings.voice.speech.voice.male": "Male voice {number}",

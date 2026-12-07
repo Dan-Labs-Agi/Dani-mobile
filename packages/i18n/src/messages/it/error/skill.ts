@@ -44,8 +44,7 @@ export const messages = {
   "error.skill.publishUntracked":
     "{name} è stata installata prima del tracciamento della versione esatta. Aggiornala o riparala prima di pubblicare.",
   "error.skill.tooManySkills": "Un agente può avere fino a {limit} skill.",
-  "error.skill.ownSkillExists":
-    "Questo agente ha già una propria skill chiamata {slug}. Chiedi all'agente di rinominare o eliminare quella skill, poi aggiungi di nuovo questa skill.",
+  "error.skill.unmanagedExists": "Esiste già una skill non gestita in {path}.",
   "error.skill.managedSlug": "dani-dex dà a ogni agente la propria skill {slug}. Dai un altro nome a questa skill.",
   "error.skill.templateMarkdownTooLarge": "{name}: SKILL.md è più grande di 64 KB. Accorcialo prima di pubblicare.",
   "error.skill.localNoRevisions": "La skill locale non ha revisioni pubblicate.",
@@ -63,12 +62,12 @@ export const messages = {
   "error.skill.pathSymlink": "I percorsi delle skill non possono contenere link simbolici.",
   "error.skill.folderNotRead": "{provider} non legge {folder}. Copia questa cartella in {target}.",
   "error.skill.githubLinkInvalid": "Incolla un link a un repository o a una cartella di GitHub.",
-  "error.skill.githubNotFound": "Dani Dex non può aprire {repository}. Il repository è privato o non esiste.",
+  "error.skill.githubNotFound": "dani-dex non può aprire {repository}. Il repository è privato o non esiste.",
   "error.skill.githubNoSkills": "Non c'è nessun SKILL.md in {folder}.",
-  "error.skill.githubUnavailable": "Dani Dex non può leggere GitHub ora. Riprova più tardi.",
+  "error.skill.githubUnavailable": "dani-dex non può leggere GitHub ora. Riprova più tardi.",
   "error.skill.githubRateLimited":
-    "GitHub limita quanto spesso Dani Dex può leggerlo senza un account. Riprova tra un'ora.",
-  "error.skill.githubTooLarge": "Dani Dex non può leggere tutti i file di {repository}. Il repository è troppo grande.",
+    "GitHub limita quanto spesso dani-dex può leggerlo senza un account. Riprova tra un'ora.",
+  "error.skill.githubTooLarge": "dani-dex non può leggere tutti i file di {repository}. Il repository è troppo grande.",
   "error.skill.githubHostTooOld": "Aggiorna questo server per aggiungere skill da GitHub.",
   "error.skill.publishGithub": "{name} proviene da GitHub. Puoi pubblicare solo le skill che hai creato.",
 } as const satisfies PartialTranslation<typeof source>;
