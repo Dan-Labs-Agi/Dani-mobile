@@ -21,7 +21,7 @@ export async function installDirectApk(): Promise<void> {
       }
     });
     const result = await download.downloadAsync();
-    if (!result || result.status !== 200) throw new Error(`The download answered ${result?.status ?? "nothing"}.`);
+    if (result?.status !== 200) throw new Error(`The download answered ${result?.status ?? "nothing"}.`);
     const apk = new File(result.uri);
     const expected = Number((await fetch(DIRECT_APK_URL, { method: "HEAD" })).headers.get("content-length"));
     if (expected > 0 && apk.size !== expected) {
