@@ -20,6 +20,7 @@ import Animated, {
   withTiming,
 } from "react-native-reanimated";
 import { scheduleOnRN } from "react-native-worklets";
+import { CharacterImage } from "@/features/agents/components/character-image";
 import { usePlushFrame } from "@/features/agents/components/use-plush-frame";
 import { loadedPlushArt, loadPlushArt, plushPixels } from "@/features/agents/model/plush/plush-assets";
 import { type PlushArt, recordPlush } from "@/features/agents/model/plush/plush-draw";
@@ -55,24 +56,6 @@ interface BloubAvatarProps extends AgentPhotoProps {
 }
 
 type PlushTransition = "pop" | "cut";
-
-const CHIEF_ART = require("../../../../assets/chief/dani-chief.webp");
-
-// The six original Dani Dex characters for every agent that is not Chief. The same agent always gets the same one.
-const CHARACTER_ART = [
-  require("../../../../assets/characters/bow.webp"),
-  require("../../../../assets/characters/cap.webp"),
-  require("../../../../assets/characters/shades.webp"),
-  require("../../../../assets/characters/sprout.webp"),
-  require("../../../../assets/characters/sweep.webp"),
-  require("../../../../assets/characters/tuft.webp"),
-];
-
-function characterArt(seed: string) {
-  let hash = 0;
-  for (const char of seed) hash = (hash * 31 + char.charCodeAt(0)) >>> 0;
-  return CHARACTER_ART[hash % CHARACTER_ART.length];
-}
 
 export function BloubAvatar({
   activityMood,
@@ -150,21 +133,14 @@ export const BloubAvatarPreview = memo(function BloubAvatarPreview(
       size={size}
       rings={props.rings ? !props.disconnected && avatarMoodPresentation(props.mood ?? "idle").rings : undefined}
     >
-      {props.chief ? (
-        <Image
-          source={CHIEF_ART}
-          contentFit="contain"
-          style={{ width: size, height: size, opacity: props.disconnected ? 0.5 : 1 }}
-          accessibilityLabel="Chief"
-        />
-      ) : (
-        <Image
-          source={characterArt(props.seed)}
-          contentFit="contain"
-          style={{ width: size, height: size, opacity: props.disconnected ? 0.5 : 1 }}
-          accessibilityLabel="Agent"
-        />
-      )}
+      <CharacterImage
+        seed={props.seed}
+        hue={props.hue}
+        color={props.color ?? null}
+        size={size}
+        chief={props.chief ?? false}
+        opacity={props.disconnected ? 0.5 : 1}
+      />
     </AgentPhoto>
   );
 });
@@ -447,18 +423,7 @@ export const AvatarThumbnail = memo(function AvatarThumbnail({
       pointerEvents="none"
       style={{ width: size, height: size, opacity: disconnected ? DISCONNECTED_APPEARANCE.opacity : 1 }}
     >
-      <View style={{ position: "absolute", left: (size - drawn) / 2, top: (size - drawn) / 2 }}>
-        <PlushPicture
-          seed={seed}
-          hue={hue}
-          color={color}
-          mood="idle"
-          size={drawn}
-          pixels={plushPixels(drawn, PixelRatio.get())}
-          saturation={disconnected ? DISCONNECTED_APPEARANCE.saturation : 1}
-          crossfade={animateColor}
-        />
-      </View>
+      <CharacterImage seed={seed} hue={hue} color={color} size={size} />
     </View>
   );
 });
