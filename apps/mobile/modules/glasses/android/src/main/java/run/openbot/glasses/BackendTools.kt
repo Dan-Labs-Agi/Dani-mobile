@@ -21,7 +21,7 @@ class BackendTools(context: Context, private val log: (String) -> Unit, private 
     private val prefs = context.getSharedPreferences(GLASSES_PREFS, Context.MODE_PRIVATE)
 
     companion object {
-        const val DEFAULT_BACKEND_URL = "https://dani-sandbox-4.tailc62d47.ts.net:10000"
+        const val DEFAULT_BACKEND_URL = ""
     }
     private val baseUrl: String get() = prefs.getString("backendUrl", DEFAULT_BACKEND_URL).orEmpty().trim().trimEnd('/')
     private val deviceToken: String get() = KeyStoreSecrets.decrypt(prefs.getString("backendToken", "").orEmpty()).trim()
@@ -44,7 +44,7 @@ class BackendTools(context: Context, private val log: (String) -> Unit, private 
      */
     fun agentChat(message: String): JSONObject = try {
         if (!connected) throw NotConfigured()
-        val body = JSONObject().put("message", message).put("conversation_id", "som")
+        val body = JSONObject().put("message", message).put("conversation_id", "glasses")
         val request = Request.Builder()
             .url("$baseUrl/v1/agent")
             .header("authorization", "Bearer $deviceToken")
