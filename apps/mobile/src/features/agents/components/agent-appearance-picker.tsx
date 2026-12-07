@@ -109,18 +109,12 @@ export function AgentAppearancePicker({
   const { shape, expression } = bloubAvatarProfile(seed, null);
   const resetSeed = useMemo(() => avatarDefaultSeed(faceKey, style), [faceKey, style]);
 
+  // Picking a character never touches the colour: what was picked stays what renders.
   const selectSeed = useCallback(
     (next: string) => {
-      if (next === seed) return;
-      const nextColor = avatarHeadColor(next, null);
-      if (color === null && hue === null && nextColor !== targetColor) {
-        onColorChange({ hue: avatarHueForColor(targetColor), color: null });
-      } else if (color === null && next === faceKey && hue === avatarHueForColor(nextColor)) {
-        onColorChange({ hue: null, color: null });
-      }
-      onSeedChange(next);
+      if (next !== seed) onSeedChange(next);
     },
-    [color, faceKey, hue, onColorChange, onSeedChange, seed, targetColor],
+    [onSeedChange, seed],
   );
   const selectFace = useCallback(
     (change: Partial<AvatarFace> & { style?: AvatarStyle }) => {
