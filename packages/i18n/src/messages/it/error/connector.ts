@@ -2,7 +2,7 @@ import type { PartialTranslation } from "../../../message";
 import type { messages as source } from "../../en/error/connector";
 
 export const messages = {
-  "error.connector.githubUnavailable": "Questa build di Dani Dex non ha una GitHub App.",
+  "error.connector.githubUnavailable": "Questa build di dani-dex non ha una GitHub App.",
   "error.connector.githubDenied": "L'accesso a GitHub è stato rifiutato.",
   "error.connector.githubCodeExpired": "Il codice di GitHub è scaduto. Connetti di nuovo GitHub.",
   "error.connector.githubDeviceFlowDisabled": "La GitHub App non consente l'accesso tramite dispositivo.",
@@ -14,56 +14,21 @@ export const messages = {
   "error.connector.githubExpired": "La connessione a GitHub è scaduta. Connetti di nuovo GitHub.",
   "error.connector.githubFileUnreadable": "Il file di connessione a GitHub non è leggibile.",
   "error.connector.githubFileTooLarge": "Il file di connessione a GitHub è troppo grande.",
-  "error.connector.nearSignIn": "Accedi a dani-dex per usare il wallet crypto.",
-  "error.connector.nearServiceUnavailable": "Il servizio del wallet crypto non è disponibile. Riprova più tardi.",
-  "error.connector.nearWalletNotFound": "Questo wallet non appartiene a questo account o server dani-dex.",
-  "error.connector.nearWalletLimit": "Troppi nuovi wallet oggi. Riprova domani.",
-  "error.connector.nearProviderBusy": "NEAR Intents non risponde al momento. Riprova tra qualche minuto.",
-  "error.connector.nearNoWallet":
-    "Nessun wallet crypto configurato. Configuralo in Impostazioni server > Vault > Crypto.",
-  "error.connector.nearWalletExists": "Un wallet crypto è già configurato.",
-  "error.connector.nearFrozen":
-    "I pagamenti dal wallet crypto sono in pausa. Riprendili in Impostazioni server > Vault > Crypto.",
-  "error.connector.nearAgentNotAllowed":
-    "Questo agente non può pagare dal wallet crypto. Attivalo in Impostazioni server > Vault > Crypto.",
-  "error.connector.nearGrantExpired":
-    "dani-dex non ha un'autorizzazione di pagamento per il wallet crypto. Rinnovala in Impostazioni server > Vault > Crypto.",
-  "error.connector.nearUnknownAsset": "Il wallet crypto non ha l'asset {asset}.",
-  "error.connector.nearAmountInvalid": "{amount} non è un importo valido di {asset}.",
-  "error.connector.nearRecipientInvalid": "{recipient} non è un account NEAR né un indirizzo chain:address.",
-  "error.connector.nearRefused": "La NEAR Intents Agent API ha rifiutato la richiesta: {detail}",
-  "error.connector.nearUnexpected": "La NEAR Intents Agent API ha inviato una risposta inattesa: {detail}",
-  "error.connector.nearUnreachable": "dani-dex non riesce a raggiungere la NEAR Intents Agent API: {detail}",
-  "error.connector.nearFileUnreadable": "Il file del wallet crypto non è leggibile.",
-  "error.connector.nearFileTooLarge": "Il file del wallet crypto è troppo grande.",
-  "error.connector.nearSigningCanceled": "La firma è stata annullata.",
-  "error.connector.nearSigningExpired": "La firma non è arrivata in tempo. Riprova.",
-  "error.connector.nearSigningInvalid": "La firma del browser non è valida.",
-  "error.connector.nearSigningBusy": "Un'altra firma è in attesa nel browser. Completala o annullala prima.",
-  "error.connector.nearPolicyCooldown": "Potrai modificare di nuovo le regole del wallet a partire da {time}.",
-  "error.connector.nearPolicyPending": "La modifica delle regole non è stata completata. Riprova tra qualche minuto.",
-  "error.connector.nearDeclined": "Il proprietario ha rifiutato il pagamento.",
-  "error.connector.nearUncertain":
-    "dani-dex non sa se il pagamento è stato inviato. Non pagare di nuovo. Il proprietario può controllare la cronologia del wallet.",
-  "error.connector.nearPaymentFailed": "Il pagamento non è riuscito: {detail}",
-  "error.connector.nearPaymentUnknown": "Questo pagamento non attende più una risposta.",
-  "error.connector.nearRuleFull": "Una regola di pagamento può avere al massimo {limit} destinatari.",
-  "error.connector.nearRulesFull": "Il wallet può avere al massimo {limit} regole di pagamento.",
   "error.connector.onePasswordCliMissing":
-    "Dani Dex non trova la CLI di 1Password. Installala e attiva la sua integrazione nell'app 1Password, oppure usa un token di service account.",
+    "dani-dex non trova la CLI di 1Password. Installala e attiva la sua integrazione nell'app 1Password, oppure usa un token di service account.",
   "error.connector.onePasswordCliInstallFailed":
-    "Dani Dex non è riuscito a installare la CLI di 1Password. Controlla la connessione a internet e riprova.",
+    "dani-dex non è riuscito a installare la CLI di 1Password. Controlla la connessione a internet e riprova.",
   "error.connector.onePasswordCliSignedOut":
     "La CLI di 1Password non ha effettuato l'accesso. Attiva la sua integrazione nell'app 1Password, poi connetti di nuovo.",
   "error.connector.onePasswordAppUnreachable":
-    "Dani Dex non riesce a raggiungere l'app 1Password. Apri 1Password e sbloccalo. In Impostazioni > Sviluppatore, verifica che «Integra con la CLI di 1Password» sia attivo. Poi riprova.",
+    "dani-dex non riesce a raggiungere l'app 1Password. Apri 1Password e sbloccalo. In Impostazioni > Sviluppatore, verifica che «Integra con la CLI di 1Password» sia attivo. Poi riprova.",
   "error.connector.onePasswordCliFailed": "La CLI di 1Password è fallita: {detail}",
   "error.connector.onePasswordCliForbidden":
     "Il tuo account 1Password non ti permette di creare il vault condiviso o un service account. Chiedi questo permesso a un proprietario o a un amministratore dell'account, oppure chiedigli un token del service account e fai clic su «Usa token».",
   "error.connector.onePasswordUnexpected": "1Password ha inviato una risposta inattesa: {detail}",
   "error.connector.onePasswordTokenRejected": "1Password non ha accettato il token del service account.",
   "error.connector.onePasswordUnreachable":
-    "Dani Dex non è riuscito a connettersi a 1Password. Controlla la connessione a internet e riprova.",
+    "dani-dex non è riuscito a connettersi a 1Password. Controlla la connessione a internet e riprova.",
   "error.connector.onePasswordRateLimited": "1Password ha ricevuto troppe richieste. Attendi qualche minuto e riprova.",
   "error.connector.onePasswordNoVault":
     "Il service account non può leggere nessun vault. Dagli accesso a un vault e riprova.",
@@ -72,11 +37,11 @@ export const messages = {
   "error.connector.onePasswordFileUnreadable": "Il file di connessione a 1Password non è leggibile.",
   "error.connector.onePasswordFileTooLarge": "Il file di connessione a 1Password è troppo grande.",
   "error.connector.bitwardenFailed":
-    "Impossibile leggere Bitwarden. Installa la CLI bw, accedi, sbloccala e crea una cartella chiamata Shared with Dani Dex. Connetti con una nuova chiave di sessione.",
+    "Impossibile leggere Bitwarden. Installa la CLI bw, accedi, sbloccala e crea una cartella chiamata Shared with dani-dex. Connetti con una nuova chiave di sessione.",
   "error.connector.bitwardenCliMissing":
-    "Dani Dex non trova la CLI di Bitwarden. Installa bw, verifica che funzioni in un nuovo terminale, poi connetti di nuovo.",
+    "dani-dex non trova la CLI di Bitwarden. Installa bw, verifica che funzioni in un nuovo terminale, poi connetti di nuovo.",
   "error.connector.bitwardenFolderMissing":
-    "Bitwarden deve avere esattamente una cartella chiamata Shared with Dani Dex. Creala o rimuovi quella in più, poi connetti di nuovo.",
+    "Bitwarden deve avere esattamente una cartella chiamata Shared with dani-dex. Creala o rimuovi quella in più, poi connetti di nuovo.",
   "error.connector.bitwardenHostInput":
     "Inserisci un indirizzo del server HTTPS, client_id e client_secret della chiave API e la password principale.",
   "error.connector.bitwardenHostFailed":
@@ -87,10 +52,8 @@ export const messages = {
     "Impossibile sbloccare Bitwarden su questo server. Controlla la password principale, poi connetti di nuovo.",
   "error.connector.bitwardenCliInstallFailed":
     "Impossibile installare la CLI di Bitwarden su questo server. Controlla la sua connessione di rete, poi connetti di nuovo.",
-  "error.connector.bitwardenCliCannotStart":
-    "La CLI di Bitwarden non si è avviata su questo server. Connetti di nuovo. Se ancora non si avvia, scegli Aiuto > Segnala un problema.",
   "error.connector.bitwardenFileUnreadable": "Il file di connessione di Bitwarden non è leggibile.",
-  "error.connector.passwordManagerUnknown": "Dani Dex non conosce questo gestore di password.",
+  "error.connector.passwordManagerUnknown": "dani-dex non conosce questo gestore di password.",
   "error.connector.passwordManagerMethod": "Questo gestore di password non può connettersi in questo modo.",
   "error.connector.passwordManagerNoSignIn": "Nessuna pagina di accesso è aperta. Connetti di nuovo.",
   "error.connector.protonPassFailed": "Impossibile connettere Proton Pass. Connetti di nuovo.",
@@ -107,5 +70,5 @@ export const messages = {
   "error.connector.protonPassFileUnreadable": "Il file di connessione di Proton Pass non è leggibile.",
   "error.connector.protonPassSignInTimeout": "L’accesso a Proton ha richiesto troppo tempo. Connetti di nuovo.",
   "error.connector.protonPassSetupFailed":
-    "Impossibile creare la cassaforte Shared with Dani Dex o la sua chiave di accesso in Proton Pass. Connetti di nuovo.",
+    "Impossibile creare la cassaforte Shared with dani-dex o la sua chiave di accesso in Proton Pass. Connetti di nuovo.",
 } as const satisfies PartialTranslation<typeof source>;

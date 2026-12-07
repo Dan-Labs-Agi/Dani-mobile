@@ -25,15 +25,12 @@ export const messages = {
   "error.voice.speech.runtimeUnavailable": "النطق المحلي غير متاح على هذا النظام.",
   "error.voice.speech.modelRequired": "نزّل نموذج النطق في الإعدادات → الصوت.",
   "error.voice.speech.timedOut": "انتهت مهلة قراءة الرد بصوت عالٍ.",
-  "error.voice.speech.failed": "تعذّر على Dani Dex قراءة الرد بصوت عالٍ.",
+  "error.voice.speech.failed": "تعذّر على dani-dex قراءة الرد بصوت عالٍ.",
   "error.voice.speech.providerRefused": "رفضت {provider} إنشاء الصوت: {reason}",
-  "error.voice.recordingNotKept": "تعذّر على Dani Dex الاحتفاظ بالتسجيل الصوتي.",
+  "error.voice.recordingNotKept": "تعذّر على dani-dex الاحتفاظ بالتسجيل الصوتي.",
   "error.voice.live.timedOut": "لم يبدأ صوت Codex المباشر في الوقت المحدد. حاول مرة أخرى.",
   "error.voice.live.failed": "توقف الصوت المباشر: {reason}",
   "error.voice.live.disconnected": "انقطع اتصال الصوت المباشر.",
-  "error.voice.live.connectionLost": "انقطع اتصال الصوت المباشر. ألغِ كتم الميكروفون لبدئه مرة أخرى.",
-  "error.voice.live.startFailed":
-    "تعذّر بدء الصوت المباشر. حدّث Codex وسجّل الدخول باستخدام ChatGPT على الكمبيوتر الذي يشغّل الوكيل، ثم حاول مرة أخرى. السبب: {reason}",
   "error.voice.live.hostFailed":
     "لم يتمكن Codex على الخادم من بدء الصوت المباشر. اطلب من مالكه تحديث Codex على ذلك الكمبيوتر وتسجيل الدخول باستخدام ChatGPT، ثم حاول مرة أخرى.",
   "error.voice.live.signIn": "سجّل الدخول إلى Codex بحساب ChatGPT لاستخدام الصوت المباشر.",
@@ -46,8 +43,6 @@ export const messages = {
   "error.voice.server.routeOff": "خادم الصوت غير مُعدّ لهذا. تحقّق من الإعدادات → الصوت.",
   "error.voice.server.keyRefused": "رفض {host} مفتاح API.",
   "error.voice.server.invalidAnswer": "لم يرسل {host} ردًا متوافقًا مع OpenAI.",
-  "error.voice.server.invalidAudio": "أرسل {host} صوتًا لا يمكن لـ Dani Dex تشغيله. استخدم خادمًا يرسل WAV.",
+  "error.voice.server.invalidAudio": "أرسل {host} صوتًا لا يمكن لـ dani-dex تشغيله. استخدم خادمًا يرسل WAV.",
   "error.voice.server.tooLarge": "الرد من {host} كبير جدًا.",
-  "error.voice.server.modelUnsupported":
-    "لا يستطيع {host} التفريغ النصي باستخدام {model}. في الإعدادات ← الصوت، اختر نموذج إملاء آخر لخادم الصوت.",
 } as const satisfies PartialTranslation<typeof source>;

@@ -15,7 +15,7 @@ export const messages = defineMessages("error.workflow", {
   "error.workflow.nodeUnsupported": "This version of dani-dex cannot run image, file and message steps yet.",
   "error.workflow.interrupted": "dani-dex stopped while this step ran. Run it again.",
   "error.workflow.agentMissing": "Choose an agent for this step.",
-  "error.workflow.handoffFailed": "Dani Dex could not send this step to its agent.",
+  "error.workflow.handoffFailed": "dani-dex could not send this step to its agent.",
   "error.workflow.agentStepEnded": "The agent's message for this step was removed before it answered.",
   "error.workflow.agentStepStopped": "The agent stopped before it answered this step. Run the step again.",
   "error.workflow.conditionUnclear": "The model did not answer yes or no.",
@@ -43,24 +43,11 @@ export const messages = defineMessages("error.workflow", {
   "error.workflow.providerBusy": "The provider is busy. Wait a few minutes, then run the step again.",
   "error.workflow.providerOffline":
     "dani-dex could not reach the provider. Check the internet connection, then run the step again.",
-  "error.workflow.providerBilling":
-    "The account has no credit, or its plan does not include this model. Check the plan, or choose a different model.",
-  "error.workflow.modelRefused": "The provider does not permit this model for this account. Choose a different model.",
-  "error.workflow.modelRefusedReason":
-    'Choose a different model. The provider does not permit this model for this account: "{reason}"',
-  "error.workflow.contentBlocked":
-    "The provider blocked the input. Change the input or the prompt, then run the step again.",
-  "error.workflow.inputTooLong": "The input is too long for this model. Make it shorter, or choose a different model.",
-  "error.workflow.requestRefused": "The provider did not accept this step. Choose a different model.",
-  "error.workflow.requestRefusedReason": 'Choose a different model. The provider did not accept this step: "{reason}"',
-  "error.workflow.providerRefused": 'Choose a different model, or run the step again. The provider said: "{reason}"',
   "error.workflow.modelBusy": "Another model request is running. Run the step again soon.",
   "error.workflow.mediaFailed": "The model could not make the image or video. Run the step again.",
   "error.workflow.mediaNotMade": "The model did not make the image or video. It said: {answer}",
   "error.workflow.pictureMissing": "The picture is no longer on the server. Send it again.",
   "error.workflow.pictureType": "Use a PNG, JPEG or WebP picture.",
-  "error.workflow.assetType":
-    "Use a PNG, JPEG or WebP picture, an MP4 or MOV video, or an MP3, M4A, WAV, AAC, OGG or FLAC audio file.",
   "error.workflow.mediaInputMissing": "A picture from a step before this one is not available. Run that step again.",
   "error.workflow.mediaEmptyRequest":
     "Write a description, or run the steps before this one so that a text or a picture comes in.",
@@ -83,7 +70,7 @@ export const messages = defineMessages("error.workflow", {
   "error.workflow.noDecision": "This step does not wait for a decision.",
   "error.workflow.outputPlaceMissing": "Choose a messaging place for this output.",
   "error.workflow.outputChannelMissing": "Choose a channel for this output.",
-  "error.workflow.outputChannelFailed": "Dani Dex could not post the result in the channel. Run the step again.",
+  "error.workflow.outputChannelFailed": "dani-dex could not post the result in the channel. Run the step again.",
   "error.workflow.discordNoMessage":
     "This output acts on the Discord message that started the run. Start the run from a Discord mention, or choose Post in channel.",
   "error.workflow.slackNoMessage":
@@ -93,7 +80,7 @@ export const messages = defineMessages("error.workflow", {
   "error.workflow.outputConnectionOff":
     "The messaging connection of this output is off or removed. Choose a place again.",
   "error.workflow.outputNotRunning": "The messaging connection does not run now. Try again when it runs.",
-  "error.workflow.outputRefused": "The place refused the post. Make sure that Dani Dex can post there.",
+  "error.workflow.outputRefused": "The place refused the post. Make sure that dani-dex can post there.",
   "error.workflow.outputUncertain":
     "The post stopped on its way. Part of it can be in the place. Look there before you try again.",
   "error.workflow.tooLarge": "This workflow is too large to save. Remove some drawings or long texts, then try again.",
@@ -112,12 +99,12 @@ export const messages = defineMessages("error.workflow", {
   "error.workflow.githubChoseNothing": "The model chose no label or person of this repository.",
   "error.workflow.githubNotConnected": "Connect GitHub on the computer that runs this workflow.",
   "error.workflow.githubNoAccess":
-    "The Dani Dex GitHub App cannot see this repository or item. Open GitHub and give it access.",
+    "The dani-dex GitHub App cannot see this repository or item. Open GitHub and give it access.",
   "error.workflow.githubNoWrite":
-    "The Dani Dex GitHub App cannot change this repository. Open GitHub and give it access.",
+    "The dani-dex GitHub App cannot change this repository. Open GitHub and give it access.",
   "error.workflow.githubLocked": "This conversation is locked on GitHub.",
   "error.workflow.githubRefused": "GitHub refused the change: {detail}",
-  "error.workflow.githubUnreachable": "Dani Dex could not reach GitHub. Run the step again.",
+  "error.workflow.githubUnreachable": "dani-dex could not reach GitHub. Run the step again.",
   "error.workflow.githubUncertain":
     "The change stopped on its way. It can be on GitHub. Look there before you run the step again.",
   "error.workflow.githubNoEvent": "GitHub has no issue or pull request that this trigger starts on.",
@@ -130,7 +117,7 @@ export const messages = defineMessages("error.workflow", {
     "Sunra uses input pictures only with a Personal account. Select your Personal account in Sunra, or remove the picture connections.",
   "error.workflow.sunraFailed": "Sunra could not make the file: {reason}",
   "error.workflow.sunraTimeout":
-    "Sunra did not finish the file in time. Look in the Dani Dex project on sunra.ai before you run the step again.",
+    "Sunra did not finish the file in time. Look in the dani-dex project on sunra.ai before you run the step again.",
   "error.workflow.higgsfieldSignIn": "Sign in to Higgsfield in Apps to use Higgsfield models.",
   "error.workflow.higgsfieldNoCredits":
     "Your Higgsfield account does not have sufficient credits. Add credits at higgsfield.ai/pricing, then run the step again.",

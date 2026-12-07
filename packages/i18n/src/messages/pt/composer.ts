@@ -8,13 +8,6 @@ export const messages = {
   "composer.feedbackFix.body":
     "Corrigindo o relato #{number}. Envie a solicitação ou cancele para manter o relato como está.",
   "composer.feedbackFix.cancel": "Cancelar",
-  "composer.browserTab.opened": "{name} abriu {title} no navegador.",
-  "composer.browserTab.openedMany": {
-    one: "{name} abriu {count} página no navegador.",
-    other: "{name} abriu {count} páginas no navegador.",
-  },
-  "composer.browserTab.open": "Abrir página",
-  "composer.browserTab.hide": "Ocultar",
   "composer.providerWait.offlineTitle": "Sem conexão com a internet",
   "composer.providerWait.offline": "{provider} não pode responder até que este computador volte a ficar online.",
   "composer.providerWait.silent": "{provider} não envia nada há {duration}.",
@@ -78,12 +71,12 @@ export const messages = {
   "composer.voice.transcribing": "Transcrevendo instrução por voz",
   "composer.voice.start": "Criar instrução por voz",
   "composer.voice.blocked":
-    "O acesso ao microfone está bloqueado. Permita que o Dani Dex use o microfone nas configurações do sistema.",
+    "O acesso ao microfone está bloqueado. Permita que o dani-dex use o microfone nas configurações do sistema.",
   "composer.voice.noMicrophone": "Nenhum microfone disponível.",
-  "composer.voice.startFailed": "O Dani Dex não conseguiu iniciar a gravação de voz.",
+  "composer.voice.startFailed": "O dani-dex não conseguiu iniciar a gravação de voz.",
   "composer.voice.microphoneUnavailable":
-    "O Dani Dex não conseguiu abrir o microfone. Feche outros apps que o usam, confira se ele está conectado e permitido nas configurações do sistema e tente de novo.",
-  "composer.voice.transcribeFailed": "O Dani Dex não conseguiu transcrever esta gravação.",
+    "O dani-dex não conseguiu abrir o microfone. Feche outros apps que o usam, confira se ele está conectado e permitido nas configurações do sistema e tente de novo.",
+  "composer.voice.transcribeFailed": "O dani-dex não conseguiu transcrever esta gravação.",
   "composer.reply.toYou": "Respondendo à sua mensagem",
   "composer.reply.toAgent": "Respondendo ao agente",
   "composer.reply.attachment": "Anexo",
@@ -112,9 +105,6 @@ export const messages = {
   "composer.voice.recording": "Gravação de voz",
   "composer.voice.limitSoon": "A gravação para em {seconds} segundos.",
   "composer.voice.limitReached": "A gravação parou no limite de 10 minutos. O que você disse está na mensagem.",
-  "composer.voice.languageNotice":
-    "O ditado conhece 25 idiomas europeus, como o inglês. Outros idiomas precisam de um modelo maior ({size}), e o texto aparece depois que você para.",
-  "composer.voice.languageNotice.action": "Falo outro idioma",
   "composer.send.saveQueued": "Salvar mensagem na fila",
   "composer.send.voice": "Enviar mensagem de voz",
   "composer.send.message": "Enviar mensagem",

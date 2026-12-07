@@ -24,7 +24,7 @@ export const messages = {
   "marketplace.description.apps": "Conecte as ferramentas e os serviços com que seus agentes trabalham.",
   "marketplace.description.agents": "Agentes prontos, com instruções e habilidades próprias.",
   "marketplace.description.skills": "Instruções que ensinam a um agente uma tarefa ou uma ferramenta.",
-  "marketplace.plugins.missing": "Este plugin não está no catálogo do Dani Dex.",
+  "marketplace.plugins.missing": "Este plugin não está no catálogo do dani-dex.",
   "marketplace.agents.loadingDetail": "Carregando detalhes do agente…",
   "marketplace.agents.skills": "Habilidades",
   "marketplace.agents.routines": "Rotinas",
@@ -35,15 +35,15 @@ export const messages = {
   "marketplace.agents.all": "Todos os agentes",
   "marketplace.agents.missing": "Este agente não está na loja.",
   "marketplace.agents.trust.reviewed":
-    "Criado por outro usuário do Dani Dex. O Dani Dex o revisou antes da publicação.",
+    "Criado por outro usuário do dani-dex. O dani-dex o revisou antes da publicação.",
   "marketplace.agents.trust.reviewedBeforeAdd":
-    "Criado por outro usuário do Dani Dex. O Dani Dex o revisou antes da publicação. Depois de adicionado, ele pode agir em seu nome.",
-  "marketplace.agents.trust.pending": "Compartilhado pelo criador antes da revisão do Dani Dex.",
+    "Criado por outro usuário do dani-dex. O dani-dex o revisou antes da publicação. Depois de adicionado, ele pode agir em seu nome.",
+  "marketplace.agents.trust.pending": "Compartilhado pelo criador antes da revisão do dani-dex.",
   "marketplace.agents.trust.pendingBeforeAdd":
-    "Compartilhado pelo criador antes da revisão do Dani Dex. Depois de adicionado, ele pode agir em seu nome.",
+    "Compartilhado pelo criador antes da revisão do dani-dex. Depois de adicionado, ele pode agir em seu nome.",
   "marketplace.agents.source.pending": "Ainda não revisado",
   "marketplace.skill.loading": "Carregando habilidade",
-  "marketplace.try.readFailed": "O Dani Dex não conseguiu ler as habilidades deste agente. Tente novamente.",
+  "marketplace.try.readFailed": "O dani-dex não conseguiu ler as habilidades deste agente. Tente novamente.",
   "marketplace.try.enable": "Ative esta habilidade nas configurações do agente para testá-la.",
   "marketplace.try.repair": "Repare esta habilidade nas configurações do agente para testá-la.",
   "marketplace.try.update": "Atualize esta habilidade para testar esta versão.",
@@ -84,8 +84,6 @@ export const messages = {
   "marketplace.app.partialTitle": "{name} não está completo",
   "marketplace.app.partialDescription":
     "Alguns apps ou habilidades não estão instalados. Reconectar instala esses itens.",
-  "marketplace.app.pausedTitle": "{name} está desativado",
-  "marketplace.app.pausedDescription": "Os agentes não recebem as ferramentas de {name}. Reconectar ativa o app.",
   "marketplace.app.notConnected": "Não conectado",
   "marketplace.app.paused": "Pausado",
   "marketplace.app.custom": "Servidor MCP",
@@ -97,48 +95,6 @@ export const messages = {
   "marketplace.app.whatsappTagline": "Seu próprio chat e as pessoas que você permitir no WhatsApp",
   "marketplace.app.bitwardenTagline": "Entre em sites com logins de uma pasta compartilhada",
   "marketplace.app.protonPassTagline": "Entre em sites com logins de um cofre compartilhado",
-  "marketplace.xApp.title": "X",
-  "marketplace.xApp.tagline": "Responda a um post no X com @openbot_ e um agente faz o trabalho",
-  "marketplace.xApp.description":
-    "O X adiciona um agente, também chamado X, a este servidor. No X, responda a qualquer post e mencione @openbot_ com o que você quer: resumir, traduzir, rascunhar uma resposta, salvar uma nota ou criar um lembrete. A extensão dani-dex para Chrome lê o post e o envia ao agente X, e o X publica sua resposta normalmente. A resposta espera no chat do X no dani-dex. O agente X nunca publica, curte, segue nem envia mensagens no X.",
-  "marketplace.xApp.developer": "dani-dex",
-  "marketplace.xApp.notSetUp": "Não configurado",
-  "marketplace.xApp.setUp": "Configurar",
-  "marketplace.xApp.howTitle": "Como funciona",
-  "marketplace.xApp.howReplyTitle": "Responda no X.",
-  "marketplace.xApp.howReply":
-    "Responda a qualquer post e mencione @openbot_ com o que você quer, por exemplo “@openbot_ resuma isto”.",
-  "marketplace.xApp.howSendTitle": "A extensão envia.",
-  "marketplace.xApp.howSend":
-    "O dani-dex para Chrome lê o post e os posts acima dele e os envia ao agente X. O X publica sua resposta normalmente.",
-  "marketplace.xApp.howWorkTitle": "O X faz o trabalho.",
-  "marketplace.xApp.howWork": "A resposta espera no chat do X no dani-dex. Nada do dani-dex aparece no X.",
-  "marketplace.xApp.agentTitle": "Agente",
-  "marketplace.xApp.agentDescription": "O X responde em seu próprio chat a cada post que você envia do X.",
-  "marketplace.xApp.extensionTitle": "No Chrome",
-  "marketplace.xApp.extensionDescription": "O X funciona apenas pela extensão dani-dex para Chrome.",
-  "marketplace.xApp.extensionName": "dani-dex para Chrome",
-  "marketplace.xApp.extensionNote":
-    "Abra o painel lateral dela e entre neste servidor. Ela só lê um post quando você responde com @openbot_.",
-  "marketplace.xApp.getExtension": "Obter extensão",
-  "marketplace.xApp.stepExtension": "Extensão",
-  "marketplace.xApp.stepAgent": "Agente",
-  "marketplace.xApp.next": "Avançar",
-  "marketplace.xApp.extensionStepTitle": "Adicione o dani-dex ao Chrome",
-  "marketplace.xApp.extensionStepDescription":
-    "A extensão lê um post no X quando você responde com @openbot_ e o envia a este servidor.",
-  "marketplace.xApp.extensionStepStore": "Abra a página do dani-dex na Chrome Web Store",
-  "marketplace.xApp.extensionStepAdd": "Clique em “Usar no Chrome”",
-  "marketplace.xApp.extensionStepSignIn": "Abra o painel lateral do dani-dex e entre neste servidor",
-  "marketplace.xApp.agentStepTitle": "Adicione o agente X",
-  "marketplace.xApp.agentStepDescription":
-    "O X recebe os posts que você envia do X. O dani-dex o adiciona a este servidor.",
-  "marketplace.xApp.agentDoesReceive": "Recebe cada post que você responde no X com @openbot_",
-  "marketplace.xApp.agentDoesWork": "Resume, traduz, rascunha respostas, salva notas e cria lembretes",
-  "marketplace.xApp.agentDoesNoPost": "Nunca publica no X: a resposta espera no chat dele",
-  "marketplace.xApp.addAgent": "Adicionar agente",
-  "marketplace.xApp.doneTitle": "O X está pronto",
-  "marketplace.xApp.doneDescription": "Responda a um post no X e mencione @openbot_. A resposta espera no chat do X.",
   "marketplace.app.onePasswordCategory": "Gerenciamento de logins e credenciais",
   "marketplace.app.yourApps": "Seus apps",
   "marketplace.app.addCustom": "Adicionar personalizado",
@@ -168,25 +124,25 @@ export const messages = {
   "marketplace.app.setup.account": "Entre com sua conta do {name} no navegador.",
   "marketplace.app.setup.key": "Precisa de uma chave de API da sua conta do {name}.",
   "marketplace.app.setup.keySaved": "{field} fica em {host}.",
-  "marketplace.app.account.removeDescription": "O Dani Dex apaga o login desta conta em {host}.",
+  "marketplace.app.account.removeDescription": "O dani-dex apaga o login desta conta em {host}.",
   "marketplace.app.setup.desktop": "Roda no app para desktop do {name} em {address}.",
   "marketplace.app.setup.desktopConnected": "Conectado a {address}.",
   "marketplace.app.setup.open": "Não precisa de login nem de chave.",
   "marketplace.app.blocked.update":
-    "{host} usa uma versão antiga do Dani Dex que não consegue conectar apps. Atualize o Dani Dex em {host} ou peça ao dono para atualizar.",
+    "{host} usa uma versão antiga do dani-dex que não consegue conectar apps. Atualize o dani-dex em {host} ou peça ao dono para atualizar.",
   "marketplace.app.blocked.member":
-    "Só um dono ou administrador de {host} pode conectar apps lá. Peça a um deles para conectar {name} ou para atualizar o Dani Dex em {host}, para que membros possam conectar apps.",
-  "marketplace.app.blocked.mac": "{name} só funciona em um Mac que executa o Dani Dex.",
+    "Só um dono ou administrador de {host} pode conectar apps lá. Peça a um deles para conectar {name} ou para atualizar o dani-dex em {host}, para que membros possam conectar apps.",
+  "marketplace.app.blocked.mac": "{name} só funciona em um Mac que executa o dani-dex.",
   "marketplace.app.connectAgain": "Conectar de novo",
   "marketplace.app.automation.askOnInstall": "Pedir acesso ao macOS na instalação",
   "marketplace.app.automation.title": "Acesso aos apps da Apple",
   "marketplace.app.automation.description":
     "O macOS mostra um pedido para cada app. Um app fechado abre por um momento e depois fecha.",
   "marketplace.app.automation.request": "Pedir acesso",
-  "marketplace.app.automation.allowed": "Agora o Dani Dex pode controlar todos os apps da Apple.",
+  "marketplace.app.automation.allowed": "Agora o dani-dex pode controlar todos os apps da Apple.",
   "marketplace.app.automation.refused":
-    "O macOS não deu acesso a {apps}. Permita o Dani Dex em Ajustes do Sistema › Privacidade e Segurança › Automação.",
-  "marketplace.app.automation.failed": "O Dani Dex não conseguiu perguntar ao macOS sobre {apps}. Tente de novo.",
+    "O macOS não deu acesso a {apps}. Permita o dani-dex em Ajustes do Sistema › Privacidade e Segurança › Automação.",
+  "marketplace.app.automation.failed": "O dani-dex não conseguiu perguntar ao macOS sobre {apps}. Tente de novo.",
   "marketplace.app.automation.app.calendar": "Calendário",
   "marketplace.app.automation.app.contacts": "Contatos",
   "marketplace.app.automation.app.mail": "Mail",
@@ -246,7 +202,7 @@ export const messages = {
   "marketplace.plugin.cobrain.prompt.saveNote": "Salve uma nota no Cobrain com o que fizemos hoje e o que falta.",
   "marketplace.plugin.honcho.tagline": "Sua memória em todas as ferramentas de IA",
   "marketplace.plugin.honcho.description":
-    "O Honcho, da Plastic Labs, dá aos agentes uma memória de longo prazo sobre você que outras ferramentas de IA conectadas podem compartilhar. Os agentes salvam o que aprendem, e o Honcho raciocina sobre isso para criar um modelo das suas preferências, objetivos e formas de trabalhar. Os agentes fazem perguntas a ele antes de começar. Os agentes do Dani Dex também têm sua própria memória; o Honcho é a memória que acompanha você em outras ferramentas. As mensagens que os agentes salvam vão para sua conta do Honcho.",
+    "O Honcho, da Plastic Labs, dá aos agentes uma memória de longo prazo sobre você que outras ferramentas de IA conectadas podem compartilhar. Os agentes salvam o que aprendem, e o Honcho raciocina sobre isso para criar um modelo das suas preferências, objetivos e formas de trabalhar. Os agentes fazem perguntas a ele antes de começar. Os agentes do dani-dex também têm sua própria memória; o Honcho é a memória que acompanha você em outras ferramentas. As mensagens que os agentes salvam vão para sua conta do Honcho.",
   "marketplace.plugin.honcho.app":
     "Salve e consulte memória de longo prazo nos seus espaços de trabalho do Honcho por um único servidor MCP.",
   "marketplace.plugin.honcho.prompt.recall":
@@ -257,7 +213,7 @@ export const messages = {
   "marketplace.plugin.honcho.hint.apiKey": "Crie uma chave em app.honcho.dev.",
   "marketplace.plugin.hindsight.tagline": "Memória que aprende com o tempo",
   "marketplace.plugin.hindsight.description":
-    "O Hindsight, da Vectorize, dá aos agentes uma memória de longo prazo no Hindsight Cloud. Os agentes retêm fatos e eventos, recuperam-nos por significado, tempo e entidade, e refletem sobre eles para formar modelos mentais. As memórias ficam em bancos, e os agentes podem criar um banco para cada projeto ou pessoa. Os agentes do Dani Dex também têm sua própria memória; o Hindsight é a memória que outras ferramentas de IA conectadas podem compartilhar. O que os agentes retêm vai para sua conta do Hindsight Cloud.",
+    "O Hindsight, da Vectorize, dá aos agentes uma memória de longo prazo no Hindsight Cloud. Os agentes retêm fatos e eventos, recuperam-nos por significado, tempo e entidade, e refletem sobre eles para formar modelos mentais. As memórias ficam em bancos, e os agentes podem criar um banco para cada projeto ou pessoa. Os agentes do dani-dex também têm sua própria memória; o Hindsight é a memória que outras ferramentas de IA conectadas podem compartilhar. O que os agentes retêm vai para sua conta do Hindsight Cloud.",
   "marketplace.plugin.hindsight.app":
     "Retenha, recupere e reflita sobre memórias nos seus bancos do Hindsight Cloud por um único servidor MCP.",
   "marketplace.plugin.hindsight.prompt.recall":
@@ -278,7 +234,7 @@ export const messages = {
   "marketplace.plugin.figma.prompt.assets": "Extraia os ícones de marketing em 2x para o pacote do app.",
   "marketplace.plugin.paper.tagline": "Canvas de design construído em HTML e CSS",
   "marketplace.plugin.paper.description":
-    "O Paper permite que agentes leiam e escrevam o arquivo de design aberto no Paper Desktop: inspecionar artboards, seleções, estilos computados, JSX e tokens, e criar ou mudar frames, textos e estilos. Instale o Paper Desktop, abra-o uma vez e abra um arquivo antes de começar. O Dani Dex inicia a CLI do Paper que o Paper Desktop instala. O Paper não precisa de chave. As ferramentas de escrita alteram o arquivo aberto, então revise cada escrita antes de aprová-la.",
+    "O Paper permite que agentes leiam e escrevam o arquivo de design aberto no Paper Desktop: inspecionar artboards, seleções, estilos computados, JSX e tokens, e criar ou mudar frames, textos e estilos. Instale o Paper Desktop, abra-o uma vez e abra um arquivo antes de começar. O dani-dex inicia a CLI do Paper que o Paper Desktop instala. O Paper não precisa de chave. As ferramentas de escrita alteram o arquivo aberto, então revise cada escrita antes de aprová-la.",
   "marketplace.plugin.paper.app":
     "Lê e escreve o arquivo aberto do Paper Desktop, através do servidor MCP local que a CLI do Paper retransmite. Precisa do Paper Desktop com um arquivo aberto.",
   "marketplace.plugin.paper.prompt.implement":
@@ -317,7 +273,7 @@ export const messages = {
     "Resuma as últimas dez conversas do meu agente de voz de suporte.",
   "marketplace.plugin.appleApps.tagline": "Mail, Calendário e mais no seu Mac",
   "marketplace.plugin.appleApps.description":
-    "Apple apps permite que agentes usem Mail, Calendário, Contatos, Lembretes, Notas, Mensagens e Safari neste Mac. Funciona somente no macOS. O Dani Dex inicia o mcp-icloud, um servidor da comunidade que não é feito pela Apple nem pelo Dani Dex. O servidor controla os apps com AppleScript, neste computador, e não precisa de conta nem de chave. Na instalação, o Dani Dex pode pedir ao macOS acesso a todos esses apps de uma vez, com um pedido para cada app. Se você não fizer isso, o macOS pergunta na primeira vez que um agente usa um app. Para mudar isso depois, abra Ajustes do Sistema › Privacidade e Segurança › Automação. Os agentes podem enviar e-mails e iMessages, e alterar ou excluir eventos, contatos e lembretes, então revise cada gravação antes de aprová-la. O que as ferramentas leem, como o texto dos e-mails, vai para o provedor do modelo do agente.",
+    "Apple apps permite que agentes usem Mail, Calendário, Contatos, Lembretes, Notas, Mensagens e Safari neste Mac. Funciona somente no macOS. O dani-dex inicia o mcp-icloud, um servidor da comunidade que não é feito pela Apple nem pelo dani-dex. O servidor controla os apps com AppleScript, neste computador, e não precisa de conta nem de chave. Na instalação, o dani-dex pode pedir ao macOS acesso a todos esses apps de uma vez, com um pedido para cada app. Se você não fizer isso, o macOS pergunta na primeira vez que um agente usa um app. Para mudar isso depois, abra Ajustes do Sistema › Privacidade e Segurança › Automação. Os agentes podem enviar e-mails e iMessages, e alterar ou excluir eventos, contatos e lembretes, então revise cada gravação antes de aprová-la. O que as ferramentas leem, como o texto dos e-mails, vai para o provedor do modelo do agente.",
   "marketplace.plugin.appleApps.app":
     "Mail, Calendário, Contatos, Lembretes, Notas, Mensagens e Safari, pelo servidor local mcp-icloud. Requer macOS e acesso em Automação.",
   "marketplace.plugin.appleApps.prompt.unread": "Resuma meus e-mails não lidos de hoje no Apple Mail.",
@@ -607,8 +563,8 @@ export const messages = {
   "marketplace.skills.source.all": "Todas",
   "marketplace.skills.source.verified": "Verificadas",
   "marketplace.skills.source.public": "Públicas",
-  "marketplace.skills.source.verifiedLong": "Verificada pelo Dani Dex",
-  "marketplace.skills.source.publicLong": "Revisada pelo Dani Dex",
+  "marketplace.skills.source.verifiedLong": "Verificada pelo dani-dex",
+  "marketplace.skills.source.publicLong": "Revisada pelo dani-dex",
   "marketplace.skills.sortLabel": "Ordenar",
   "marketplace.skills.sortName": "Ordenar: {name}",
   "marketplace.skills.sort.installs": "Mais usadas",
@@ -632,7 +588,7 @@ export const messages = {
   "marketplace.skills.github.search": "Busque ou cole um link do GitHub",
   "marketplace.skills.github.reading": "Procurando habilidades no repositório",
   "marketplace.skills.github.trust":
-    "O Dani Dex não revisou as habilidades do GitHub. Leia uma habilidade antes de adicioná-la.",
+    "O dani-dex não revisou as habilidades do GitHub. Leia uma habilidade antes de adicioná-la.",
   "marketplace.skills.github.source": "GitHub · {repository} no commit {commit}",
   "marketplace.skills.github.open": "GitHub",
   "marketplace.skills.github.openName": "Abrir {repository} no GitHub",

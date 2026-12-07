@@ -40,7 +40,7 @@ export const messages = {
   "provider.status.checking": "Comprobando",
   "provider.status.off": "Desactivado",
   "provider.gemini.hostSignIn":
-    "Para conectar Gemini, abre Dani Dex en el host y selecciona Conectar en Ajustes del servidor > Proveedores. El inicio de sesión de Google necesita un navegador en ese host. No se admite el inicio de sesión remoto.",
+    "Para conectar Gemini, abre dani-dex en el host y selecciona Conectar en Ajustes del servidor > Proveedores. El inicio de sesión de Google necesita un navegador en ese host. No se admite el inicio de sesión remoto.",
   "provider.key.free": "Gratis",
   "provider.action.connect": "Conectar",
   "provider.action.reconnect": "Reconectar",
@@ -66,20 +66,19 @@ export const messages = {
   "provider.aria.cancelSignIn": "Cancelar el inicio de sesión en {name}",
   "provider.aria.apiKey": "Clave de API de {name}",
   "provider.connecting.browserHint": "Completa el inicio de sesión si se abre una página del navegador.",
-  "provider.connecting.cancelFailed": "Dani Dex no pudo cancelar el inicio de sesión en {name}. Inténtalo de nuevo.",
+  "provider.connecting.cancelFailed": "dani-dex no pudo cancelar el inicio de sesión en {name}. Inténtalo de nuevo.",
   "provider.aria.install": "Instalar {name}",
   "provider.aria.signIn": "Iniciar sesión en {name}",
   "provider.aria.codeFallback": "Iniciar sesión en {name} con un código",
-  "provider.aria.addressFallback": "Pegar la dirección de inicio de sesión de {name}",
   "provider.aria.moreActions": "Más acciones para {name}",
-  "provider.aria.use": "Usar {name} en Dani Dex",
+  "provider.aria.use": "Usar {name} en dani-dex",
   "provider.use.inUseOne": "{agent} usa {name}. Cambia el modelo de este agente y después desactiva {name}.",
   "provider.use.inUse": {
     one: "{count} agente usa {name}. Cambia el modelo de este agente y después desactiva {name}.",
     other: "{count} agentes usan {name}. Cambia el modelo de estos agentes y después desactiva {name}.",
   },
   "provider.codeLogin.title": "Iniciar sesión en {name} con un código",
-  "provider.codeLogin.description": "Termina en tu teléfono u otro navegador. Dani Dex espera aquí.",
+  "provider.codeLogin.description": "Termina en tu teléfono u otro navegador. dani-dex espera aquí.",
   "provider.codeLogin.starting": "Obteniendo un código de {name}…",
   "provider.codeLogin.qrLabel": "Código QR para la página de inicio de sesión de {name}",
   "provider.codeLogin.open": "Abrir",
@@ -97,20 +96,15 @@ export const messages = {
   "provider.codeLogin.pasteExpiresIn": "Esperando tu respuesta. Este inicio de sesión se detiene en {time}.",
   "provider.codeLogin.linkTitle": "Iniciar sesión en {name} desde otro dispositivo",
   "provider.codeLogin.pageTitle": "Iniciar sesión en {name}",
-  "provider.codeLogin.addressDescription":
-    "Termina el inicio de sesión en el navegador. Esta ventana se cierra cuando el inicio de sesión termina.",
   "provider.codeLogin.pageDescription": "Esta página está abierta en el navegador de {host}. Inicia sesión aquí.",
   "provider.codeLogin.relayStarting": "Empezando el inicio de sesión de {name} en {host}…",
   "provider.codeLogin.pageOpening": "Abriendo la página de inicio de sesión de {name} en {host}…",
   "provider.codeLogin.linkStep": "Inicia sesión en {name}. dani-dex continúa automáticamente.",
-  "provider.codeLogin.thisComputerDescription":
-    "Abre este enlace en un navegador de este ordenador. dani-dex espera aquí.",
-  "provider.codeLogin.copyLink": "Copiar enlace",
   "provider.codeLogin.chatgptDeviceSetting":
     "En ChatGPT en un ordenador, abre la configuración de seguridad y activa el inicio de sesión con código de dispositivo para Codex. En una cuenta de trabajo, lo activa el administrador del espacio de trabajo.",
-  "provider.useApp.title": "Conecta {name} en la app de Dani Dex",
+  "provider.useApp.title": "Conecta {name} en la app de dani-dex",
   "provider.useApp.description":
-    "El inicio de sesión de {name} vuelve al equipo que lo inició, y una pestaña del navegador no puede recibirlo. Conecta {name} en la app de Dani Dex. La app termina el inicio de sesión sola.",
+    "El inicio de sesión de {name} vuelve al equipo que lo inició, y una pestaña del navegador no puede recibirlo. Conecta {name} en la app de dani-dex. La app termina el inicio de sesión sola.",
   "provider.useApp.download": "Descargar la app",
   "provider.picker.noEndpoints": "Aún no hay endpoints",
   "provider.picker.customCounts": "{endpoints} · {agents}",
@@ -120,7 +114,7 @@ export const messages = {
   "provider.picker.providers": "Proveedores de modelos",
   "provider.picker.downloading": "Descargando {percent}",
   "provider.picker.unavailable": "{name} no está disponible.",
-  "provider.picker.updateToUse": "Actualiza Dani Dex para usar {name}",
+  "provider.picker.updateToUse": "Actualiza dani-dex para usar {name}",
   "provider.picker.models": "Modelos de {name}",
   "provider.picker.addProvider": "Añadir proveedor",
   "provider.picker.download": "Descarga de {name}",
@@ -201,21 +195,21 @@ export const messages = {
   "provider.cursorKey.label": "Clave de API de Cursor",
   "provider.inceptionKey.title": "Clave de API de Inception",
   "provider.inceptionKey.description":
-    "Guarda una clave de API de Inception en este equipo para usar los modelos Mercury. Dani Dex los ejecuta en la CLI de Pi que descarga.",
+    "Guarda una clave de API de Inception en este equipo para usar los modelos Mercury. dani-dex los ejecuta en la CLI de Pi que descarga.",
   "provider.inceptionKey.descriptionHost":
-    "Guarda una clave de API de Inception en el host para usar los modelos Mercury. Dani Dex los ejecuta en la CLI de Pi que descarga.",
+    "Guarda una clave de API de Inception en el host para usar los modelos Mercury. dani-dex los ejecuta en la CLI de Pi que descarga.",
   "provider.inceptionKey.label": "Clave de API de Inception",
   "provider.deepseekKey.title": "Clave de API de DeepSeek",
   "provider.deepseekKey.description":
-    "Guarda una clave de API de DeepSeek en este equipo para usar los modelos de DeepSeek. Dani Dex los ejecuta en la CLI de Pi que descarga.",
+    "Guarda una clave de API de DeepSeek en este equipo para usar los modelos de DeepSeek. dani-dex los ejecuta en la CLI de Pi que descarga.",
   "provider.deepseekKey.descriptionHost":
-    "Guarda una clave de API de DeepSeek en el host para usar los modelos de DeepSeek. Dani Dex los ejecuta en la CLI de Pi que descarga.",
+    "Guarda una clave de API de DeepSeek en el host para usar los modelos de DeepSeek. dani-dex los ejecuta en la CLI de Pi que descarga.",
   "provider.deepseekKey.label": "Clave de API de DeepSeek",
   "provider.openrouterKey.title": "Clave de API de OpenRouter",
   "provider.openrouterKey.description":
-    "Guarda una clave de API de OpenRouter en este equipo para usar los modelos que ofrece OpenRouter. Dani Dex los ejecuta en la CLI de Pi que descarga.",
+    "Guarda una clave de API de OpenRouter en este equipo para usar los modelos que ofrece OpenRouter. dani-dex los ejecuta en la CLI de Pi que descarga.",
   "provider.openrouterKey.descriptionHost":
-    "Guarda una clave de API de OpenRouter en el host para usar los modelos que ofrece OpenRouter. Dani Dex los ejecuta en la CLI de Pi que descarga.",
+    "Guarda una clave de API de OpenRouter en el host para usar los modelos que ofrece OpenRouter. dani-dex los ejecuta en la CLI de Pi que descarga.",
   "provider.openrouterKey.label": "Clave de API de OpenRouter",
   "provider.openCodeKey.title": "Iniciar sesión en OpenCode Go",
   "provider.openCodeKey.description":
@@ -238,7 +232,6 @@ export const messages = {
   "provider.account.apiKey": "Clave de API",
   "provider.account.listLabel": "Cuentas de {name}",
   "provider.account.usedBy": "Usada por {agents}",
-  "provider.account.sameEmail": "Mismo correo que {name}",
   "provider.account.failed": "Error al iniciar sesión",
   "provider.account.moreActions": "Más acciones para {name}",
   "provider.account.renameLabel": "Nombre de {name}",
@@ -264,11 +257,6 @@ export const messages = {
   "provider.account.pool": "Agrupar cuentas",
   "provider.account.poolDescription":
     "Los agentes usan una cuenta hasta que se acerca a un límite de uso y luego la cuenta cuyo límite se restablece antes.",
-  "provider.account.poolStrategy": "Usar cuentas",
-  "provider.account.poolFillFirst": "Llenar primero",
-  "provider.account.poolSpread": "Repartir",
-  "provider.account.poolSpreadDescription":
-    "Los agentes se reparten entre las cuentas con más uso disponible. Un agente cambia de cuenta solo cuando otra cuenta tiene mucho más margen.",
   "provider.account.inUse": "En uso",
   "provider.account.notInPool": "Fuera del grupo",
   "provider.account.leaveOutOfPool": "Sacar del grupo",
@@ -281,20 +269,20 @@ export const messages = {
   "provider.settings.disconnectOthers":
     "Las otras cuentas de {provider} esperan hasta que vuelvas a conectar {provider}.",
   "provider.settings.disconnectLocal":
-    "Dani Dex cierra la sesión de {provider} en este ordenador. La CLI de {provider} de tu terminal también cierra la sesión.",
-  "provider.settings.disconnectHost": "Dani Dex cierra la sesión de {provider} en el servidor.",
+    "dani-dex cierra la sesión de {provider} en este ordenador. La CLI de {provider} de tu terminal también cierra la sesión.",
+  "provider.settings.disconnectHost": "dani-dex cierra la sesión de {provider} en el servidor.",
   "provider.settings.geminiKeyReplacesAccount":
     "Se usa una clave de API de Gemini guardada en lugar de un inicio de sesión de Google. Para usar un plan de Google y sus modelos, elimina la clave.",
   "provider.settings.museKeyInUse":
     "Muse usa esta clave, no tu inicio de sesión. Para usar tu inicio de sesión, elimina la clave.",
   "provider.settings.versionInstalledByUser": "{version} · instalada por ti",
-  "provider.settings.versionDownloaded": "{version} · descargada por Dani Dex",
+  "provider.settings.versionDownloaded": "{version} · descargada por dani-dex",
   "provider.settings.otherVersionInstalledByUser": "Sin usar: {version} · instalada por ti",
-  "provider.settings.otherVersionDownloaded": "Sin usar: {version} · descargada por Dani Dex",
+  "provider.settings.otherVersionDownloaded": "Sin usar: {version} · descargada por dani-dex",
   "provider.settings.installedVersionIncomplete":
-    "Algunos modelos necesitan una parte que esta versión no tiene. Descarga la versión de Dani Dex para usarlos.",
+    "Algunos modelos necesitan una parte que esta versión no tiene. Descarga la versión de dani-dex para usarlos.",
   "provider.settings.useInstalledVersion": "Usar la instalada",
-  "provider.settings.useDownloadedVersion": "Usar la de Dani Dex",
+  "provider.settings.useDownloadedVersion": "Usar la de dani-dex",
   "provider.settings.cache": "Caché",
   "provider.settings.promptCache": "Caché de prompts",
   "provider.settings.promptCacheDescription":
@@ -357,11 +345,11 @@ export const messages = {
   "provider.settings.modelsLoadFailed": "No se pudieron cargar los modelos de este servidor.",
   "provider.settings.deleteTitle": "Eliminar {name}",
   "provider.settings.deleteOn":
-    "Desactiva {name} y elimina la CLI que descargó Dani Dex. Las cuentas, los inicios de sesión y los agentes se mantienen.",
+    "Desactiva {name} y elimina la CLI que descargó dani-dex. Las cuentas, los inicios de sesión y los agentes se mantienen.",
   "provider.settings.deleteOff":
-    "Elimina la CLI que Dani Dex descargó para {name} ({size}). Las cuentas, los inicios de sesión y los agentes se mantienen.",
+    "Elimina la CLI que dani-dex descargó para {name} ({size}). Las cuentas, los inicios de sesión y los agentes se mantienen.",
   "provider.settings.removeDownloadFailed": "No se pudo quitar la descarga.",
   "provider.settings.disconnectLocalOnly":
-    "Dani Dex cierra la sesión de {provider} en este ordenador. La CLI de {provider} en tu terminal mantiene su propia sesión.",
+    "dani-dex cierra la sesión de {provider} en este ordenador. La CLI de {provider} en tu terminal mantiene su propia sesión.",
   "provider.settings.updateAll": "Actualizar todo",
 } as const satisfies PartialTranslation<typeof source>;

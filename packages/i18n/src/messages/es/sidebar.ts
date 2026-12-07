@@ -27,9 +27,6 @@ export const messages = {
   "sidebar.filter.allFolders": "Todas las carpetas",
   "sidebar.filter.clear": "Borrar filtros",
   "sidebar.filter.noMatch": "Ningún chat coincide con estos filtros",
-  "sidebar.tabs.label": "Pestañas de chats",
-  "sidebar.tabs.all": "Todos",
-  "sidebar.tabs.edit": "Editar pestañas",
   "sidebar.order.title": "Ordenar chats",
   "sidebar.order.manual": "Manual",
   "sidebar.order.recent": "Actividad reciente",
@@ -162,7 +159,7 @@ export const messages = {
   "sidebar.delete.pending": "Eliminando…",
   "sidebar.delete.title": "¿Eliminar {name}?",
   "sidebar.delete.agentDescription":
-    "Esto elimina de la aplicación el agente y su conversación de Dani Dex. Se eliminan su cola, recuerdos, rutinas y espacio de trabajo. El historial guardado por separado por el proveedor CLI conectado no se elimina.",
+    "Esto elimina de la aplicación el agente y su conversación de dani-dex. Se eliminan su cola, recuerdos, rutinas y espacio de trabajo. El historial guardado por separado por el proveedor CLI conectado no se elimina.",
   "sidebar.delete.channelDescription":
     "Esto detiene el canal. Su historial permanece en Canales eliminados solo para consulta. Puedes restaurarlo desde allí. Los agentes miembros se conservan.",
   "sidebar.delete.sectionDescription":
@@ -180,9 +177,6 @@ export const messages = {
   "sidebar.mobileApp.iphone": "iPhone",
   "sidebar.mobileApp.android": "Android",
   "sidebar.mobileApp.dismiss": "Cerrar el anuncio de la aplicación móvil",
-  "sidebar.chromeExtension.title": "Tus agentes, en Chrome",
-  "sidebar.chromeExtension.add": "Añadir a Chrome",
-  "sidebar.chromeExtension.dismiss": "Cerrar el anuncio de la extensión de Chrome",
   "sidebar.storage.lowTitle": "Almacenamiento casi lleno",
   "sidebar.storage.fullTitle": "Almacenamiento lleno",
   "sidebar.storage.body": "{used} de {total} en uso en {server}.",
@@ -207,6 +201,6 @@ export const messages = {
   "sidebar.community.title": "Toma asiento.",
   "sidebar.community.body": "Hay un lugar para ti en el futuro de la IA. Únete a la comunidad en Discord y X.",
   "sidebar.community.joinDiscord": "Unirse a Discord",
-  "sidebar.community.followX": "Seguir a Dani Dex en X",
+  "sidebar.community.followX": "Seguir a dani-dex en X",
   "sidebar.community.dismiss": "Cerrar la invitación a la comunidad",
 } as const satisfies PartialTranslation<typeof source>;

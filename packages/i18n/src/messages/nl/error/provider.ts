@@ -3,29 +3,29 @@ import type { messages as source } from "../../en/error/provider";
 
 export const messages = {
   "error.provider.mcpConfig":
-    "Dani Dex kon geen MCP-servers registreren in de configuratie van Codex. Controleer of je Codex-config.toml geldig en beschrijfbaar is en start Dani Dex opnieuw.",
+    "dani-dex kon geen MCP-servers registreren in de configuratie van Codex. Controleer of je Codex-config.toml geldig en beschrijfbaar is en start dani-dex opnieuw.",
   "error.provider.computerUseConfig":
-    "Dani Dex kon Computerbesturing niet registreren in de configuratie van Codex. Controleer of je Codex-config.toml geldig en beschrijfbaar is en start Dani Dex opnieuw. Je kunt Computerbesturing uitzetten in de instellingen van de teamgenoot om zonder door te gaan.",
-  "error.provider.codexUnresponsive": "Codex reageerde niet meer, dus Dani Dex heeft het proces beëindigd.",
-  "error.provider.acpUnresponsive": "{provider} reageerde niet op tijd, dus Dani Dex heeft het proces beëindigd.",
+    "dani-dex kon Computerbesturing niet registreren in de configuratie van Codex. Controleer of je Codex-config.toml geldig en beschrijfbaar is en start dani-dex opnieuw. Je kunt Computerbesturing uitzetten in de instellingen van de teamgenoot om zonder door te gaan.",
+  "error.provider.codexUnresponsive": "Codex reageerde niet meer, dus dani-dex heeft het proces beëindigd.",
+  "error.provider.acpUnresponsive": "{provider} reageerde niet op tijd, dus dani-dex heeft het proces beëindigd.",
   "error.provider.acpSignInLost":
-    "{provider} is zijn aanmelding kwijt, dus Dani Dex heeft het proces beëindigd. Stuur je bericht opnieuw.",
+    "{provider} is zijn aanmelding kwijt, dus dani-dex heeft het proces beëindigd. Stuur je bericht opnieuw.",
   "error.provider.acpRefusedUntilRestart":
-    "{provider} heeft een bericht geweigerd, dus Dani Dex heeft het proces beëindigd. Stuur je bericht opnieuw.",
+    "{provider} heeft een bericht geweigerd, dus dani-dex heeft het proces beëindigd. Stuur je bericht opnieuw.",
   "error.provider.acpServerLost": "{provider} heeft de verbinding verloren. Stuur je bericht opnieuw.",
   "error.provider.acpServerLostEnded":
-    "{provider} heeft de verbinding verloren, dus Dani Dex heeft het proces beëindigd.",
+    "{provider} heeft de verbinding verloren, dus dani-dex heeft het proces beëindigd.",
   "error.provider.acpSettingsTimedOut": "{provider} reageerde niet op tijd. Probeer het zo opnieuw.",
   "error.provider.acpPlanUsedUp":
     "{provider} meldt dat je abonnement op is. Kies een ander model of upgrade je {provider}-abonnement.",
   "error.provider.acpMcpNotLoaded":
-    "{provider} heeft de tools van Dani Dex niet geladen, dus deze agent kan ze niet gebruiken en zijn teamgenoten niet bereiken. Een teambeleid van {provider} kan lokale MCP-servers blokkeren. Vraag je teambeheerder om ze toe te staan en probeer het opnieuw.",
+    "{provider} heeft de tools van dani-dex niet geladen, dus deze agent kan ze niet gebruiken en zijn teamgenoten niet bereiken. Een teambeleid van {provider} kan lokale MCP-servers blokkeren. Vraag je teambeheerder om ze toe te staan en probeer het opnieuw.",
   "error.provider.acpToolsNotLoaded":
-    "{provider} heeft dit bericht zonder de tools van Dani Dex uitgevoerd, dus de agent kon zijn teamgenoten niet bereiken, de browser niet gebruiken en geen bestanden bijvoegen. Probeer het opnieuw.",
+    "{provider} heeft dit bericht zonder de tools van dani-dex uitgevoerd, dus de agent kon zijn teamgenoten niet bereiken, de browser niet gebruiken en geen bestanden bijvoegen. Probeer het opnieuw.",
   "error.provider.acpOwnMcpServerFailed":
-    "{provider} kon de MCP-server {name} niet starten, dus het antwoord is gestopt. Deze server staat in je eigen {provider}-instellingen, niet in Dani Dex. Verwijder of herstel de server daar en start dan een nieuwe chat.",
+    "{provider} kon de MCP-server {name} niet starten, dus het antwoord is gestopt. Deze server staat in je eigen {provider}-instellingen, niet in dani-dex. Verwijder of herstel de server daar en start dan een nieuwe chat.",
   "error.provider.endpointsReadOnly":
-    "De opgeslagen endpoints zijn geschreven door een nieuwere versie van Dani Dex, of het bestand kan niet worden gelezen. Werk Dani Dex bij om ze te wijzigen.",
+    "De opgeslagen endpoints zijn geschreven door een nieuwere versie van dani-dex, of het bestand kan niet worden gelezen. Werk dani-dex bij om ze te wijzigen.",
   "error.provider.endpointNoSecureStorage":
     "Deze computer heeft geen beveiligde opslag, dus een API-sleutel of header kan niet worden opgeslagen. Verwijder ze, of gebruik een endpoint dat geen inloggegevens nodig heeft.",
   "error.provider.endpointDuplicate":
@@ -36,7 +36,7 @@ export const messages = {
   "error.provider.endpointSecretUnreadable":
     "Deze computer kan de opgeslagen API-sleutel en headers niet lezen. Voer de API-sleutel en de headers opnieuw in, zodat er niets verloren gaat.",
   "error.provider.discoveryTimeout": "{host} reageerde niet op tijd.",
-  "error.provider.discoveryUnreachable": "Dani Dex kon geen verbinding maken met {host}.",
+  "error.provider.discoveryUnreachable": "dani-dex kon geen verbinding maken met {host}.",
   "error.provider.discoveryRedirect":
     "{host} stuurde een doorverwijzing. Voer het uiteindelijke adres van de server in.",
   "error.provider.discoveryRefused": "{host} heeft het verzoek geweigerd. Controleer de API-sleutel en de headers.",
@@ -44,7 +44,7 @@ export const messages = {
   "error.provider.discoveryTooLarge": "De modellenlijst van {host} is te groot.",
   "error.provider.discoveryInvalid": "{host} stuurde geen OpenAI-compatibele modellenlijst.",
   "error.provider.detectionSettingsReadOnly":
-    "De detectie-instellingen zijn geschreven door een nieuwere versie van Dani Dex, of het bestand kan niet worden gelezen. Werk Dani Dex bij om ze te wijzigen.",
+    "De detectie-instellingen zijn geschreven door een nieuwere versie van dani-dex, of het bestand kan niet worden gelezen. Werk dani-dex bij om ze te wijzigen.",
   "error.provider.detectionEntryInvalid":
     "Een adres moet een http://- of https://-URL zonder wachtwoord zijn, en een map moet een absoluut pad zijn.",
   "error.provider.detectionEntriesTooMany": "Er zijn te veel adressen of mappen.",
@@ -52,7 +52,7 @@ export const messages = {
   "error.provider.credentialFileTooLarge": "Het bestand met inloggegevens van de aanbieder is te groot.",
   "error.provider.environmentNameInvalid":
     "{name} is geen geldige variabelenaam. Gebruik letters, cijfers en _, en begin niet met een cijfer.",
-  "error.provider.environmentNameReserved": "Dani Dex stelt {name} in voor deze provider. Verwijder deze variabele.",
+  "error.provider.environmentNameReserved": "dani-dex stelt {name} in voor deze provider. Verwijder deze variabele.",
   "error.provider.environmentNameDuplicate": "{name} staat meer dan één keer in de lijst.",
   "error.provider.environmentValueTooLong": "De waarde van {name} is te lang.",
   "error.provider.environmentTooMany": "Een provider kan hoogstens {limit} variabelen hebben.",
@@ -71,14 +71,6 @@ export const messages = {
   "error.provider.opencodePackageMismatch": "Het OpenCode-pakket komt niet overeen met de runtimecatalogus.",
   "error.provider.opencodeChecksum": "Checksum van de OpenCode-runtime komt niet overeen.",
   "error.provider.opencodeLicenseChecksum": "Checksum van de OpenCode-licentie komt niet overeen.",
-  "error.provider.kilocodeArchivePath": "Het KiloCode-archief heeft een onverwacht pad.",
-  "error.provider.kilocodePackageMismatch": "Het KiloCode-pakket komt niet overeen met de runtimecatalogus.",
-  "error.provider.kilocodeChecksum": "De controlesom van de KiloCode-runtime komt niet overeen.",
-  "error.provider.kilocodeLicenseChecksum": "De controlesom van de KiloCode-licentie komt niet overeen.",
-  "error.provider.kilocodeNotStarted": "KiloCode kon niet starten. Voer `kilo --version` uit in een terminal.",
-  "error.provider.kilocodeMissing": "KiloCode is niet gedownload. Download het in Dani Dex om door te gaan.",
-  "error.provider.kilocodeVersionUnreadable": "De versie van de Kilo Code-CLI kon niet worden gelezen.",
-  "error.provider.kilocodeNoModels": "KiloCode heeft geen modellen opgegeven. Dani Dex kiest geen reservemodel.",
   "error.provider.grokChecksum": "Checksum van de Grok-runtime komt niet overeen.",
   "error.provider.grokLicenseChecksum": "Checksum van de Grok-licentie komt niet overeen.",
   "error.provider.grokNoticesChecksum": "Checksum van de Grok-kennisgevingen komt niet overeen.",
@@ -88,10 +80,10 @@ export const messages = {
   "error.provider.bunLicenseChecksum": "Checksum van de Bun-licentie komt niet overeen.",
   "error.provider.bunxDamaged": "De runner van de Bun-pakketbeheerder ontbreekt of is beschadigd.",
   "error.provider.releaseSourcesUnreachable":
-    "Dani Dex kon de releasebronnen van de aanbieder niet bereiken. Controleer de verbinding en probeer het opnieuw.",
+    "dani-dex kon de releasebronnen van de aanbieder niet bereiken. Controleer de verbinding en probeer het opnieuw.",
   "error.provider.runtimesUnsupported": "Runtimes van aanbieders zijn niet beschikbaar op dit platform.",
-  "error.provider.closing": "Dani Dex wordt gesloten.",
-  "error.provider.cliOverride": "Verwijder het expliciet ingestelde CLI-pad voordat je bijwerkt in Dani Dex.",
+  "error.provider.closing": "dani-dex wordt gesloten.",
+  "error.provider.cliOverride": "Verwijder het expliciet ingestelde CLI-pad voordat je bijwerkt in dani-dex.",
   "error.provider.runtimeUpdateIncomplete": "De update van de runtime is niet voltooid.",
   "error.provider.downloadHttp": "Download van de runtime is mislukt met HTTP {status}.",
   "error.provider.downloadNoData": "Download van de runtime gaf geen gegevens.",
@@ -109,7 +101,7 @@ export const messages = {
   "error.provider.unexpectedVersion": "De runtime van de aanbieder gaf een onverwachte versie.",
   "error.provider.metadataNoData": "Download van de runtime-metadata gaf geen gegevens.",
   "error.provider.metadataTooLarge": "De runtime-metadata zijn te groot.",
-  "error.provider.requestFailed": "Dani Dex kon {url} niet downloaden. {reason}",
+  "error.provider.requestFailed": "dani-dex kon {url} niet downloaden. {reason}",
   "error.provider.installRecordMismatch": "Het installatierecord van de runtime komt niet overeen.",
   "error.provider.runtimeChecksum": "Checksum van de runtime van de aanbieder komt niet overeen.",
   "error.provider.codexReleaseShape": "De Codex-release heeft een onverwachte vorm.",
@@ -155,27 +147,27 @@ export const messages = {
   "error.provider.acpNoModels": "ACP CLI heeft geen ACP-modellen aangeboden. dani-dex raadt geen reservemodel.",
   "error.provider.endpointRemoveBusy":
     "Wacht tot de actieve beurt en de wachtrij klaar zijn voordat je dit endpoint verwijdert.",
-  "error.provider.codexOutdated": "Codex CLI {version} is te oud. Dani Dex vereist 0.156.0 of nieuwer.",
+  "error.provider.codexOutdated": "Codex CLI {version} is te oud. dani-dex vereist 0.156.0 of nieuwer.",
   "error.provider.codexNotStarted": "Codex CLI is gevonden, maar kon niet worden gestart.",
   "error.provider.codexNotStartedHint":
     "Codex CLI is gevonden, maar kon niet worden gestart. Voer `codex --version` uit in een nieuwe terminal.",
   "error.provider.codexManagedNotStarted":
-    "ChatGPT is gedownload, maar kon niet worden gestart. Download het opnieuw in Dani Dex.",
-  "error.provider.codexMissing": "ChatGPT is niet gedownload. Download het in Dani Dex om door te gaan.",
-  "error.provider.claudeOutdated": "Claude Code {version} is te oud. Dani Dex vereist 2.1.232 of nieuwer.",
+    "ChatGPT is gedownload, maar kon niet worden gestart. Download het opnieuw in dani-dex.",
+  "error.provider.codexMissing": "ChatGPT is niet gedownload. Download het in dani-dex om door te gaan.",
+  "error.provider.claudeOutdated": "Claude Code {version} is te oud. dani-dex vereist 2.1.232 of nieuwer.",
   "error.provider.claudeNotStarted": "Claude CLI is gevonden, maar kon niet worden gestart.",
   "error.provider.claudeNotStartedHint":
     "Claude CLI is gevonden, maar kon niet worden gestart. Voer `claude --version` uit in een nieuwe terminal.",
   "error.provider.claudeManagedNotStarted":
-    "Claude is gedownload, maar kon niet worden gestart. Download het opnieuw in Dani Dex.",
-  "error.provider.claudeMissing": "Claude is niet gedownload. Download het in Dani Dex om door te gaan.",
-  "error.provider.grokOutdated": "Grok CLI {version} is te oud. Dani Dex vereist 1.0.5 of nieuwer.",
+    "Claude is gedownload, maar kon niet worden gestart. Download het opnieuw in dani-dex.",
+  "error.provider.claudeMissing": "Claude is niet gedownload. Download het in dani-dex om door te gaan.",
+  "error.provider.grokOutdated": "Grok CLI {version} is te oud. dani-dex vereist 1.0.5 of nieuwer.",
   "error.provider.grokNotStarted": "Grok CLI is gevonden, maar kon niet worden gestart.",
   "error.provider.grokNotStartedHint":
     "Grok CLI is gevonden, maar kon niet worden gestart. Voer `grok --version` uit in een nieuwe terminal.",
-  "error.provider.grokMissing": "Grok is niet gedownload. Download het in Dani Dex om door te gaan.",
+  "error.provider.grokMissing": "Grok is niet gedownload. Download het in dani-dex om door te gaan.",
   "error.provider.opencodeNotStarted": "OpenCode kon niet starten. Voer `opencode --version` uit in een terminal.",
-  "error.provider.opencodeMissing": "OpenCode is niet gedownload. Download het in Dani Dex om door te gaan.",
+  "error.provider.opencodeMissing": "OpenCode is niet gedownload. Download het in dani-dex om door te gaan.",
   "error.provider.codexVersionUnreadable": "Kan de versie van Codex CLI niet lezen.",
   "error.provider.claudeVersionUnreadable": "Kan de versie van Claude CLI niet lezen.",
   "error.provider.grokVersionUnreadable": "Kan de versie van Grok CLI niet lezen.",
@@ -184,7 +176,7 @@ export const messages = {
   "error.provider.connectBeforeProfile": "Verbind de gekozen aanbieder voordat je een profiel maakt.",
   "error.provider.cliNotReady": "{provider} CLI is niet klaar of niet ingelogd.",
   "error.provider.cliTimedOut":
-    "{provider} reageerde niet op tijd. De computer is misschien bezet. Dani Dex probeert het opnieuw.",
+    "{provider} reageerde niet op tijd. De computer is misschien bezet. dani-dex probeert het opnieuw.",
   "error.provider.cliTimedOutRefresh":
     "{provider} reageerde niet op tijd. De computer is misschien bezet. Vernieuw de aanbieders om het opnieuw te proberen.",
   "error.provider.stoppedBeforeStart": "{provider} stopte voordat dit bericht begon. Stuur het bericht opnieuw.",
@@ -193,7 +185,7 @@ export const messages = {
   "error.provider.sessionResumeTimedOut":
     "{provider} opende deze chat niet op tijd, dus dit bericht is niet begonnen. Open op de computer waarop dani-dex draait Aanbieders, kies {provider} en klik op Herstarten. Probeer het daarna opnieuw.",
   "error.provider.serviceUnreachable":
-    "{provider} kan geen verbinding maken met zijn service. Controleer je internetverbinding. Dani Dex probeert het opnieuw.",
+    "{provider} kan geen verbinding maken met zijn service. Controleer je internetverbinding. dani-dex probeert het opnieuw.",
   "error.provider.serviceUnreachableRefresh":
     "{provider} kan geen verbinding maken met zijn service. Controleer je internetverbinding en vernieuw daarna de aanbieders.",
   "error.provider.acpStartTimedOut":
@@ -201,9 +193,9 @@ export const messages = {
   "error.provider.acpModelsTimedOut":
     "{provider} gaf de modellen niet binnen {seconds} s. De computer is misschien bezet.",
   "error.provider.startStopped":
-    "{provider} is meerdere keren achter elkaar niet gestart, dus Dani Dex probeert het niet meer. Vernieuw de aanbieders om het opnieuw te proberen.",
+    "{provider} is meerdere keren achter elkaar niet gestart, dus dani-dex probeert het niet meer. Vernieuw de aanbieders om het opnieuw te proberen.",
   "error.provider.startPaused":
-    "{provider} is meerdere keren achter elkaar niet gestart. Dani Dex probeert het opnieuw bij het volgende bericht of de volgende routine. Vernieuw de providers om het nu te proberen.",
+    "{provider} is meerdere keren achter elkaar niet gestart. dani-dex probeert het opnieuw bij het volgende bericht of de volgende routine. Vernieuw de providers om het nu te proberen.",
   "error.provider.tempDiskSpace":
     "{provider} heeft minstens 1 GB vrije schijfruimte nodig om te starten. Maak ruimte vrij en vernieuw daarna de aanbieders.",
   "error.provider.noCodeSignIn": "Bij {provider} kun je niet inloggen met een code.",
@@ -215,18 +207,18 @@ export const messages = {
   "error.provider.codeLoginUnsupported":
     "Deze server kan niet inloggen met een geplakte code. Log in op de servercomputer, in de browser daar.",
   "error.provider.claudeLoginNotSaved":
-    "Claude kan de aanmelding niet opslaan op de Mac. Start de Mac waarop Dani Dex draait opnieuw op en verbind Claude daarna opnieuw.",
+    "Claude kan de aanmelding niet opslaan op de Mac. Start de Mac waarop dani-dex draait opnieuw op en verbind Claude daarna opnieuw.",
   "error.provider.cliBusyRetry":
     "De {provider} CLI werkt aan een beurt. Wacht tot die klaar is en probeer het opnieuw.",
   "error.provider.cliSigningIn":
     "De {provider} CLI is bezig met inloggen. Rond het inloggen af of annuleer het, en werk dan bij.",
   "error.provider.cliBusyUpdate": "De {provider} CLI werkt aan een beurt. Wacht tot die klaar is en werk dan bij.",
-  "error.provider.cliSelectFailed": "Dani Dex kon de geïnstalleerde beheerde CLI niet selecteren.",
+  "error.provider.cliSelectFailed": "dani-dex kon de geïnstalleerde beheerde CLI niet selecteren.",
   "error.provider.noAuthenticatedAccount": "{provider} gaf geen geverifieerd account terug.",
   "error.provider.codexModelProvider":
     "Codex op deze computer gebruikt een andere modelaanbieder, en die aanbieder gebruikt geen ChatGPT-aanmelding of OpenAI-API-sleutel. ChatGPT-agents kunnen die aanbieder nu gebruiken. Zet de modelaanbieder van Codex terug op OpenAI om je ChatGPT-account te gebruiken.",
   "error.provider.signInExpired": "Je inlog bij {provider} is verlopen. Log opnieuw in om door te gaan.",
-  "error.provider.cliActivateFailed": "Dani Dex kon de beheerde CLI niet activeren.",
+  "error.provider.cliActivateFailed": "dani-dex kon de beheerde CLI niet activeren.",
   "error.provider.noMainlandChinaSignIn": "{provider} heeft geen aanmelding voor het Chinese vasteland.",
   "error.provider.cliNewVersionNotStarted": "De nieuwe versie is niet gestart.",
   "error.provider.cliBusyReconnect":
@@ -255,8 +247,6 @@ export const messages = {
     "Je OpenCode-API-sleutel is verlopen. Maak een nieuwe sleutel in OpenCode Console, plak hem in de OpenCode-instellingen en probeer het opnieuw.",
   "error.provider.opencodeKeyRefused":
     "OpenCode Go heeft je opgeslagen API-sleutel geweigerd. De sleutel is misschien verlopen. Maak een nieuwe sleutel in OpenCode Console, plak hem in de OpenCode-instellingen en probeer het opnieuw.",
-  "error.provider.opencodeOwnGoKeyRefused":
-    "OpenCode heeft niet de sleutel gebruikt die je in dani-dex hebt opgeslagen. Het gebruikte een andere OpenCode Go-sleutel die OpenCode zelf bewaart, en OpenCode Go heeft die sleutel geweigerd. Voer `opencode auth logout opencode-go` uit in een terminal op de computer waarop de agent draait en kies de sleutel om die sleutel te verwijderen. Probeer het daarna opnieuw.",
   "error.provider.opencodeGoRequestRefused":
     "OpenCode Go heeft het verzoek geweigerd. Een nieuwe API-sleutel lost dit niet op. Je OpenCode Go-abonnement is misschien niet actief, of OpenCode Go blokkeert misschien je netwerk: sommige diensten blokkeren vpn's, proxy's of bepaalde landen. Controleer in OpenCode Console of je abonnement actief is, of zet de vpn uit, en probeer het opnieuw. Je kunt ook een ander model kiezen.",
   "error.provider.opencodeServiceFailure":
@@ -269,11 +259,11 @@ export const messages = {
   "error.provider.opencodeInvalidUpload":
     "De modelaanbieder van OpenCode meldde een ongeldig uploadverzoek. Kies een ander model en ga verder. Controleer opgeslagen routines voordat je ze opnieuw maakt.\n{detail}",
   "error.provider.opencodeUnreadableContent":
-    "Dit model kan een bestand of afbeelding in deze chat niet lezen. Dani Dex heeft een nieuwe OpenCode-sessie gestart met de chatgeschiedenis. Stuur je bericht opnieuw zonder het bestand, of kies een model dat bestanden kan lezen. Heb je dit model aan een eigen aanbieder toegevoegd, schakel dan in de instellingen bij ‘Accepteert’ ‘Afbeeldingen’ uit.",
+    "Dit model kan een bestand of afbeelding in deze chat niet lezen. dani-dex heeft een nieuwe OpenCode-sessie gestart met de chatgeschiedenis. Stuur je bericht opnieuw zonder het bestand, of kies een model dat bestanden kan lezen. Heb je dit model aan een eigen aanbieder toegevoegd, schakel dan in de instellingen bij ‘Accepteert’ ‘Afbeeldingen’ uit.",
   "error.provider.opencodeOutOfMemory":
-    "De modelserver heeft niet genoeg geheugen voor deze chat. Begin een nieuwe chat, of laad het model met een kleinere contextlengte en vul hetzelfde venster in bij de providerinstellingen in Dani Dex.",
+    "De modelserver heeft niet genoeg geheugen voor deze chat. Begin een nieuwe chat, of laad het model met een kleinere contextlengte en vul hetzelfde venster in bij de providerinstellingen in dani-dex.",
   "error.provider.opencodeContextTooSmall":
-    "Deze chat past niet in het contextvenster van het model. Laad het model in Ollama of LM Studio met een grotere contextlengte, en vul hetzelfde venster in bij de providerinstellingen in Dani Dex. Of kies een groter model.",
+    "Deze chat past niet in het contextvenster van het model. Laad het model in Ollama of LM Studio met een grotere contextlengte, en vul hetzelfde venster in bij de providerinstellingen in dani-dex. Of kies een groter model.",
   "error.provider.opencodeFreeLimit":
     "De gratis OpenCode-modellen hebben hun gebruikslimiet bereikt. Alle gratis modellen delen deze limiet. Plak een OpenCode Go-sleutel in de OpenCode-instellingen om door te gaan, of kies een model van een andere aanbieder.",
   "error.provider.opencodeProviderFailed":
@@ -293,19 +283,15 @@ export const messages = {
   "error.provider.opencodeSafetyBlocked":
     "De modelaanbieder heeft dit bericht geblokkeerd vanwege zijn veiligheidsregels. Stuur je verzoek opnieuw met andere woorden. Als hij ook je volgende berichten blokkeert, start dan een nieuwe chat of kies een ander model.",
   "error.provider.opencodeNetwork":
-    "OpenCode kon geen verbinding maken met de modelaanbieder. Controleer de netwerkverbinding van de computer waarop Dani Dex draait en probeer het opnieuw.\n{detail}",
+    "OpenCode kon geen verbinding maken met de modelaanbieder. Controleer de netwerkverbinding van de computer waarop dani-dex draait en probeer het opnieuw.\n{detail}",
   "error.provider.codexStateBusy":
     "ChatGPT bereidt na een eerdere start nog de lokale geschiedenis voor. Wacht een paar minuten en probeer het opnieuw.",
   "error.provider.codexThreadInUse":
     "Een andere Codex-app heeft deze chat open, zoals de Codex-desktopapp, de Codex CLI of een IDE-extensie. Maar één app tegelijk kan naar een Codex-chat schrijven. Sluit de chat in die app en stuur je bericht dan opnieuw.",
   "error.provider.realtimeLimitZero":
-    "Linux heeft de provider gestopt, omdat Dani Dex een realtime-CPU-limiet van 0 heeft. De limiet komt van je systeem. Installeer en start rtkit (`rtkit-daemon`), voer `systemctl --user restart xdg-desktop-portal` uit en start Dani Dex daarna opnieuw. Alleen xdg-desktop-portal opnieuw starten helpt niet zolang rtkit ontbreekt.",
+    "Linux heeft de provider gestopt, omdat dani-dex een realtime-CPU-limiet van 0 heeft. De limiet komt van je systeem. Installeer en start rtkit (`rtkit-daemon`), voer `systemctl --user restart xdg-desktop-portal` uit en start dani-dex daarna opnieuw. Alleen xdg-desktop-portal opnieuw starten helpt niet zolang rtkit ontbreekt.",
   "error.provider.cpuUnsupported":
     "De processor van deze computer kan deze aanbieder niet uitvoeren. Gebruik een andere aanbieder.",
-  "error.provider.largeMemoryPages":
-    "Deze aanbieder kan niet draaien op deze Linux-kernel, omdat de kernel geheugenpagina’s groter dan 4 KiB gebruikt, zoals op Raspberry Pi 5 of Asahi Linux. Gebruik een kernel met pagina’s van 4 KiB of een andere aanbieder.",
-  "error.provider.ipv6Missing":
-    "Deze aanbieder heeft IPv6 nodig, en IPv6 staat uit op deze computer. Zet IPv6 aan en probeer het opnieuw. Verwijder in WSL ipv6.disable=1 uit .wslconfig en voer wsl --shutdown uit.",
   "error.provider.windowsBlocked":
     "Windows-beveiligingsinstellingen, zoals Slim app-beheer, hebben het starten van deze provider verhinderd. Gebruik een andere provider.",
   "error.provider.opencodeDatabaseNewer":
@@ -316,12 +302,8 @@ export const messages = {
     "Het OpenCode-model beëindigde de beurt zonder antwoord. Probeer het opnieuw, of kies een ander model.",
   "error.provider.opencodeReasoningWithoutAnswer":
     "Het OpenCode-model beëindigde de beurt na het redeneren, zonder antwoord. Probeer het opnieuw, of kies een ander model.",
-  "error.provider.opencodeToolCallsAsText":
-    "Het OpenCode-model schreef zijn acties als tekst en voerde ze niet uit. Probeer het opnieuw, of kies een ander model.",
   "error.provider.acpNoAnswer":
     "{provider} beëindigde de beurt zonder antwoord. Stuur het bericht opnieuw, of begin een nieuwe chat.",
-  "error.provider.teammateResultsNoAnswer":
-    "{provider} kreeg de resultaten van zijn teamgenoten en beëindigde daarna de beurt zonder antwoord. Vraag de agent om verder te gaan.",
   "error.provider.noAnswerAfterSteps":
     "{provider} voerde enkele stappen uit en beëindigde de beurt daarna zonder antwoord. Vraag de agent wat hij deed voordat je hetzelfde verzoek opnieuw stuurt.",
   "error.provider.acpRefusedNoReason": "{provider} stopte zonder antwoord. Stuur het bericht opnieuw.",
@@ -332,16 +314,16 @@ export const messages = {
   "error.provider.noneReady": "Er is geen agentaanbieder klaar.",
   "error.provider.claudeTurnActive": "Wacht op de actieve Claude-beurt voordat je de context vernieuwt.",
   "error.provider.codexLoginRequired": "Codex vereist inloggen met een ChatGPT-abonnement. Voer `codex login` uit.",
-  "error.provider.cliUpdateFailed": "Dani Dex kon de {provider} CLI niet bijwerken. {reason}",
+  "error.provider.cliUpdateFailed": "dani-dex kon de {provider} CLI niet bijwerken. {reason}",
   "error.provider.tryAgain": "Probeer het opnieuw.",
   "error.provider.noAgentProcess": "{provider} heeft geen proces dat draait voor deze agent.",
   "error.provider.stoppedBeforeAgentProcess": "{provider} is gestopt voordat het proces van de agent startte.",
   "error.provider.archiveUnreadable":
     "Het runtime-archief kan niet worden gelezen of gebruikt een niet-ondersteunde indeling.",
-  "error.provider.antigravityMissing": "Gemini is niet gedownload. Download het in Dani Dex om door te gaan.",
+  "error.provider.antigravityMissing": "Gemini is niet gedownload. Download het in dani-dex om door te gaan.",
   "error.provider.antigravityNotStarted": "De Gemini-server is gevonden, maar de versie kan niet worden gelezen.",
   "error.provider.antigravityOverrideInvalid":
-    "De Gemini-server in OPENBOT_ANTIGRAVITY_PATH ontbreekt of is niet uitvoerbaar. Corrigeer het pad of verwijder de variabele en start Dani Dex daarna opnieuw.",
+    "De Gemini-server in OPENBOT_ANTIGRAVITY_PATH ontbreekt of is niet uitvoerbaar. Corrigeer het pad of verwijder de variabele en start dani-dex daarna opnieuw.",
   "error.provider.antigravityVersionUnreadable": "Kan de versie van de Gemini-server niet lezen.",
   "error.provider.antigravitySignIn": "Log in met Google om Gemini te gebruiken.",
   "error.provider.antigravityModelAtCapacity":
@@ -361,13 +343,11 @@ export const messages = {
   "error.provider.antigravityNetwork":
     "Gemini heeft de verbinding met Google verloren. Stuur je bericht opnieuw. ({cause})",
   "error.provider.antigravitySessionRejected":
-    "Gemini heeft dit verzoek geweigerd zonder de oorzaak te geven. Een item in de chatgeschiedenis kan de oorzaak zijn, zoals een afbeelding die de agent heeft geopend. Dani Dex heeft een nieuwe Gemini-sessie gestart met de chatgeschiedenis. Probeer het opnieuw. Blijft de fout, kies dan een ander model.",
+    "Gemini heeft dit verzoek geweigerd zonder de oorzaak te geven. Een item in de chatgeschiedenis kan de oorzaak zijn, zoals een afbeelding die de agent heeft geopend. dani-dex heeft een nieuwe Gemini-sessie gestart met de chatgeschiedenis. Probeer het opnieuw. Blijft de fout, kies dan een ander model.",
   "error.provider.antigravityHistoryUnreadable":
-    "Gemini kon de opgeslagen geschiedenis van deze chat niet lezen. Dani Dex heeft een nieuwe Gemini-sessie met de chatgeschiedenis gestart. Stuur je bericht opnieuw.",
+    "Gemini kon de opgeslagen geschiedenis van deze chat niet lezen. dani-dex heeft een nieuwe Gemini-sessie met de chatgeschiedenis gestart. Stuur je bericht opnieuw.",
   "error.provider.acpTurnStuck":
     "{provider} heeft de vorige beurt niet afgerond en heeft dit bericht daarom niet aangenomen. dani-dex heeft een nieuwe {provider}-sessie gestart met de chatgeschiedenis. Stuur je bericht opnieuw.",
-  "error.provider.antigravityLicenseRefused":
-    "Google meldt dat je account geen licentie heeft voor dit model. Kies een ander model en stuur je bericht opnieuw.\n{detail}",
   "error.provider.antigravityLocationUnsupported":
     "Google staat Gemini niet toe vanaf de netwerklocatie van de computer waarop deze agent draait. Gebruik Gemini op een andere computer, of kies een andere aanbieder voor deze agent.\n{detail}",
   "error.provider.antigravityTurnStopped":
@@ -383,28 +363,26 @@ export const messages = {
   "error.provider.cursorArchivePath": "Het Cursor-archief bevat een onverwacht bestand.",
   "error.provider.cursorChecksum": "Checksum van de Cursor-runtime komt niet overeen.",
   "error.provider.cursorReleaseShape": "De Cursor-release heeft een onverwachte vorm.",
-  "error.provider.cursorMissing": "Cursor is niet gedownload. Download het in Dani Dex om door te gaan.",
+  "error.provider.cursorMissing": "Cursor is niet gedownload. Download het in dani-dex om door te gaan.",
   "error.provider.cursorNotStarted": "De Cursor-agent is gevonden, maar de versie kan niet worden gelezen.",
   "error.provider.cursorVersionUnreadable": "Kan de versie van de Cursor-agent niet lezen.",
   "error.provider.cursorSignIn": "Log in met Cursor of stel CURSOR_API_KEY in om Cursor te gebruiken.",
   "error.provider.cursorSignInUnusable":
     "Cursor kon met je aanmelding geen verbinding maken met zijn server. Controleer je internetverbinding en log daarna opnieuw in bij Cursor.",
-  "error.provider.cursorNoModels":
-    "Cursor heeft zijn lijst met modellen niet gestuurd. Kies 'Verbinden' om opnieuw aan te melden bij Cursor. Blijft dit bericht staan, controleer dan of je Cursor-abonnement modellen bevat.",
   "error.provider.clineArchivePath": "Het Cline-archief heeft een onverwacht pad.",
   "error.provider.clinePackageMismatch": "Het Cline-pakket komt niet overeen met de runtimecatalogus.",
   "error.provider.clineChecksum": "Checksum van de Cline-runtime komt niet overeen.",
   "error.provider.clineLicenseChecksum": "Checksum van de Cline-licentie komt niet overeen.",
-  "error.provider.clineMissing": "Cline is niet gedownload. Download het in Dani Dex om door te gaan.",
-  "error.provider.clineOutdated": "Cline CLI {version} is te oud. Dani Dex vereist 3.0.68 of nieuwer.",
+  "error.provider.clineMissing": "Cline is niet gedownload. Download het in dani-dex om door te gaan.",
+  "error.provider.clineOutdated": "Cline CLI {version} is te oud. dani-dex vereist 3.0.68 of nieuwer.",
   "error.provider.clineNotStarted": "Cline kon niet starten. Voer `cline --version` uit in een terminal.",
   "error.provider.clineVersionUnreadable": "Kan de versie van Cline CLI niet lezen.",
   "error.provider.clineSignIn": "Log in met Cline of stel CLINE_API_KEY in om Cline te gebruiken.",
   "error.provider.kimiArchivePath": "Het Kimi-archief heeft een onverwacht pad.",
   "error.provider.kimiChecksum": "Checksum van de Kimi-runtime komt niet overeen.",
   "error.provider.kimiLicenseChecksum": "Checksum van de Kimi-licentie komt niet overeen.",
-  "error.provider.kimiMissing": "Kimi is niet gedownload. Download het in Dani Dex om door te gaan.",
-  "error.provider.kimiOutdated": "Kimi CLI {version} is te oud. Dani Dex vereist 1.52.0 of nieuwer.",
+  "error.provider.kimiMissing": "Kimi is niet gedownload. Download het in dani-dex om door te gaan.",
+  "error.provider.kimiOutdated": "Kimi CLI {version} is te oud. dani-dex vereist 1.52.0 of nieuwer.",
   "error.provider.kimiNotStarted": "Kimi kon niet starten. Voer `kimi --version` uit in een terminal.",
   "error.provider.kimiVersionUnreadable": "Kan de versie van Kimi CLI niet lezen.",
   "error.provider.kimiSignIn": "Log in met Kimi Code om Kimi te gebruiken.",
@@ -419,71 +397,57 @@ export const messages = {
   "error.provider.hermesTurnFailed":
     "Hermes kon deze beurt niet afmaken. Als het antwoord een reden geeft, volg die dan. Zo niet, dan is een MCP-server van deze agent misschien niet beschikbaar: controleer hem in Marktplaats, Apps, en stuur je bericht opnieuw.",
   "error.provider.hermesRefused":
-    "Hermes heeft dit bericht geweigerd voordat het begon. Stuur het opnieuw. Als Hermes elk bericht weigert, start Dani Dex dan opnieuw op de computer waarop deze agent draait.",
+    "Hermes heeft dit bericht geweigerd voordat het begon. Stuur het opnieuw. Als Hermes elk bericht weigert, start dani-dex dan opnieuw op de computer waarop deze agent draait.",
   "error.provider.hermesConnectionLost":
     "Hermes heeft tijdens dit bericht de verbinding verloren en weet dus niet of het werk klaar is. Controleer wat de agent heeft gedaan voordat je het bericht opnieuw stuurt.",
   "error.provider.copilotThinkingRejected":
     "GitHub Copilot kon dit model niet gebruiken: het model accepteerde de denkinstelling niet. Selecteer een ander model voor deze agent en verstuur je bericht opnieuw.",
-  "error.provider.copilotAnswerIncomplete":
-    "Het model stopte voordat het antwoord klaar was. Verstuur je bericht opnieuw of selecteer een ander model voor deze agent.",
   "error.provider.usageLimitReached": "Het account heeft de gebruikslimiet bereikt.",
   "error.provider.claudeContextFull":
-    "Deze chat is te lang geworden voor Claude. Dani Dex heeft een nieuwe Claude Code-sessie gestart met de chatgeschiedenis. Probeer het opnieuw.",
+    "Deze chat is te lang geworden voor Claude. dani-dex heeft een nieuwe Claude Code-sessie gestart met de chatgeschiedenis. Probeer het opnieuw.",
   "error.provider.claudeApiKeyNoCredit":
     "De Anthropic-API-sleutel heeft geen API-tegoed. Een Claude-abonnement betaalt geen verzoeken met een API-sleutel. Voeg tegoed toe in de Anthropic Console, of log bij Instellingen in bij Claude en kies het Claude-account in het modelmenu van de agent.",
   "error.provider.claudeAccountNoCredit":
     "Het tegoed van je Claude-account is te laag. Sommige verzoeken, zoals de snelle modus, gebruiken gebruikstegoed, ook als je Claude-abonnement nog gebruik over heeft. Voeg gebruikstegoed toe in je Claude-account, of kies een ander model in het modelmenu van de agent.",
-  "error.provider.claudeCustomEndpointBilling":
-    "Claude Code stuurt verzoeken naar {host}, niet naar Anthropic: de Claude Code-instellingen of de omgevingsvariabelen geven dit API-adres op. {host} weigerde het verzoek vanwege het tegoed van het account, niet vanwege je Claude-abonnement. Voeg tegoed toe aan je {host}-account, of kies een ander model in het modelmenu van de agent.\n{detail}",
   "error.provider.claudeServiceBlocked":
     "De Claude-dienst heeft dit verzoek geblokkeerd. Meestal is dit een kort probleem bij Claude, geen probleem met je account. Stuur het bericht over een paar minuten opnieuw.",
   "error.provider.foreignReasoning":
-    "{provider} heeft het eerdere redeneren in deze chat niet geaccepteerd, omdat een ander account of een andere API-sleutel het heeft ontvangen. Dani Dex heeft een nieuwe {provider}-sessie gestart met de chatgeschiedenis. Probeer het opnieuw.",
+    "{provider} heeft het eerdere redeneren in deze chat niet geaccepteerd, omdat een ander account of een andere API-sleutel het heeft ontvangen. dani-dex heeft een nieuwe {provider}-sessie gestart met de chatgeschiedenis. Probeer het opnieuw.",
   "error.provider.blankHistoryText":
-    "Het model heeft deze chat niet geaccepteerd, omdat de opgeslagen geschiedenis een leeg bericht bevat. Dani Dex heeft een nieuwe {provider}-sessie gestart met de chatgeschiedenis. Probeer het opnieuw.",
+    "Het model heeft deze chat niet geaccepteerd, omdat de opgeslagen geschiedenis een leeg bericht bevat. dani-dex heeft een nieuwe {provider}-sessie gestart met de chatgeschiedenis. Probeer het opnieuw.",
   "error.provider.codexHistoryItemMissing":
-    "Codex kon deze chat niet voortzetten, omdat een item in de opgeslagen geschiedenis ontbreekt. Dani Dex heeft een nieuwe Codex-sessie gestart met de chatgeschiedenis. Probeer het opnieuw.",
+    "Codex kon deze chat niet voortzetten, omdat een item in de opgeslagen geschiedenis ontbreekt. dani-dex heeft een nieuwe Codex-sessie gestart met de chatgeschiedenis. Probeer het opnieuw.",
   "error.provider.codexRequestRefused":
-    "{provider} heeft het verzoek voor deze chat geweigerd zonder de oorzaak te geven. Dit kan gebeuren in een lange chat met veel afbeeldingen. Dani Dex heeft een nieuwe {provider}-sessie gestart met de chatgeschiedenis. Probeer het opnieuw.",
+    "{provider} heeft het verzoek voor deze chat geweigerd zonder de oorzaak te geven. Dit kan gebeuren in een lange chat met veel afbeeldingen. dani-dex heeft een nieuwe {provider}-sessie gestart met de chatgeschiedenis. Probeer het opnieuw.",
   "error.provider.codexSafetyBlocked":
     "{provider} heeft dit bericht geblokkeerd vanwege zijn veiligheidsregels: {reason} De agent ziet dit bericht nu niet meer, dus het houdt je volgende berichten niet tegen. Stuur je verzoek opnieuw met andere woorden.",
   "error.provider.codexSafetyBlockedKept":
     "{provider} heeft dit bericht geblokkeerd vanwege zijn veiligheidsregels: {reason} Als {provider} ook je volgende berichten blokkeert, start dan een nieuwe chat.",
   "error.provider.codexAudioRefused":
     "Dit model kan geen audio beluisteren, dus het accepteerde het geluid in deze chat niet. dani-dex heeft een nieuwe Codex-sessie gestart met de chatgeschiedenis. Stuur je verzoek opnieuw en vraag de agent om zonder het geluid te werken om verder te gaan. Kies in het modelmenu van de agent een model dat audio kan beluisteren om geluid te controleren.",
-  "error.provider.codexAccountSettingsUnreadable":
-    "Codex kon de instellingen van je ChatGPT-account niet laden, dus de agent is gestopt. Probeer het opnieuw. Als hij weer stopt, kies dan Opnieuw verbinden voor ChatGPT in Serverinstellingen → Aanbieders.",
   "error.provider.imageTooSmall":
-    "Het model accepteerde een afbeelding in deze chat niet, omdat de afbeelding te klein is. Dani Dex heeft een nieuwe {provider}-sessie gestart met de chatgeschiedenis. Probeer het opnieuw.",
+    "Het model accepteerde een afbeelding in deze chat niet, omdat de afbeelding te klein is. dani-dex heeft een nieuwe {provider}-sessie gestart met de chatgeschiedenis. Probeer het opnieuw.",
   "error.provider.imageTooLarge":
-    "Het model accepteerde een afbeelding in deze chat niet, omdat de afbeelding te groot is. Dani Dex heeft een nieuwe {provider}-sessie gestart met de chatgeschiedenis. Probeer het opnieuw.",
+    "Het model accepteerde een afbeelding in deze chat niet, omdat de afbeelding te groot is. dani-dex heeft een nieuwe {provider}-sessie gestart met de chatgeschiedenis. Probeer het opnieuw.",
   "error.provider.imageCountLimit":
     "Het model accepteerde deze chat niet, omdat de chat te veel afbeeldingen bevat. dani-dex heeft een nieuwe {provider}-sessie gestart met de chatgeschiedenis. Probeer het opnieuw.",
-  "error.provider.imageCountLimitRepeated":
-    "Het model accepteerde deze chat opnieuw niet: de chat bevat te veel afbeeldingen. Een taak opent meer afbeeldingen dan dit model accepteert, dus een nieuwe sessie helpt niet. Kies Nieuwe chat en vraag de agent per stap minder afbeeldingen te openen, of kies een model voor meer afbeeldingen.",
   "error.provider.imageUnreadable":
-    "Het model kon een afbeelding in deze chat niet lezen. Dani Dex heeft een nieuwe {provider}-sessie gestart met de chatgeschiedenis. Probeer het opnieuw. Stuurde je een afbeelding, stuur dan een andere.",
+    "Het model kon een afbeelding in deze chat niet lezen. dani-dex heeft een nieuwe {provider}-sessie gestart met de chatgeschiedenis. Probeer het opnieuw. Stuurde je een afbeelding, stuur dan een andere.",
   "error.provider.requestTooLarge":
-    "Deze chat is te groot geworden om naar het model te sturen. Afbeeldingen in de chat zijn vaak de oorzaak. Dani Dex heeft een nieuwe {provider}-sessie gestart met de chatgeschiedenis. Probeer het opnieuw.",
+    "Deze chat is te groot geworden om naar het model te sturen. Afbeeldingen in de chat zijn vaak de oorzaak. dani-dex heeft een nieuwe {provider}-sessie gestart met de chatgeschiedenis. Probeer het opnieuw.",
   "error.provider.opencodeSessionRejected":
     "OpenCode heeft het verzoek geweigerd zonder de oorzaak te geven. Dit kan gebeuren in een lange chat of na een modelwijziging. dani-dex heeft een nieuwe OpenCode-sessie gestart met de chatgeschiedenis. Probeer het opnieuw. Blijft de fout, kies dan een ander model of een lager niveau.",
   "error.provider.opencodeInputRefused":
     "Het model heeft de inhoud van deze chat geweigerd zonder de oorzaak te geven. Een bestand in de chat, zoals een pdf of een afbeelding, kan de oorzaak zijn. dani-dex heeft een nieuwe OpenCode-sessie gestart met de chatgeschiedenis. Stuur je bericht opnieuw zonder het bestand, of kies een ander model.",
   "error.provider.opencodeCompactionFailed":
-    "Het model kon deze lange chat niet samenvatten om ruimte te maken in het contextvenster. Dani Dex heeft een nieuwe OpenCode-sessie gestart met de chatgeschiedenis. Probeer het opnieuw. Blijft de fout, kies dan een sterker model.",
+    "Het model kon deze lange chat niet samenvatten om ruimte te maken in het contextvenster. dani-dex heeft een nieuwe OpenCode-sessie gestart met de chatgeschiedenis. Probeer het opnieuw. Blijft de fout, kies dan een sterker model.",
   "error.provider.museMcpStartupFault":
-    "Muse kon een MCP-server niet starten en heeft MCP in deze sessie geblokkeerd. Dani Dex heeft een nieuwe Muse-sessie gestart met de chatgeschiedenis. Probeer het opnieuw. Blijft de fout, zet dan Computerbesturing of de mislukte MCP-server uit voor deze agent.",
+    "Muse kon een MCP-server niet starten en heeft MCP in deze sessie geblokkeerd. dani-dex heeft een nieuwe Muse-sessie gestart met de chatgeschiedenis. Probeer het opnieuw. Blijft de fout, zet dan Computerbesturing of de mislukte MCP-server uit voor deze agent.",
   "error.provider.claudeSessionMissing":
     "Claude Code heeft de opgeslagen sessie van deze chat niet gevonden. dani-dex heeft een nieuwe Claude Code-sessie gestart met de chatgeschiedenis. Probeer het opnieuw.",
-  "error.provider.opencodeSessionMissing":
-    "OpenCode heeft de opgeslagen sessie van deze chat niet gevonden. dani-dex heeft een nieuwe OpenCode-sessie gestart met de chatgeschiedenis. Probeer het opnieuw.",
   "error.provider.grokSignIn": "Voer `grok login` uit of stel XAI_API_KEY in om Grok te gebruiken.",
-  "error.provider.acpSignInNoStart":
-    "De aanbieder is niet gestart, dus het inloggen kon niet beginnen. Probeer het opnieuw of start dani-dex opnieuw.",
   "error.provider.acpSignInTimedOut": "Het inloggen duurde te lang.",
   "error.provider.acpSignInStopped": "Het inloggen is gestopt voordat het klaar was.",
-  "error.provider.geminiNoBrowserUseCode":
-    "Deze computer heeft geen browser voor de Google-aanmelding. Kies ‘Inloggen met code’, open de link op een willekeurig apparaat en plak daarna de code.",
   "error.provider.geminiBrowserUnavailable":
     "Gemini kon de inlogpagina niet openen. Installeer een browser en xdg-utils en verbind vanuit een desktopsessie op deze host. Een server zonder desktop kan deze inlog niet afronden.",
   "error.provider.geminiBrowserOpenFailed":
@@ -491,7 +455,7 @@ export const messages = {
   "error.provider.acpSignInFailed": "Het inloggen is niet voltooid.",
   "error.provider.acpSignInFailedReason": "Het inloggen is niet voltooid: {reason}",
   "error.provider.acpSignInNetwork":
-    "Het inloggen kon de server van de provider niet bereiken. Controleer de netwerkverbinding en de DNS-instellingen van de computer waarop Dani Dex draait en probeer het opnieuw.",
+    "Het inloggen kon de server van de provider niet bereiken. Controleer de netwerkverbinding en de DNS-instellingen van de computer waarop dani-dex draait en probeer het opnieuw.",
   "error.provider.acpSignOutFailed": "Het uitloggen is niet voltooid.",
   "error.provider.acpSignOutFailedReason": "Het uitloggen is niet voltooid: {reason}",
   "error.provider.acpSignInMethodMissing":
@@ -506,7 +470,7 @@ export const messages = {
   "error.provider.geminiAccountSettingsUnreadable":
     "Gemini kan het instellingenbestand van dit account niet openen en kan dus niet inloggen. Verwijder dit account en voeg het opnieuw toe.",
   "error.provider.geminiSettingsUnreadable":
-    "Gemini kan zijn instellingenbestand op deze computer niet openen en kan dus niet inloggen. Sluit de andere apps die Gemini gebruiken en sluit en open Dani Dex daarna opnieuw.",
+    "Gemini kan zijn instellingenbestand op deze computer niet openen en kan dus niet inloggen. Sluit de andere apps die Gemini gebruiken en sluit en open dani-dex daarna opnieuw.",
   "error.provider.geminiVerificationRequired":
     "Google moet je account verifiëren voordat Gemini kan antwoorden. Verifieer je Google-account in een browser en stuur je bericht daarna opnieuw.",
   "error.provider.keyProviderRefused":
@@ -520,7 +484,7 @@ export const messages = {
   "error.provider.modelServiceRefusedReason":
     "De modeldienst heeft het verzoek geweigerd: {reason}. Kies een ander model of controleer je toegang tot dit model bij de dienst.",
   "error.provider.messageTooLarge":
-    "Dani Dex heeft {provider} gestopt, omdat het een bericht groter dan {limit} MB stuurde.",
+    "dani-dex heeft {provider} gestopt, omdat het een bericht groter dan {limit} MB stuurde.",
   "error.provider.customAgentIdInvalid":
     "Een agent-ID mag alleen kleine letters, cijfers of `-` bevatten, en mag niet de ID van een ingebouwde aanbieder zijn.",
   "error.provider.customAgentEnvInvalid":
@@ -532,10 +496,10 @@ export const messages = {
   "error.provider.customAgentWindowsScript":
     "Een .cmd- of .bat-opdracht accepteert alleen letters, cijfers en - _ . , : = @ + / \\ in de argumenten.",
   "error.provider.customAgentNotFound":
-    "Dani Dex kan {command} niet vinden. Voer het volledige pad van de opdracht in.",
+    "dani-dex kan {command} niet vinden. Voer het volledige pad van de opdracht in.",
   "error.provider.customAgentCheckTimedOut": "De agent reageerde niet binnen 20 seconden.",
   "error.provider.customAgentCheckStopped": "De agent is gestopt voordat hij antwoordde.",
-  "error.provider.customAgentProtocolVersion": "De agent gebruikt ACP-versie {version}. Dani Dex gebruikt versie 1.",
+  "error.provider.customAgentProtocolVersion": "De agent gebruikt ACP-versie {version}. dani-dex gebruikt versie 1.",
   "error.provider.customAgentCheckFailed": "De agent antwoordde niet als een ACP-agent.",
   "error.provider.customAgentRemoveBusy":
     "Wacht tot de actieve beurt en de wachtrij klaar zijn voordat je deze aangepaste agent verwijdert.",
@@ -543,7 +507,7 @@ export const messages = {
   "error.provider.customAgentMissing": "Deze aangepaste agent is nu niet opgeslagen. Kies een ander model.",
   "error.provider.customAgentSignIn": "Log in met de eigen opdracht van de agent en probeer het opnieuw.",
   "error.provider.customAgentsReadOnly":
-    "De opgeslagen aangepaste agents zijn geschreven door een nieuwere versie van Dani Dex, of het bestand kan niet worden gelezen. Werk Dani Dex bij om ze te wijzigen.",
+    "De opgeslagen aangepaste agents zijn geschreven door een nieuwere versie van dani-dex, of het bestand kan niet worden gelezen. Werk dani-dex bij om ze te wijzigen.",
   "error.provider.customAgentNoSecureStorage":
     "Deze computer heeft geen beveiligde opslag, dus omgevingswaarden kunnen niet worden opgeslagen. Verwijder ze en probeer het opnieuw.",
   "error.provider.customAgentNotSaved":
@@ -552,17 +516,17 @@ export const messages = {
     "{reason}. ‘Alleen werkruimte’ blokkeert dit. Probeer ‘Volledige toegang’.",
   "error.provider.customAgentTooMany": "Je kunt maximaal {count} aangepaste agents opslaan.",
   "error.provider.customAgentEnvValueMissing": "Voer een waarde in voor {name}.",
-  "error.provider.off": "{provider} staat uit in Dani Dex. Zet het eerst aan in de instellingen voor aanbieders.",
+  "error.provider.off": "{provider} staat uit in dani-dex. Zet het eerst aan in de instellingen voor aanbieders.",
   "error.provider.inUse":
     "Een agent gebruikt {provider}. Wijzig het model van de agent voordat je deze aanbieder uitzet.",
   "error.provider.useBusy": "Wacht tot de controle van de aanbieder of het inloggen klaar is en probeer het opnieuw.",
   "error.provider.useSettingsReadOnly":
-    "De opgeslagen instellingen voor aanbieders kunnen niet worden gelezen. Werk Dani Dex bij voordat je ze wijzigt.",
-  "error.provider.useChangeFailed": "Dani Dex kon de instelling van de aanbieder niet wijzigen.",
+    "De opgeslagen instellingen voor aanbieders kunnen niet worden gelezen. Werk dani-dex bij voordat je ze wijzigt.",
+  "error.provider.useChangeFailed": "dani-dex kon de instelling van de aanbieder niet wijzigen.",
   "error.provider.accountsUnsupported": "{provider} kan maar één account hebben.",
   "error.provider.accountNeedsConnection": "Verbind {provider} voordat je nog een account toevoegt.",
   "error.provider.usageResetUnsupported": "{provider} kan gebruikslimieten niet resetten.",
-  "error.provider.signOutUnsupported": "Dani Dex kan de {provider}-aanmelding niet verbreken.",
+  "error.provider.signOutUnsupported": "dani-dex kan de {provider}-aanmelding niet verbreken.",
   "error.provider.usageResetNotConnected": "Log opnieuw in bij dit {provider}-account voordat je het gebruik reset.",
   "error.provider.accountLimit": "{provider} kan maximaal {limit} accounts hebben.",
   "error.provider.accountNotFound":
@@ -572,16 +536,16 @@ export const messages = {
   "error.provider.accountUsesKey":
     "Dit {provider}-account gebruikt de opgeslagen API-sleutel en heeft geen inlog. Wijzig de sleutel in Serverinstellingen → Aanbieders.",
   "error.provider.accountNeedsKey":
-    "Een nieuw {provider}-account heeft een API-sleutel nodig. Werk Dani Dex op dit apparaat bij en voeg het account dan opnieuw toe.",
+    "Een nieuw {provider}-account heeft een API-sleutel nodig. Werk dani-dex op dit apparaat bij en voeg het account dan opnieuw toe.",
   "error.provider.accountKeyRefused":
     "{provider} heeft deze API-sleutel niet geaccepteerd. Controleer de sleutel en probeer het opnieuw.",
   "error.provider.accountKeyUnreachable":
-    "Dani Dex kon {provider} niet bereiken om de API-sleutel te controleren. Controleer de internetverbinding en probeer het opnieuw.",
+    "dani-dex kon {provider} niet bereiken om de API-sleutel te controleren. Controleer de internetverbinding en probeer het opnieuw.",
   "error.provider.accountKeySignedOut":
     "{provider} accepteert de API-sleutel van dit account niet meer. Geef het account een nieuwe sleutel.",
   "error.provider.accountInUse": "Een agent op dit account is aan het werk. Probeer het opnieuw als de agent stopt.",
   "error.provider.accountsReadOnly":
-    "De opgeslagen accounts van aanbieders kunnen niet worden gelezen. Werk Dani Dex bij voordat je ze wijzigt.",
+    "De opgeslagen accounts van aanbieders kunnen niet worden gelezen. Werk dani-dex bij voordat je ze wijzigt.",
   "error.provider.accountSignedOut": "Dit {provider}-account is uitgelogd. Log opnieuw in.",
   "error.provider.sessionSettingUnavailable":
     "Deze instelling is niet beschikbaar in de huidige sessie van de aanbieder.",
@@ -591,15 +555,10 @@ export const messages = {
   "error.provider.piOutdated":
     "Pi {version} is te oud. Installeer Pi 1.1.0 of nieuwer voor native ondersteuning van RPC en MCP.",
   "error.provider.nativeMissing": "De {provider} CLI is niet geïnstalleerd. Download hem in Instellingen.",
-  "error.provider.nativeNotStarted":
-    "dani-dex heeft de {provider} gevonden die je hebt geïnstalleerd, maar die is niet gestart. Werk {provider} bij of installeer hem opnieuw en probeer het dan opnieuw.",
-  "error.provider.nativeManagedNotStarted":
-    "{provider} is niet gestart op de computer waarop deze server draait. Start dani-dex opnieuw op die computer. Start hij dan nog steeds niet, kies dan Help > Meld een probleem.",
+  "error.provider.nativeNotStarted": "De {provider} CLI kon niet starten.",
   "error.provider.nativeVersionUnreadable": "De versie van de {provider} CLI kon niet worden gelezen.",
   "error.provider.piSessionBusy": "Wacht tot de huidige Pi-beurt klaar is.",
   "error.provider.acpSessionBusy": "{provider} rondt nog een gestopte beurt af. Probeer het zo opnieuw.",
-  "error.provider.acpSettingsConflict":
-    "{provider} heeft deze chat gewijzigd terwijl dani-dex de instellingen toepaste. Probeer het opnieuw.",
   "error.provider.acpSessionStale":
     "{provider} kon de nieuwste versie van deze chat niet laden. Stuur je bericht opnieuw.",
   "error.provider.acpModelNotOffered":

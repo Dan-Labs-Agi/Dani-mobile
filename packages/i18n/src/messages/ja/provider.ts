@@ -32,7 +32,7 @@ export const messages = {
   "provider.status.checking": "確認中",
   "provider.status.off": "オフ",
   "provider.gemini.hostSignIn":
-    "Gemini を接続するには、ホストで Dani Dex を開き、「サーバーの設定」>「プロバイダー」で「接続」を選択してください。Google へのサインインには、そのホストのブラウザーが必要です。リモートでのサインインには対応していません。",
+    "Gemini を接続するには、ホストで dani-dex を開き、「サーバーの設定」>「プロバイダー」で「接続」を選択してください。Google へのサインインには、そのホストのブラウザーが必要です。リモートでのサインインには対応していません。",
 
   "provider.key.free": "無料",
 
@@ -61,13 +61,12 @@ export const messages = {
   "provider.aria.apiKey": "{name} の API キー",
   "provider.connecting.browserHint": "ブラウザーのページが開いたら、サインインを完了してください。",
   "provider.connecting.cancelFailed":
-    "Dani Dex は {name} のサインインをキャンセルできませんでした。もう一度お試しください。",
+    "dani-dex は {name} のサインインをキャンセルできませんでした。もう一度お試しください。",
   "provider.aria.install": "{name} をインストール",
   "provider.aria.signIn": "{name} にサインイン",
   "provider.aria.codeFallback": "コードで {name} にログイン",
-  "provider.aria.addressFallback": "{name} のサインインアドレスを貼り付け",
   "provider.aria.moreActions": "{name} のその他の操作",
-  "provider.aria.use": "Dani Dex で {name} を使用",
+  "provider.aria.use": "dani-dex で {name} を使用",
   "provider.use.inUseOne":
     "{agent} が {name} を使用しています。このエージェントのモデルを変更してから、{name} をオフにしてください。",
   "provider.use.inUse": {
@@ -76,7 +75,7 @@ export const messages = {
   },
 
   "provider.codeLogin.title": "コードで {name} にログイン",
-  "provider.codeLogin.description": "スマートフォンか別のブラウザーで完了してください。Dani Dex はここで待機します。",
+  "provider.codeLogin.description": "スマートフォンか別のブラウザーで完了してください。dani-dex はここで待機します。",
   "provider.codeLogin.starting": "{name} からコードを取得しています…",
   "provider.codeLogin.qrLabel": "{name} のログインページの QR コード",
   "provider.codeLogin.open": "開く",
@@ -94,21 +93,16 @@ export const messages = {
   "provider.codeLogin.pasteExpiresIn": "待機しています。このログインは残り {time} で停止します。",
   "provider.codeLogin.linkTitle": "別のデバイスで {name} にログイン",
   "provider.codeLogin.pageTitle": "{name} にサインイン",
-  "provider.codeLogin.addressDescription":
-    "ブラウザーでサインインを完了してください。サインインが完了すると、このウィンドウは閉じます。",
   "provider.codeLogin.pageDescription":
     "このページは {host} のブラウザーで開いています。ここでサインインしてください。",
   "provider.codeLogin.relayStarting": "{host} で {name} のサインインを開始しています…",
   "provider.codeLogin.pageOpening": "{host} で {name} のサインインページを開いています…",
   "provider.codeLogin.linkStep": "{name} にログインします。dani-dex は自動で続行します。",
-  "provider.codeLogin.thisComputerDescription":
-    "このコンピューターのブラウザーでこのリンクを開いてください。dani-dex はここで待機します。",
-  "provider.codeLogin.copyLink": "リンクをコピー",
   "provider.codeLogin.chatgptDeviceSetting":
     "パソコンの ChatGPT でセキュリティ設定を開き、Codex のデバイスコードによるサインインをオンにします。仕事用アカウントでは、ワークスペースの管理者がオンにします。",
-  "provider.useApp.title": "Dani Dex アプリで {name} に接続",
+  "provider.useApp.title": "dani-dex アプリで {name} に接続",
   "provider.useApp.description":
-    "{name} のサインインは開始したコンピューターに戻るため、ブラウザーのタブでは受け取れません。Dani Dex アプリで {name} に接続してください。アプリがサインインを自動で完了します。",
+    "{name} のサインインは開始したコンピューターに戻るため、ブラウザーのタブでは受け取れません。dani-dex アプリで {name} に接続してください。アプリがサインインを自動で完了します。",
   "provider.useApp.download": "アプリを入手",
 
   "provider.picker.noEndpoints": "エンドポイントはまだありません",
@@ -119,7 +113,7 @@ export const messages = {
   "provider.picker.providers": "モデルプロバイダー",
   "provider.picker.downloading": "ダウンロード中 {percent}",
   "provider.picker.unavailable": "{name} は利用できません。",
-  "provider.picker.updateToUse": "{name} を使うには Dani Dex を更新してください",
+  "provider.picker.updateToUse": "{name} を使うには dani-dex を更新してください",
   "provider.picker.models": "{name} のモデル",
   "provider.picker.addProvider": "プロバイダーを追加",
   "provider.picker.download": "{name} のダウンロード",
@@ -199,21 +193,21 @@ export const messages = {
   "provider.cursorKey.label": "Cursor API キー",
   "provider.inceptionKey.title": "Inception API キー",
   "provider.inceptionKey.description":
-    "Mercury モデルを使うには、このコンピューターに Inception API キーを保存します。Dani Dex はダウンロードした Pi CLI でモデルを実行します。",
+    "Mercury モデルを使うには、このコンピューターに Inception API キーを保存します。dani-dex はダウンロードした Pi CLI でモデルを実行します。",
   "provider.inceptionKey.descriptionHost":
-    "Mercury モデルを使うには、ホストに Inception API キーを保存します。Dani Dex はダウンロードした Pi CLI でモデルを実行します。",
+    "Mercury モデルを使うには、ホストに Inception API キーを保存します。dani-dex はダウンロードした Pi CLI でモデルを実行します。",
   "provider.inceptionKey.label": "Inception API キー",
   "provider.deepseekKey.title": "DeepSeek API キー",
   "provider.deepseekKey.description":
-    "DeepSeek モデルを使うには、このコンピューターに DeepSeek API キーを保存します。Dani Dex はダウンロードした Pi CLI でモデルを実行します。",
+    "DeepSeek モデルを使うには、このコンピューターに DeepSeek API キーを保存します。dani-dex はダウンロードした Pi CLI でモデルを実行します。",
   "provider.deepseekKey.descriptionHost":
-    "DeepSeek モデルを使うには、ホストに DeepSeek API キーを保存します。Dani Dex はダウンロードした Pi CLI でモデルを実行します。",
+    "DeepSeek モデルを使うには、ホストに DeepSeek API キーを保存します。dani-dex はダウンロードした Pi CLI でモデルを実行します。",
   "provider.deepseekKey.label": "DeepSeek API キー",
   "provider.openrouterKey.title": "OpenRouter API キー",
   "provider.openrouterKey.description":
-    "OpenRouter のモデルを使うには、このコンピューターに OpenRouter API キーを保存します。Dani Dex はダウンロードした Pi CLI でモデルを実行します。",
+    "OpenRouter のモデルを使うには、このコンピューターに OpenRouter API キーを保存します。dani-dex はダウンロードした Pi CLI でモデルを実行します。",
   "provider.openrouterKey.descriptionHost":
-    "OpenRouter のモデルを使うには、ホストに OpenRouter API キーを保存します。Dani Dex はダウンロードした Pi CLI でモデルを実行します。",
+    "OpenRouter のモデルを使うには、ホストに OpenRouter API キーを保存します。dani-dex はダウンロードした Pi CLI でモデルを実行します。",
   "provider.openrouterKey.label": "OpenRouter API キー",
 
   "provider.openCodeKey.title": "OpenCode Go にサインイン",
@@ -236,7 +230,6 @@ export const messages = {
   "provider.account.apiKey": "APIキー",
   "provider.account.listLabel": "{name} のアカウント",
   "provider.account.usedBy": "{agents} が使用中",
-  "provider.account.sameEmail": "{name} と同じメールアドレス",
   "provider.account.failed": "サインイン失敗",
   "provider.account.moreActions": "{name} のその他の操作",
   "provider.account.renameLabel": "{name} の名前",
@@ -261,11 +254,6 @@ export const messages = {
   "provider.account.pool": "アカウントをプール",
   "provider.account.poolDescription":
     "エージェントは使用量の上限に近づくまで 1 つのアカウントを使い、その後は上限が最初にリセットされるアカウントを使います。",
-  "provider.account.poolStrategy": "アカウントの使い方",
-  "provider.account.poolFillFirst": "順番に使い切る",
-  "provider.account.poolSpread": "分散",
-  "provider.account.poolSpreadDescription":
-    "エージェントは使用量が最も残っているアカウントに分散します。エージェントは、別のアカウントにずっと多くの余裕があるときだけアカウントを変えます。",
   "provider.account.inUse": "使用中",
   "provider.account.notInPool": "プール外",
   "provider.account.leaveOutOfPool": "プールから外す",
@@ -278,20 +266,20 @@ export const messages = {
   "provider.settings.disconnectTitle": "{name} を切断しますか？",
   "provider.settings.disconnectOthers": "{provider} を再接続するまで、ほかの {provider} アカウントは待機します。",
   "provider.settings.disconnectLocal":
-    "Dani Dex はこのコンピュータで {provider} からサインアウトします。ターミナルの {provider} CLI もサインアウトします。",
-  "provider.settings.disconnectHost": "Dani Dex はサーバーで {provider} からサインアウトします。",
+    "dani-dex はこのコンピュータで {provider} からサインアウトします。ターミナルの {provider} CLI もサインアウトします。",
+  "provider.settings.disconnectHost": "dani-dex はサーバーで {provider} からサインアウトします。",
   "provider.settings.geminiKeyReplacesAccount":
     "保存された Gemini API キーが Google のサインインの代わりに使われます。Google のプランとそのモデルを使うには、キーを削除してください。",
   "provider.settings.museKeyInUse":
     "Muse はサインインではなく、このキーを使います。サインインを使うには、キーを削除してください。",
   "provider.settings.versionInstalledByUser": "{version} · 自分でインストール",
-  "provider.settings.versionDownloaded": "{version} · Dani Dex がダウンロード",
+  "provider.settings.versionDownloaded": "{version} · dani-dex がダウンロード",
   "provider.settings.otherVersionInstalledByUser": "未使用：{version} · 自分でインストール",
-  "provider.settings.otherVersionDownloaded": "未使用：{version} · Dani Dex がダウンロード",
+  "provider.settings.otherVersionDownloaded": "未使用：{version} · dani-dex がダウンロード",
   "provider.settings.installedVersionIncomplete":
-    "一部のモデルには、このバージョンにない部品が必要です。使うには Dani Dex のバージョンをダウンロードしてください。",
+    "一部のモデルには、このバージョンにない部品が必要です。使うには dani-dex のバージョンをダウンロードしてください。",
   "provider.settings.useInstalledVersion": "インストール版を使う",
-  "provider.settings.useDownloadedVersion": "Dani Dex 版を使う",
+  "provider.settings.useDownloadedVersion": "dani-dex 版を使う",
   "provider.settings.cache": "キャッシュ",
   "provider.settings.promptCache": "プロンプトキャッシュ",
   "provider.settings.promptCacheDescription":
@@ -351,11 +339,11 @@ export const messages = {
   "provider.settings.modelsLoadFailed": "このサーバーのモデルを読み込めませんでした。",
   "provider.settings.deleteTitle": "{name} を削除",
   "provider.settings.deleteOn":
-    "{name} をオフにして、Dani Dex がダウンロードした CLI を削除します。アカウント、サインイン、エージェントは残ります。",
+    "{name} をオフにして、dani-dex がダウンロードした CLI を削除します。アカウント、サインイン、エージェントは残ります。",
   "provider.settings.deleteOff":
-    "Dani Dex が {name} 用にダウンロードした CLI（{size}）を削除します。アカウント、サインイン、エージェントは残ります。",
+    "dani-dex が {name} 用にダウンロードした CLI（{size}）を削除します。アカウント、サインイン、エージェントは残ります。",
   "provider.settings.removeDownloadFailed": "ダウンロードを削除できませんでした。",
   "provider.settings.disconnectLocalOnly":
-    "Dani Dex はこのコンピュータで {provider} からサインアウトします。ターミナルの {provider} CLI はサインインしたままです。",
+    "dani-dex はこのコンピュータで {provider} からサインアウトします。ターミナルの {provider} CLI はサインインしたままです。",
   "provider.settings.updateAll": "すべて更新",
 } as const satisfies PartialTranslation<typeof source>;

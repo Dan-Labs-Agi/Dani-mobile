@@ -13,10 +13,11 @@ export const messages = {
   "usage.exactCost": "{amount} USD",
   "usage.tokensAmount": "{tokens} Tokens",
   "usage.chart.costDescription":
-    "Geschätzte Kosten in USD nach Anbieter. Genaue Werte findest du unter „Tagesdaten anzeigen“.",
+    "Geschätzte tägliche Kosten in USD nach Anbieter. Genaue Werte findest du unter „Tagesdaten anzeigen“.",
   "usage.chart.tokensDescription":
-    "Tokens ohne Cache-Lesevorgänge nach Anbieter. Genaue Werte findest du unter „Tagesdaten anzeigen“.",
-  "usage.chart.weekOf": "Woche ab {date}",
+    "Tägliche Tokens ohne Cache-Lesevorgänge nach Anbieter. Genaue Werte findest du unter „Tagesdaten anzeigen“.",
+  "usage.chart.costLabel": "Geschätzte tägliche Kosten in USD nach Anbieter",
+  "usage.chart.tokensLabel": "Tägliche Tokens ohne Cache-Lesevorgänge nach Anbieter",
   "usage.column.cost": "Kosten",
   "usage.column.share": "Anteil",
   "usage.column.tokens": "Tokens",
@@ -25,6 +26,8 @@ export const messages = {
   "usage.column.loads": "Aufrufe",
   "usage.column.agents": "Agenten",
   "usage.empty": "Für diesen Zeitraum wurde keine Nutzung erfasst.",
+  "usage.partial":
+    "Unvollständige Daten · {turns} Durchläufe ohne gemeldete Nutzung; {unpriced} Einträge ohne Kostenschätzung; {incomplete} Einträge mit unvollständigen Token-Daten.",
   "usage.summary": "Nutzungsübersicht",
   "usage.sessions": {
     one: "{sessions} Sitzung",
@@ -34,12 +37,9 @@ export const messages = {
   "usage.knownTokens": "Bekannte Tokens ohne Cache-Lesevorgänge",
   "usage.provider.shareOfCost": "{share} der bekannten Kosten",
   "usage.provider.shareOfTokens": "{share} der bekannten Tokens",
+  "usage.dailyTrend": "Täglicher Verlauf",
   "usage.dailyCost": "Tägliche Kosten",
   "usage.dailyTokens": "Tägliche Tokens",
-  "usage.weeklyCost": "Wöchentliche Kosten",
-  "usage.weeklyTokens": "Wöchentliche Tokens",
-  "usage.monthlyCost": "Monatliche Kosten",
-  "usage.monthlyTokens": "Monatliche Tokens",
   "usage.viewDailyData": "Tagesdaten anzeigen",
   "usage.totals.title": "Gesamtwerte",
   "usage.totals.tokens": "Tokens ohne Cache-Lesevorgänge",

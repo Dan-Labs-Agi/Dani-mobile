@@ -5,7 +5,7 @@ export const messages = {
   "status.messaging.working": "작업 중이에요…",
   "status.messaging.queued": "대기 중: 이전 요청이 끝나기를 기다리고 있어요. 답변은 여기에 올라와요.",
   "status.messaging.busy": "대기 중인 요청이 너무 많아요. 나중에 다시 시도해 주세요.",
-  "status.messaging.failed": "dani-dex이 이 요청을 끝내지 못했어요. 자세한 내용은 Dani Dex 호스트에서 확인하세요.",
+  "status.messaging.failed": "dani-dex이 이 요청을 끝내지 못했어요. 자세한 내용은 dani-dex 호스트에서 확인하세요.",
   "status.messaging.noAnswer": "dani-dex이 텍스트 답변 없이 작업을 마쳤어요.",
   "status.messaging.noAgent":
     "아직 여기서 답변할 수 있는 에이전트가 없어요. dani-dex에서 Slack Orchestrator를 추가하세요.",
@@ -21,10 +21,10 @@ export const messages = {
   "status.messaging.deny": "거부",
   "status.messaging.approvedBy": "{user} 님이 승인했어요.",
   "status.messaging.deniedBy": "{user} 님이 거부했어요.",
-  "status.messaging.answeredOnHost": "Dani Dex 호스트에서 답변했어요.",
+  "status.messaging.answeredOnHost": "dani-dex 호스트에서 답변했어요.",
   "status.messaging.requestInactive": "이 요청은 더 이상 유효하지 않아요.",
-  "status.messaging.onlyRequester": "{user} 님만 할 수 있어요. Dani Dex 호스트에서도 답변할 수 있어요.",
-  "status.messaging.hostOnly": "Dani Dex 호스트에서만 이 요청에 답변할 수 있어요.",
+  "status.messaging.onlyRequester": "{user} 님만 할 수 있어요. dani-dex 호스트에서도 답변할 수 있어요.",
+  "status.messaging.hostOnly": "dani-dex 호스트에서만 이 요청에 답변할 수 있어요.",
   "status.messaging.filesSkipped": "일부 파일을 보내지 못했어요: {names}.",
   "status.messaging.orchestratorName": "Slack Orchestrator",
   "status.messaging.orchestratorTitle": "Slack에서 답변하고 팀에 요청해요",
@@ -59,8 +59,6 @@ export const messages = {
     "이 WhatsApp 번호에 다른 dani-dex도 연결되어 있어 답변이 두 개 올 수 있습니다. 해결하려면 휴대폰의 WhatsApp에서 ‘연결된 기기’를 열고 사용하지 않는 dani-dex을 로그아웃하세요.",
   "status.messaging.whatsappPaused":
     "짧은 시간에 메시지가 너무 많이 와서 dani-dex이 10분 동안 여기서 답변을 멈췄습니다. 이 번호에 다른 dani-dex도 연결되어 있다면 휴대폰의 WhatsApp에서 ‘연결된 기기’를 열고 사용하지 않는 dani-dex을 로그아웃하세요.",
-  "status.messaging.whatsappNotDelivered": "WhatsApp이 이 답변을 받지 않아 상대방에게 전달되지 않았습니다.",
-  "status.messaging.whatsappPartlyDelivered": "WhatsApp이 이 답변의 일부를 받지 않아 상대방에게 일부만 전달되었습니다.",
   "status.messaging.whatsappOrchestratorName": "WhatsApp Orchestrator",
   "status.messaging.whatsappOrchestratorTitle": "WhatsApp에서 답변하고 팀에 요청해요",
 } as const satisfies PartialTranslation<typeof source>;

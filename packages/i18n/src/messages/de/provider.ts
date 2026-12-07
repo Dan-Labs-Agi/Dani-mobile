@@ -40,7 +40,7 @@ export const messages = {
   "provider.status.checking": "Wird geprüft",
   "provider.status.off": "Aus",
   "provider.gemini.hostSignIn":
-    "Um Gemini zu verbinden, öffne Dani Dex auf dem Host und wähle „Verbinden“ unter Servereinstellungen > Anbieter. Die Google-Anmeldung benötigt einen Browser auf diesem Host. Eine Remote-Anmeldung wird nicht unterstützt.",
+    "Um Gemini zu verbinden, öffne dani-dex auf dem Host und wähle „Verbinden“ unter Servereinstellungen > Anbieter. Die Google-Anmeldung benötigt einen Browser auf diesem Host. Eine Remote-Anmeldung wird nicht unterstützt.",
   "provider.key.free": "Kostenlos",
   "provider.action.connect": "Verbinden",
   "provider.action.reconnect": "Neu verbinden",
@@ -66,13 +66,12 @@ export const messages = {
   "provider.aria.cancelSignIn": "Anmeldung bei {name} abbrechen",
   "provider.aria.apiKey": "API-Schlüssel für {name}",
   "provider.connecting.browserHint": "Schließe die Anmeldung ab, wenn sich eine Browserseite öffnet.",
-  "provider.connecting.cancelFailed": "Dani Dex konnte die Anmeldung bei {name} nicht abbrechen. Versuche es erneut.",
+  "provider.connecting.cancelFailed": "dani-dex konnte die Anmeldung bei {name} nicht abbrechen. Versuche es erneut.",
   "provider.aria.install": "{name} installieren",
   "provider.aria.signIn": "Bei {name} anmelden",
   "provider.aria.codeFallback": "Mit Code bei {name} anmelden",
-  "provider.aria.addressFallback": "Anmeldeadresse für {name} einfügen",
   "provider.aria.moreActions": "Weitere Aktionen für {name}",
-  "provider.aria.use": "{name} in Dani Dex verwenden",
+  "provider.aria.use": "{name} in dani-dex verwenden",
   "provider.use.inUseOne": "{agent} verwendet {name}. Ändere das Modell dieses Agenten und deaktiviere dann {name}.",
   "provider.use.inUse": {
     one: "{count} Agent verwendet {name}. Ändere das Modell dieses Agenten und deaktiviere dann {name}.",
@@ -80,7 +79,7 @@ export const messages = {
   },
   "provider.codeLogin.title": "Mit einem Code bei {name} anmelden",
   "provider.codeLogin.description":
-    "Schließe die Anmeldung auf deinem Telefon oder in einem anderen Browser ab. Dani Dex wartet hier.",
+    "Schließe die Anmeldung auf deinem Telefon oder in einem anderen Browser ab. dani-dex wartet hier.",
   "provider.codeLogin.starting": "Code von {name} wird abgerufen…",
   "provider.codeLogin.qrLabel": "QR-Code für die Anmeldeseite von {name}",
   "provider.codeLogin.open": "Öffnen",
@@ -98,15 +97,10 @@ export const messages = {
   "provider.codeLogin.pasteExpiresIn": "Warten auf dich. Diese Anmeldung endet in {time}.",
   "provider.codeLogin.linkTitle": "Auf einem anderen Gerät bei {name} anmelden",
   "provider.codeLogin.pageTitle": "Bei {name} anmelden",
-  "provider.codeLogin.addressDescription":
-    "Schließe die Anmeldung im Browser ab. Dieses Fenster schließt sich, wenn die Anmeldung fertig ist.",
   "provider.codeLogin.pageDescription": "Diese Seite ist im Browser auf {host} geöffnet. Melde dich hier an.",
   "provider.codeLogin.relayStarting": "Die Anmeldung bei {name} wird auf {host} gestartet…",
   "provider.codeLogin.pageOpening": "Die Anmeldeseite von {name} wird auf {host} geöffnet…",
   "provider.codeLogin.linkStep": "Melde dich bei {name} an. dani-dex fährt automatisch fort.",
-  "provider.codeLogin.thisComputerDescription":
-    "Öffne diesen Link in einem Browser auf diesem Computer. dani-dex wartet hier.",
-  "provider.codeLogin.copyLink": "Link kopieren",
   "provider.codeLogin.chatgptDeviceSetting":
     "Öffne ChatGPT auf einem Computer, gehe zu den Sicherheitseinstellungen und aktiviere die Anmeldung per Gerätecode für Codex. Bei einem Arbeitskonto aktiviert sie der Admin deines Workspace.",
   "provider.useApp.title": "{name} in der dani-dex-App verbinden",
@@ -121,7 +115,7 @@ export const messages = {
   "provider.picker.providers": "Modellanbieter",
   "provider.picker.downloading": "Wird heruntergeladen: {percent}",
   "provider.picker.unavailable": "{name} ist nicht verfügbar.",
-  "provider.picker.updateToUse": "Aktualisieren Sie Dani Dex, um {name} zu verwenden",
+  "provider.picker.updateToUse": "Aktualisieren Sie dani-dex, um {name} zu verwenden",
   "provider.picker.models": "Modelle von {name}",
   "provider.picker.addProvider": "Anbieter hinzufügen",
   "provider.picker.download": "Download von {name}",
@@ -203,21 +197,21 @@ export const messages = {
   "provider.cursorKey.label": "Cursor-API-Schlüssel",
   "provider.inceptionKey.title": "Inception-API-Schlüssel",
   "provider.inceptionKey.description":
-    "Speichere einen Inception-API-Schlüssel auf diesem Computer, um die Mercury-Modelle zu verwenden. Dani Dex führt sie in der Pi-CLI aus, die es herunterlädt.",
+    "Speichere einen Inception-API-Schlüssel auf diesem Computer, um die Mercury-Modelle zu verwenden. dani-dex führt sie in der Pi-CLI aus, die es herunterlädt.",
   "provider.inceptionKey.descriptionHost":
-    "Speichere einen Inception-API-Schlüssel auf dem Host, um die Mercury-Modelle zu verwenden. Dani Dex führt sie in der Pi-CLI aus, die es herunterlädt.",
+    "Speichere einen Inception-API-Schlüssel auf dem Host, um die Mercury-Modelle zu verwenden. dani-dex führt sie in der Pi-CLI aus, die es herunterlädt.",
   "provider.inceptionKey.label": "Inception-API-Schlüssel",
   "provider.deepseekKey.title": "DeepSeek-API-Schlüssel",
   "provider.deepseekKey.description":
-    "Speichere einen DeepSeek-API-Schlüssel auf diesem Computer, um die DeepSeek-Modelle zu verwenden. Dani Dex führt sie in der Pi-CLI aus, die es herunterlädt.",
+    "Speichere einen DeepSeek-API-Schlüssel auf diesem Computer, um die DeepSeek-Modelle zu verwenden. dani-dex führt sie in der Pi-CLI aus, die es herunterlädt.",
   "provider.deepseekKey.descriptionHost":
-    "Speichere einen DeepSeek-API-Schlüssel auf dem Host, um die DeepSeek-Modelle zu verwenden. Dani Dex führt sie in der Pi-CLI aus, die es herunterlädt.",
+    "Speichere einen DeepSeek-API-Schlüssel auf dem Host, um die DeepSeek-Modelle zu verwenden. dani-dex führt sie in der Pi-CLI aus, die es herunterlädt.",
   "provider.deepseekKey.label": "DeepSeek-API-Schlüssel",
   "provider.openrouterKey.title": "OpenRouter-API-Schlüssel",
   "provider.openrouterKey.description":
-    "Speichere einen OpenRouter-API-Schlüssel auf diesem Computer, um die Modelle von OpenRouter zu verwenden. Dani Dex führt sie in der Pi-CLI aus, die es herunterlädt.",
+    "Speichere einen OpenRouter-API-Schlüssel auf diesem Computer, um die Modelle von OpenRouter zu verwenden. dani-dex führt sie in der Pi-CLI aus, die es herunterlädt.",
   "provider.openrouterKey.descriptionHost":
-    "Speichere einen OpenRouter-API-Schlüssel auf dem Host, um die Modelle von OpenRouter zu verwenden. Dani Dex führt sie in der Pi-CLI aus, die es herunterlädt.",
+    "Speichere einen OpenRouter-API-Schlüssel auf dem Host, um die Modelle von OpenRouter zu verwenden. dani-dex führt sie in der Pi-CLI aus, die es herunterlädt.",
   "provider.openrouterKey.label": "OpenRouter-API-Schlüssel",
   "provider.openCodeKey.title": "Bei OpenCode Go anmelden",
   "provider.openCodeKey.description":
@@ -241,7 +235,6 @@ export const messages = {
   "provider.account.apiKey": "API-Schlüssel",
   "provider.account.listLabel": "{name}-Konten",
   "provider.account.usedBy": "Verwendet von {agents}",
-  "provider.account.sameEmail": "Gleiche E-Mail wie {name}",
   "provider.account.failed": "Anmeldung fehlgeschlagen",
   "provider.account.moreActions": "Weitere Aktionen für {name}",
   "provider.account.renameLabel": "Name von {name}",
@@ -268,11 +261,6 @@ export const messages = {
   "provider.account.pool": "Konten bündeln",
   "provider.account.poolDescription":
     "Agenten nutzen ein Konto, bis es fast ein Nutzungslimit erreicht, dann das Konto, dessen Limit zuerst zurückgesetzt wird.",
-  "provider.account.poolStrategy": "Konten nutzen",
-  "provider.account.poolFillFirst": "Erst auffüllen",
-  "provider.account.poolSpread": "Verteilen",
-  "provider.account.poolSpreadDescription":
-    "Agenten verteilen sich auf die Konten mit der meisten verbleibenden Nutzung. Ein Agent wechselt das Konto nur, wenn ein anderes Konto deutlich mehr Spielraum hat.",
   "provider.account.inUse": "Aktiv",
   "provider.account.notInPool": "Nicht im Pool",
   "provider.account.leaveOutOfPool": "Aus Pool nehmen",
@@ -284,18 +272,18 @@ export const messages = {
   "provider.settings.disconnectTitle": "{name} trennen?",
   "provider.settings.disconnectOthers": "Die anderen {provider}-Konten warten, bis du {provider} wieder verbindest.",
   "provider.settings.disconnectLocal":
-    "Dani Dex meldet {provider} auf diesem Computer ab. Die {provider}-CLI in deinem Terminal wird auch abgemeldet.",
-  "provider.settings.disconnectHost": "Dani Dex meldet {provider} auf dem Server ab.",
+    "dani-dex meldet {provider} auf diesem Computer ab. Die {provider}-CLI in deinem Terminal wird auch abgemeldet.",
+  "provider.settings.disconnectHost": "dani-dex meldet {provider} auf dem Server ab.",
   "provider.settings.geminiKeyReplacesAccount":
     "Ein gespeicherter Gemini-API-Schlüssel wird statt einer Google-Anmeldung verwendet. Entferne den Schlüssel, um einen Google-Plan und seine Modelle zu nutzen.",
   "provider.settings.museKeyInUse":
     "Muse nutzt diesen Schlüssel, nicht deine Anmeldung. Entferne den Schlüssel, um deine Anmeldung zu nutzen.",
   "provider.settings.versionInstalledByUser": "{version} · von dir installiert",
-  "provider.settings.versionDownloaded": "{version} · von Dani Dex geladen",
+  "provider.settings.versionDownloaded": "{version} · von dani-dex geladen",
   "provider.settings.otherVersionInstalledByUser": "Nicht in Gebrauch: {version} · von dir installiert",
-  "provider.settings.otherVersionDownloaded": "Nicht in Gebrauch: {version} · von Dani Dex geladen",
+  "provider.settings.otherVersionDownloaded": "Nicht in Gebrauch: {version} · von dani-dex geladen",
   "provider.settings.installedVersionIncomplete":
-    "Einige Modelle brauchen einen Teil, der dieser Version fehlt. Lade die Version von Dani Dex, um sie zu nutzen.",
+    "Einige Modelle brauchen einen Teil, der dieser Version fehlt. Lade die Version von dani-dex, um sie zu nutzen.",
   "provider.settings.useInstalledVersion": "Installierte nutzen",
   "provider.settings.useDownloadedVersion": "dani-dex-Version nutzen",
   "provider.settings.cache": "Cache",
@@ -361,11 +349,11 @@ export const messages = {
   "provider.settings.modelsLoadFailed": "Die Modelle dieses Servers konnten nicht geladen werden.",
   "provider.settings.deleteTitle": "{name} löschen",
   "provider.settings.deleteOn":
-    "Schaltet {name} aus und löscht die CLI, die Dani Dex heruntergeladen hat. Konten, Anmeldungen und Agenten bleiben.",
+    "Schaltet {name} aus und löscht die CLI, die dani-dex heruntergeladen hat. Konten, Anmeldungen und Agenten bleiben.",
   "provider.settings.deleteOff":
-    "Löscht die CLI, die Dani Dex für {name} heruntergeladen hat ({size}). Konten, Anmeldungen und Agenten bleiben.",
+    "Löscht die CLI, die dani-dex für {name} heruntergeladen hat ({size}). Konten, Anmeldungen und Agenten bleiben.",
   "provider.settings.removeDownloadFailed": "Der Download konnte nicht entfernt werden.",
   "provider.settings.disconnectLocalOnly":
-    "Dani Dex meldet {provider} auf diesem Computer ab. Die {provider}-CLI in deinem Terminal bleibt angemeldet.",
+    "dani-dex meldet {provider} auf diesem Computer ab. Die {provider}-CLI in deinem Terminal bleibt angemeldet.",
   "provider.settings.updateAll": "Alle aktualisieren",
 } as const satisfies PartialTranslation<typeof source>;

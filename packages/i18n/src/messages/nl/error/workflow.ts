@@ -16,10 +16,10 @@ export const messages = {
   "error.workflow.newerSteps":
     "Deze workflow heeft stappen uit een nieuwere dani-dex. Werk dani-dex bij om hem te wijzigen.",
   "error.workflow.nodeUnsupported":
-    "Deze versie van Dani Dex kan nog geen stappen voor afbeeldingen, bestanden en berichten uitvoeren.",
-  "error.workflow.interrupted": "Dani Dex is gestopt terwijl deze stap liep. Voer hem opnieuw uit.",
+    "Deze versie van dani-dex kan nog geen stappen voor afbeeldingen, bestanden en berichten uitvoeren.",
+  "error.workflow.interrupted": "dani-dex is gestopt terwijl deze stap liep. Voer hem opnieuw uit.",
   "error.workflow.agentMissing": "Kies een agent voor deze stap.",
-  "error.workflow.handoffFailed": "Dani Dex kon deze stap niet naar de agent sturen.",
+  "error.workflow.handoffFailed": "dani-dex kon deze stap niet naar de agent sturen.",
   "error.workflow.agentStepEnded": "Het bericht van de agent voor deze stap is verwijderd voordat de agent antwoordde.",
   "error.workflow.agentStepStopped":
     "De agent is gestopt voordat hij deze stap beantwoordde. Voer de stap opnieuw uit.",
@@ -49,25 +49,11 @@ export const messages = {
   "error.workflow.providerBusy": "De provider is bezet. Wacht een paar minuten en voer de stap dan opnieuw uit.",
   "error.workflow.providerOffline":
     "dani-dex kon de provider niet bereiken. Controleer de internetverbinding en voer de stap dan opnieuw uit.",
-  "error.workflow.providerBilling":
-    "Het account heeft geen tegoed, of het abonnement bevat dit model niet. Controleer het abonnement, of kies een ander model.",
-  "error.workflow.modelRefused": "De provider staat dit model niet toe voor dit account. Kies een ander model.",
-  "error.workflow.modelRefusedReason":
-    'Kies een ander model. De provider staat dit model niet toe voor dit account: "{reason}"',
-  "error.workflow.contentBlocked":
-    "De provider heeft de invoer geblokkeerd. Wijzig de invoer of de prompt en voer de stap dan opnieuw uit.",
-  "error.workflow.inputTooLong": "De invoer is te lang voor dit model. Maak hem korter, of kies een ander model.",
-  "error.workflow.requestRefused": "De provider heeft deze stap niet geaccepteerd. Kies een ander model.",
-  "error.workflow.requestRefusedReason":
-    'Kies een ander model. De provider heeft deze stap niet geaccepteerd: "{reason}"',
-  "error.workflow.providerRefused": 'Kies een ander model, of voer de stap opnieuw uit. De provider zei: "{reason}"',
   "error.workflow.modelBusy": "Er loopt een ander verzoek aan het model. Voer de stap zo opnieuw uit.",
   "error.workflow.mediaFailed": "Het model kon de afbeelding of video niet maken. Voer de stap opnieuw uit.",
   "error.workflow.mediaNotMade": "Het model heeft de afbeelding of video niet gemaakt. Het antwoordde: {answer}",
   "error.workflow.pictureMissing": "De afbeelding staat niet meer op de server. Stuur hem opnieuw.",
   "error.workflow.pictureType": "Gebruik een PNG-, JPEG- of WebP-afbeelding.",
-  "error.workflow.assetType":
-    "Gebruik een PNG-, JPEG- of WebP-afbeelding, een MP4- of MOV-video, of een MP3-, M4A-, WAV-, AAC-, OGG- of FLAC-audiobestand.",
   "error.workflow.mediaInputMissing":
     "Een afbeelding van een eerdere stap is niet beschikbaar. Voer die stap opnieuw uit.",
   "error.workflow.mediaEmptyRequest":
@@ -84,7 +70,7 @@ export const messages = {
   "error.workflow.outputPlaceMissing": "Kies een berichtenplek voor deze uitvoer.",
   "error.workflow.outputChannelMissing": "Kies een kanaal voor deze uitvoer.",
   "error.workflow.outputChannelFailed":
-    "Dani Dex kon het resultaat niet in het kanaal plaatsen. Voer de stap opnieuw uit.",
+    "dani-dex kon het resultaat niet in het kanaal plaatsen. Voer de stap opnieuw uit.",
   "error.workflow.discordNoMessage":
     "Deze uitvoer werkt op het Discord-bericht dat de run startte. Start de run vanuit een vermelding in Discord, of kies Posten in kanaal.",
   "error.workflow.slackNoMessage":
@@ -94,7 +80,7 @@ export const messages = {
   "error.workflow.outputConnectionOff":
     "De berichtenverbinding van deze uitvoer staat uit of is verwijderd. Kies opnieuw een plek.",
   "error.workflow.outputNotRunning": "De berichtenverbinding draait nu niet. Probeer het opnieuw als hij draait.",
-  "error.workflow.outputRefused": "De plek heeft het bericht geweigerd. Zorg dat Dani Dex daar mag posten.",
+  "error.workflow.outputRefused": "De plek heeft het bericht geweigerd. Zorg dat dani-dex daar mag posten.",
   "error.workflow.outputUncertain":
     "Het bericht is onderweg gestopt. Een deel ervan kan op de plek staan. Kijk daar voordat je het opnieuw probeert.",
   "error.workflow.tooLarge":
@@ -115,12 +101,12 @@ export const messages = {
   "error.workflow.githubChoseNothing": "Het model koos geen label of persoon van deze repository.",
   "error.workflow.githubNotConnected": "Verbind GitHub op de computer waarop deze workflow draait.",
   "error.workflow.githubNoAccess":
-    "De Dani Dex GitHub App kan deze repository of dit item niet zien. Open GitHub en geef de app toegang.",
+    "De dani-dex GitHub App kan deze repository of dit item niet zien. Open GitHub en geef de app toegang.",
   "error.workflow.githubNoWrite":
-    "De Dani Dex GitHub App kan deze repository niet wijzigen. Open GitHub en geef de app toegang.",
+    "De dani-dex GitHub App kan deze repository niet wijzigen. Open GitHub en geef de app toegang.",
   "error.workflow.githubLocked": "Dit gesprek is vergrendeld op GitHub.",
   "error.workflow.githubRefused": "GitHub heeft de wijziging geweigerd: {detail}",
-  "error.workflow.githubUnreachable": "Dani Dex kon GitHub niet bereiken. Voer de stap opnieuw uit.",
+  "error.workflow.githubUnreachable": "dani-dex kon GitHub niet bereiken. Voer de stap opnieuw uit.",
   "error.workflow.githubUncertain":
     "De wijziging is onderweg gestopt. Hij kan al op GitHub staan. Kijk daar voordat je de stap opnieuw uitvoert.",
   "error.workflow.githubNoEvent": "GitHub heeft geen issue of pull request waarop deze trigger start.",
@@ -133,7 +119,7 @@ export const messages = {
     "Sunra gebruikt invoerafbeeldingen alleen met een persoonlijk account. Selecteer je persoonlijke account in Sunra of verwijder de afbeeldingsverbindingen.",
   "error.workflow.sunraFailed": "Sunra kon het bestand niet maken: {reason}",
   "error.workflow.sunraTimeout":
-    "Sunra heeft het bestand niet op tijd gemaakt. Kijk in het project Dani Dex op sunra.ai voordat je de stap opnieuw uitvoert.",
+    "Sunra heeft het bestand niet op tijd gemaakt. Kijk in het project dani-dex op sunra.ai voordat je de stap opnieuw uitvoert.",
   "error.workflow.higgsfieldSignIn": "Meld je aan bij Higgsfield in Apps om Higgsfield-modellen te gebruiken.",
   "error.workflow.higgsfieldNoCredits":
     "Je Higgsfield-account heeft niet genoeg tegoed. Voeg tegoed toe op higgsfield.ai/pricing en voer de stap daarna opnieuw uit.",

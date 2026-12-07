@@ -40,7 +40,6 @@ export const messages = {
   "browser.tab.closeUnnamed": "Fermer l’onglet du navigateur",
   "browser.newTab": "Nouvel onglet du navigateur",
   "browser.backToChat": "Retour au chat",
-  "browser.fullView.open": "Ouvrir en plein écran",
   "browser.goBack": "Revenir en arrière",
   "browser.goForward": "Avancer",
   "browser.reload": "Actualiser la page",
@@ -57,10 +56,10 @@ export const messages = {
   "browser.pip.reattach": "Rattacher le navigateur au panneau de droite",
   "browser.pip.reattachTitle": "Rattacher le navigateur",
   "browser.pip.close": "Fermer la fenêtre du navigateur",
-  "browser.pip.reattachFailed": "Dani Dex n’a pas pu rattacher le navigateur.",
-  "browser.pip.closeFailed": "Dani Dex n’a pas pu fermer la fenêtre du navigateur.",
+  "browser.pip.reattachFailed": "dani-dex n’a pas pu rattacher le navigateur.",
+  "browser.pip.closeFailed": "dani-dex n’a pas pu fermer la fenêtre du navigateur.",
   "browser.window.open": "Ouvrir le navigateur dans une nouvelle fenêtre",
-  "browser.window.openFailed": "Dani Dex n’a pas pu ouvrir la fenêtre du navigateur.",
+  "browser.window.openFailed": "dani-dex n’a pas pu ouvrir la fenêtre du navigateur.",
   "browser.popupBlocked.title": "Fenêtre contextuelle bloquée",
   "browser.popupBlocked.dismiss": "Ignorer le message de fenêtre contextuelle",
   "browser.liveView.label": "Vue en direct de la page sur le serveur",
@@ -72,10 +71,6 @@ export const messages = {
   "browser.liveView.copyFailed": "Impossible de copier le texte. Cliquez sur la page et réessayez.",
   "browser.liveView.pageCopied":
     "La page a copié du texte. Choisissez Copier pour le mettre dans votre presse-papiers.",
-  "browser.liveView.dialog.site": "{site} indique",
-  "browser.liveView.dialog.page": "Cette page indique",
-  "browser.liveView.dialog.waiting": "La page attend votre réponse.",
-  "browser.liveView.dialog.ok": "OK",
   "browser.previews.label": "Aperçus du navigateur",
   "browser.previews.resize": "Redimensionner le panneau de droite",
   "browser.previews.empty": "Aucun onglet de navigateur",
@@ -102,17 +97,17 @@ export const messages = {
   "browser.secret.failed": "Impossible de terminer la demande. Vérifiez la connexion et réessayez.",
   "browser.secret.ended": "Cette demande de connexion est terminée. Demandez à l’agent de réessayer.",
   "browser.secret.vaultSkip.agentScript":
-    "Dani Dex n’a pas utilisé votre identifiant enregistré, car l’agent a exécuté un script sur cette page. Pour l’utiliser, demandez à l’agent de recharger la page et de réessayer.",
+    "dani-dex n’a pas utilisé votre identifiant enregistré, car l’agent a exécuté un script sur cette page. Pour l’utiliser, demandez à l’agent de recharger la page et de réessayer.",
   "browser.secret.vaultSkip.fieldKind":
-    "Dani Dex n’a pas utilisé votre identifiant enregistré, car l’agent a choisi le mauvais champ sur la page.",
+    "dani-dex n’a pas utilisé votre identifiant enregistré, car l’agent a choisi le mauvais champ sur la page.",
   "browser.secret.vaultSkip.loginChoice":
-    "Dani Dex n’a utilisé aucun identifiant enregistré, car l’agent n’a choisi aucun des identifiants enregistrés pour ce site. Indiquez à l’agent le compte à utiliser.",
+    "dani-dex n’a utilisé aucun identifiant enregistré, car l’agent n’a choisi aucun des identifiants enregistrés pour ce site. Indiquez à l’agent le compte à utiliser.",
   "browser.secret.vaultSkip.noPassword":
-    "Dani Dex n’a pas utilisé votre identifiant enregistré, car il n’a pas de mot de passe pour ce site.",
+    "dani-dex n’a pas utilisé votre identifiant enregistré, car il n’a pas de mot de passe pour ce site.",
   "browser.secret.vaultSkip.noAuthenticatorKey":
-    "Dani Dex n’a pas utilisé votre identifiant enregistré, car il n’a pas de clé d’authentificateur.",
+    "dani-dex n’a pas utilisé votre identifiant enregistré, car il n’a pas de clé d’authentificateur.",
   "browser.secret.vaultSkip.vaultUnreadable":
-    "Dani Dex n’a utilisé aucun identifiant enregistré, car il n’a pas pu lire votre gestionnaire de mots de passe.",
+    "dani-dex n’a utilisé aucun identifiant enregistré, car il n’a pas pu lire votre gestionnaire de mots de passe.",
   "browser.error.openAddress": "Impossible d’ouvrir l’adresse dans cet onglet.",
   "browser.error.channelNoBrowserMember": "Aucun membre ne peut ouvrir un nouvel onglet dans ce canal.",
   "browser.error.closeTab": "Impossible de fermer l’onglet du navigateur.",
@@ -172,28 +167,22 @@ export const messages = {
   "browser.signIn.local": "Se connecter sur cet ordinateur",
   "browser.signIn.title": "Se connecter à {site}",
   "browser.signIn.description":
-    "Certains sites refusent une connexion depuis un serveur. Connectez-vous sur cet ordinateur, et Dani Dex envoie la connexion à {site} vers {server}. Tous les agents et membres de {server} peuvent ensuite l’utiliser dans le navigateur.",
+    "Certains sites refusent une connexion depuis un serveur. Connectez-vous sur cet ordinateur, et dani-dex envoie la connexion à {site} vers {server}. Tous les agents et membres de {server} peuvent ensuite l’utiliser dans le navigateur.",
   "browser.signIn.windowOpen":
-    "Connectez-vous dans la fenêtre qui s’est ouverte. Dani Dex envoie la connexion quand elle est terminée. Si la fenêtre reste ouverte, sélectionnez Terminé.",
+    "Connectez-vous dans la fenêtre qui s’est ouverte. dani-dex envoie la connexion quand elle est terminée. Si la fenêtre reste ouverte, sélectionnez Terminé.",
   "browser.signIn.windowClosed":
     "La fenêtre de connexion est fermée. Sélectionnez Terminé pour envoyer la connexion, ou ouvrez à nouveau la fenêtre.",
   "browser.signIn.reopen": "Ouvrir la fenêtre de connexion",
   "browser.signIn.sending": "Envoi vers {server}…",
   "browser.signIn.sent": "Connecté à {site} sur {server}",
   "browser.signIn.notFound":
-    "Dani Dex n’a trouvé aucune connexion pour {site}. Connectez-vous dans la fenêtre, puis sélectionnez Terminé.",
+    "dani-dex n’a trouvé aucune connexion pour {site}. Connectez-vous dans la fenêtre, puis sélectionnez Terminé.",
   "browser.signIn.stillSignedOut":
     "{server} affiche toujours une page de connexion de {site}. Terminez la connexion dans la fenêtre.",
   "browser.signIn.failed": "dani-dex n’a pas pu envoyer la connexion.",
-  "browser.httpSignIn.title": "Se connecter à {site}",
-  "browser.httpSignIn.description": "Ce site demande son propre nom d’utilisateur et son mot de passe.",
-  "browser.httpSignIn.refused": "Le site n’a pas accepté ce nom d’utilisateur ou ce mot de passe.",
-  "browser.httpSignIn.username": "Nom d’utilisateur",
-  "browser.httpSignIn.password": "Mot de passe",
-  "browser.httpSignIn.submit": "Se connecter",
   "browser.profiles.title": "Profils de navigateur",
   "browser.profiles.subtitle":
-    "Chaque profil garde ses propres connexions, cookies et données de sites sur l’ordinateur qui exécute Dani Dex.",
+    "Chaque profil garde ses propres connexions, cookies et données de sites sur l’ordinateur qui exécute dani-dex.",
   "browser.profiles.label": "Profils de navigateur",
   "browser.profiles.newName": "Nom du profil",
   "browser.profiles.create": "Ajouter",
@@ -212,8 +201,8 @@ export const messages = {
   "browser.profiles.deleteDescription":
     "Cette action supprime les connexions, les cookies et les données de sites du profil. Ses onglets ouverts se ferment.",
   "browser.profiles.deleteAgents": "Ces agents passent au profil partagé : {agents}.",
-  "browser.profiles.failed": "Dani Dex n’a pas pu modifier les profils de navigateur.",
-  "browser.profiles.loadFailed": "Dani Dex n’a pas pu charger les profils de navigateur.",
+  "browser.profiles.failed": "dani-dex n’a pas pu modifier les profils de navigateur.",
+  "browser.profiles.loadFailed": "dani-dex n’a pas pu charger les profils de navigateur.",
   "browser.profiles.tabLabel": "Profil : {name}",
   "browser.profiles.tabLabelProxy": "Profil : {name} · Proxy : {proxy}",
   "browser.profiles.agentTabLabel": "Profil propre à l’agent",
@@ -228,7 +217,7 @@ export const messages = {
   "browser.proxies.addTitle": "Ajouter un proxy",
   "browser.proxies.editTitle": "Modifier {name}",
   "browser.proxies.dialogDescription":
-    "Utilisez socks5, http ou https. Le nom d’utilisateur et le mot de passe sont facultatifs pour chaque type. Le mot de passe reste chiffré sur l’ordinateur qui exécute Dani Dex.",
+    "Utilisez socks5, http ou https. Le nom d’utilisateur et le mot de passe sont facultatifs pour chaque type. Le mot de passe reste chiffré sur l’ordinateur qui exécute dani-dex.",
   "browser.proxies.address": "Adresse",
   "browser.proxies.addressPlaceholder": "socks5://user:password@host:1080",
   "browser.proxies.deleteUsed": {
@@ -238,7 +227,7 @@ export const messages = {
   "browser.proxies.deleteUnused": "Aucun profil n’utilise ce proxy.",
   "browser.proxies.failing": "{name} ne répond pas",
   "browser.proxies.signInRefused": "{name} a refusé l’identification",
-  "browser.proxies.unsupported": "Ce serveur ne peut pas utiliser de proxys. Mettez à jour Dani Dex sur ce serveur.",
+  "browser.proxies.unsupported": "Ce serveur ne peut pas utiliser de proxys. Mettez à jour dani-dex sur ce serveur.",
   "browser.proxies.yourComputer": "Votre ordinateur",
   "browser.proxies.memberComputer": "Ordinateur de {name}",
   "browser.proxies.unknownComputer": "Ordinateur d’un membre",
@@ -249,7 +238,7 @@ export const messages = {
   "browser.proxies.offlineBadge": "{name} est hors ligne",
   "browser.proxies.shareTitle": "Partager la connexion de cet ordinateur ?",
   "browser.proxies.shareDescription":
-    "Les profils qui utilisent votre ordinateur ouvrent les sites publics via la connexion Internet de cet ordinateur. Cela ne fonctionne que tant qu’Dani Dex est ouvert ici. Le serveur ne peut pas ouvrir les adresses de votre réseau local.",
+    "Les profils qui utilisent votre ordinateur ouvrent les sites publics via la connexion Internet de cet ordinateur. Cela ne fonctionne que tant qu’dani-dex est ouvert ici. Le serveur ne peut pas ouvrir les adresses de votre réseau local.",
   "browser.proxies.share": "Partager",
   "browser.proxies.stopSharing": "Arrêter le partage",
   "browser.proxies.closesTabs": {
@@ -258,11 +247,4 @@ export const messages = {
   },
   "browser.proxies.changeTitle": "Changer le proxy de {name} ?",
   "browser.proxies.change": "Changer de proxy",
-  "browser.location.title": "{site} veut connaître votre position",
-  "browser.location.description": "Autorisez uniquement les sites de confiance.",
-  "browser.location.block": "Bloquer",
-  "browser.location.allow": "Autoriser",
-  "browser.location.allowAlways": "Toujours autoriser",
-  "browser.location.unavailable": "Impossible d’obtenir la position de cet appareil.",
-  "browser.location.answerFailed": "Impossible de répondre à la demande de position.",
 } as const satisfies PartialTranslation<typeof source>;

@@ -7,13 +7,6 @@ export const messages = {
   "composer.feedbackFix.body":
     "Correzione della segnalazione #{number}. Invia la richiesta, oppure annulla per lasciare la segnalazione com'è.",
   "composer.feedbackFix.cancel": "Annulla",
-  "composer.browserTab.opened": "{name} ha aperto {title} nel browser.",
-  "composer.browserTab.openedMany": {
-    one: "{name} ha aperto {count} pagina nel browser.",
-    other: "{name} ha aperto {count} pagine nel browser.",
-  },
-  "composer.browserTab.open": "Apri pagina",
-  "composer.browserTab.hide": "Nascondi",
   "composer.providerWait.offlineTitle": "Nessuna connessione a Internet",
   "composer.providerWait.offline": "{provider} non può rispondere finché questo computer non torna online.",
   "composer.providerWait.silent": "{provider} non invia nulla da {duration}.",
@@ -77,12 +70,12 @@ export const messages = {
   "composer.voice.transcribing": "Trascrizione del prompt vocale",
   "composer.voice.start": "Crea un prompt con la voce",
   "composer.voice.blocked":
-    "L'accesso al microfono è bloccato. Consenti a Dani Dex di usare il microfono nelle impostazioni di sistema.",
+    "L'accesso al microfono è bloccato. Consenti a dani-dex di usare il microfono nelle impostazioni di sistema.",
   "composer.voice.noMicrophone": "Nessun microfono disponibile.",
-  "composer.voice.startFailed": "Dani Dex non è riuscito ad avviare la registrazione vocale.",
+  "composer.voice.startFailed": "dani-dex non è riuscito ad avviare la registrazione vocale.",
   "composer.voice.microphoneUnavailable":
-    "Dani Dex non è riuscito ad aprire il microfono. Chiudi le altre app che lo usano, verifica che sia collegato e consentito nelle impostazioni di sistema, poi riprova.",
-  "composer.voice.transcribeFailed": "Dani Dex non è riuscito a trascrivere questa registrazione.",
+    "dani-dex non è riuscito ad aprire il microfono. Chiudi le altre app che lo usano, verifica che sia collegato e consentito nelle impostazioni di sistema, poi riprova.",
+  "composer.voice.transcribeFailed": "dani-dex non è riuscito a trascrivere questa registrazione.",
   "composer.reply.toYou": "Risposta al tuo messaggio",
   "composer.reply.toAgent": "Risposta all'agente",
   "composer.reply.attachment": "Allegato",
@@ -112,9 +105,6 @@ export const messages = {
   "composer.voice.limitSoon": "La registrazione si ferma tra {seconds} secondi.",
   "composer.voice.limitReached":
     "La registrazione si è fermata al limite di 10 minuti. Quello che hai detto è nel messaggio.",
-  "composer.voice.languageNotice":
-    "La dettatura conosce 25 lingue europee, come l’inglese. Le altre lingue richiedono un modello più grande ({size}) e il testo appare dopo lo stop.",
-  "composer.voice.languageNotice.action": "Parlo un’altra lingua",
   "composer.send.saveQueued": "Salva messaggio in coda",
   "composer.send.voice": "Invia messaggio vocale",
   "composer.send.message": "Invia messaggio",

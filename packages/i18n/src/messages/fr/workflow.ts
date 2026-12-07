@@ -112,8 +112,6 @@ export const messages = {
   "workflow.agent.removedLabel": "Agent supprimé. Choisir un agent",
   "workflow.agent.list": "Agents",
   "workflow.agent.search": "Rechercher des agents",
-  "workflow.agentMade.title": "{agent} a créé un workflow",
-  "workflow.agentMade.open": "Ouvrir",
 
   "workflow.model.label": "Modèle : {name}",
   "workflow.model.title": "Modèles",
@@ -152,7 +150,6 @@ export const messages = {
   "workflow.image.descriptionPlaceholder": "Décrivez l’image",
   "workflow.image.models": "Modèles d’image",
   "workflow.image.chooseModel": "Choisir un modèle",
-  "workflow.image.modelUnavailable": "Modèle indisponible",
   "workflow.media.subscription": "Abonnement {name}",
   "workflow.media.apiKey": "Clé API {name}",
   "workflow.media.credits": "Crédits {name}",
@@ -297,7 +294,7 @@ export const messages = {
 
   "workflow.output.title": "Sortie",
   "workflow.output.name": "sortie",
-  "workflow.output.channel.openbot": "Dani Dex",
+  "workflow.output.channel.openbot": "dani-dex",
   "workflow.output.channel.search": "Rechercher des canaux",
   "workflow.output.postsAs": "Publie comme",
   "workflow.output.postsAsNote": "Une note ; aucune tâche ne démarre",
@@ -316,7 +313,7 @@ export const messages = {
   "workflow.discord.server": "Serveur",
   "workflow.discord.chooseServer": "Choisir un serveur",
   "workflow.discord.event": "Événement",
-  "workflow.discord.event.mention": "Dani Dex mentionné",
+  "workflow.discord.event.mention": "dani-dex mentionné",
   "workflow.discord.anyChannel": "Tout salon",
   "workflow.discord.roles": "A le rôle",
   "workflow.discord.anyRole": "Tout rôle",
@@ -342,7 +339,7 @@ export const messages = {
   "workflow.telegram.anyChat": "Toute discussion liée",
   "workflow.telegram.sameChat": "Comme le déclencheur",
   "workflow.telegram.event": "Événement",
-  "workflow.telegram.event.mention": "Dani Dex mentionné",
+  "workflow.telegram.event.mention": "dani-dex mentionné",
   "workflow.telegram.text": "Le texte contient",
   "workflow.telegram.anyText": "Tout texte",
   "workflow.telegram.on": "Sur",
@@ -395,8 +392,8 @@ export const messages = {
   "workflow.github.filter.branch": "Branche de base",
   "workflow.github.filter.titleValue": "Titre contient « {text} »",
   "workflow.github.filter.branchValue": "Branche de base : {branch}",
-  "workflow.github.alert.missing": "Dani Dex ne voit pas {repository} sur GitHub.",
-  "workflow.github.alert.readOnly": "Dani Dex ne peut pas modifier les issues et pull requests de {repository}.",
+  "workflow.github.alert.missing": "dani-dex ne voit pas {repository} sur GitHub.",
+  "workflow.github.alert.readOnly": "dani-dex ne peut pas modifier les issues et pull requests de {repository}.",
   "workflow.github.alert.eventsOff": "GitHub n’envoie pas encore d’événements de {repository}.",
   "workflow.github.alert.noEvent":
     "Le déclencheur n’est pas un événement GitHub. Choisissez un dépôt et prenez le numéro dans l’entrée.",
@@ -404,7 +401,7 @@ export const messages = {
     "{action} ne fonctionne que sur les pull requests. Le déclencheur démarre sur des issues.",
   "workflow.github.history.name": "Événements",
   "workflow.github.history.none": "Aucun",
-  "workflow.github.history.offline": "Dani Dex était hors ligne",
+  "workflow.github.history.offline": "dani-dex était hors ligne",
   "workflow.github.history.waitingGroup": "En attente",
   "workflow.github.history.startedGroup": "Exécutions lancées",
   "workflow.github.history.skippedGroup": "Ignorés",
@@ -549,36 +546,8 @@ export const messages = {
   "workflow.canvas.presence.follow": "Suivre {name}",
   "workflow.canvas.presence.you": "{name} (vous)",
   "workflow.canvas.presence.following": "Vous suivez {name}",
-  "workflow.canvas.start.title": "Commencer avec un modèle",
-  "workflow.canvas.start.blank": "Canevas vide",
-  "workflow.template.morningBrief.title": "Brief du matin",
-  "workflow.template.morningBrief.brief": "Chaque matin à 08:00, recevez 5 lignes d’actualités sur vos sujets.",
-  "workflow.template.morningBrief.task":
-    "Trouve les actualités du dernier jour sur ces sujets : IA, startups. Écris les 5 plus importantes, une ligne chacune, avec un lien.",
-  "workflow.template.answerIssues.title": "Répondre aux nouvelles issues",
-  "workflow.template.answerIssues.brief": "Quand quelqu’un ouvre une issue GitHub, répondez-y et ajoutez un label.",
-  "workflow.template.answerIssues.task":
-    "Lis l’issue. Trouve la cause probable dans le code. Écris une réponse courte et aimable, et choisis un label.",
-  "workflow.template.weeklyReport.title": "Rapport hebdomadaire",
-  "workflow.template.weeklyReport.brief":
-    "Chaque vendredi à 16:00, résumez la semaine. Vous l’approuvez avant l’envoi.",
-  "workflow.template.weeklyReport.task":
-    "Résume ce que l’équipe a fait cette semaine : travail terminé, problèmes ouverts et prochaines étapes. Utilise des listes courtes.",
-  "workflow.template.weeklyReport.question": "Envoyer ce rapport hebdomadaire ?",
-  "workflow.template.priceWatch.title": "Surveiller un prix",
-  "workflow.template.priceWatch.brief":
-    "Chaque matin à 09:00, vérifiez le prix d’un produit. Recevez une notification quand il passe sous votre limite.",
-  "workflow.template.priceWatch.task":
-    "Ouvre cette page produit et lis le prix : https://example.com/product. Écris seulement le prix et le lien.",
-  "workflow.template.priceWatch.rule": "Le prix est inférieur à 100.",
-  "workflow.template.priceWatch.alert": "Baisse de prix",
-  "workflow.template.socialPost.title": "Publication avec image",
-  "workflow.template.socialPost.brief":
-    "Écrivez une idée. Obtenez une courte publication et une image carrée pour elle.",
-  "workflow.template.socialPost.idea": "Nous ouvrons maintenant le dimanche, de 10:00 à 16:00.",
-  "workflow.template.socialPost.prompt":
-    "Écris une publication pour les réseaux sociaux sur cette nouvelle en moins de 280 caractères. Utilise une première ligne claire et pas de hashtags.",
-  "workflow.template.socialPost.picture": "Une image nette et lumineuse pour cette publication.",
+  "workflow.canvas.empty.title": "Commencez par un déclencheur",
+  "workflow.canvas.empty.add": "Ajouter un déclencheur",
   "workflow.canvas.tool.label": "Outils du canevas",
   "workflow.canvas.tool.select": "Sélection",
   "workflow.canvas.tool.pan": "Déplacer",
@@ -698,8 +667,8 @@ export const messages = {
   "workflow.canvas.none.trigger": "Un déclencheur lance le workflow.",
   "workflow.canvas.none.handoff": "Chaque étape transmet son résultat à la suivante.",
   "workflow.canvas.none.open": "Ouvrir {name}",
-  "workflow.page.failed": "Dani Dex n’a pas pu effectuer cette action. Réessayez.",
+  "workflow.page.failed": "dani-dex n’a pas pu effectuer cette action. Réessayez.",
   "workflow.page.needsNewerApp":
-    "Ce workflow contient des étapes d’une version plus récente d’Dani Dex. Mettez Dani Dex à jour pour le modifier.",
+    "Ce workflow contient des étapes d’une version plus récente d’dani-dex. Mettez dani-dex à jour pour le modifier.",
   "workflow.page.manageOnly": "Pour modifier ce workflow, il vous faut l’accès Gérer sur chacun de ses agents.",
 } as const satisfies PartialTranslation<typeof source>;

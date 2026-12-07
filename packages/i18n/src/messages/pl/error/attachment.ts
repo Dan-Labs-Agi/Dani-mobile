@@ -13,14 +13,14 @@ export const messages = {
     "Żadna aplikacja na tym komputerze nie otworzyła tego pliku. Pobierz go, a potem otwórz w menedżerze plików.",
   "error.attachment.tooMany": "Maksymalna liczba plików: {limit}.",
   "error.attachment.mediaUnsupported":
-    "Ten serwer nie obsługuje załączników MP3 ani MOV. Zaktualizuj Dani Dex na hoście i spróbuj ponownie.",
+    "Ten serwer nie obsługuje załączników MP3 ani MOV. Zaktualizuj dani-dex na hoście i spróbuj ponownie.",
   "error.attachment.emlUnsupported":
-    "Ten serwer nie obsługuje załączników EML. Zaktualizuj Dani Dex na hoście i spróbuj ponownie.",
+    "Ten serwer nie obsługuje załączników EML. Zaktualizuj dani-dex na hoście i spróbuj ponownie.",
   "error.attachment.zipUnsupported":
-    "Ten serwer nie obsługuje załączników ZIP. Zaktualizuj Dani Dex na hoście i spróbuj ponownie.",
+    "Ten serwer nie obsługuje załączników ZIP. Zaktualizuj dani-dex na hoście i spróbuj ponownie.",
   "error.attachment.mp4Unsupported":
-    "Ten serwer nie obsługuje załączników MP4. Zaktualizuj Dani Dex na hoście i spróbuj ponownie.",
+    "Ten serwer nie obsługuje załączników MP4. Zaktualizuj dani-dex na hoście i spróbuj ponownie.",
   "error.attachment.svgUnsupported":
-    "Ten serwer nie obsługuje załączników SVG. Zaktualizuj Dani Dex na hoście i spróbuj ponownie.",
+    "Ten serwer nie obsługuje załączników SVG. Zaktualizuj dani-dex na hoście i spróbuj ponownie.",
   "error.attachment.previewTooLarge": "Plik przekracza limit 100 MB.",
 } as const satisfies PartialTranslation<typeof source>;

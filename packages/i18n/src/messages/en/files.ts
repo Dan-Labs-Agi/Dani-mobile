@@ -132,7 +132,7 @@ export const messages = defineMessages("files", {
   "files.storage.byType": "Storage by type",
   "files.storage.emptyTitle": "Nothing stored yet",
   "files.storage.emptyDescription":
-    "Agent workspaces, chat files and chat history show here when you start to use Dani Dex.",
+    "Agent workspaces, chat files and chat history show here when you start to use dani-dex.",
   "files.storage.agents": "Agents",
   "files.storage.largestChats": "Largest chats",
   "files.storage.files": "Files",

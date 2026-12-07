@@ -3,9 +3,9 @@ import type { messages as source } from "../../en/error/import";
 
 export const messages = {
   "error.import.manifestNotJson": "{manifest} は有効な JSON ではありません。",
-  "error.import.notAgentExport": "{manifest} は Dani Dex のエージェントのエクスポートではありません。",
+  "error.import.notAgentExport": "{manifest} は dani-dex のエージェントのエクスポートではありません。",
   "error.import.newerExportSkill":
-    "このエクスポートは、より新しいエクスポート用スキルで作成されました。Dani Dex をアップデートしてから、もう一度お試しください。",
+    "このエクスポートは、より新しいエクスポート用スキルで作成されました。dani-dex をアップデートしてから、もう一度お試しください。",
   "error.import.noAgents": "エクスポートにエージェントが含まれていません。",
   "error.import.tooManyAgents": "エクスポートに含まれるエージェントが {limit} 個を超えています。",
   "error.import.tooManyChannels": "エクスポートに含まれるチャンネルが {limit} 個を超えています。",
@@ -51,16 +51,16 @@ export const messages = {
   "error.import.uploadDiskSpace":
     "このエクスポートにはサーバーに {size} GB の空き容量が必要ですが、空きは {free} GB です。サーバーの空き容量を増やしてから、もう一度エクスポートを選んでください。",
   "error.import.remoteZipTooLargeOldHost":
-    "このサーバーが受け付けるエクスポートは 100 MB までです。より大きなエクスポートをインポートするには、サーバーの Dani Dex をアップデートしてください。",
+    "このサーバーが受け付けるエクスポートは 100 MB までです。より大きなエクスポートをインポートするには、サーバーの dani-dex をアップデートしてください。",
   "error.import.skillKept":
     "{name}: サーバーにはすでにスキル「{skill}」があるため、エージェントはそのスキルを使います。更新は管理者に依頼してください。",
   "error.import.skillRenamed":
     "{name}: スキル「{skill}」の名前は別のスキルの名前に似すぎているため、「{renamed}」として保存されます。",
   "error.import.transferRemoteTooLarge":
     "参加しているサーバーの移行ファイルは 100 MB 未満である必要があります。ワークスペースのファイルをオフにするか、エクスポートするエージェントを減らしてください。",
-  "error.import.transferNotFile": "このファイルは Dani Dex の移行ファイルではありません。",
+  "error.import.transferNotFile": "このファイルは dani-dex の移行ファイルではありません。",
   "error.import.transferNewer":
-    "このファイルは新しいバージョンの Dani Dex で作成されました。Dani Dex をアップデートしてから、もう一度お試しください。",
+    "このファイルは新しいバージョンの dani-dex で作成されました。dani-dex をアップデートしてから、もう一度お試しください。",
   "error.import.transferEmpty": "このファイルにはエージェントも設定も含まれていません。",
   "error.import.transferTooLarge":
     "移行ファイルは 2 GB 未満、かつ 50,000 ファイル未満である必要があります。ワークスペースのファイルをオフにするか、エクスポートするエージェントを減らしてください。",
@@ -91,8 +91,6 @@ export const messages = {
   "error.import.transferAgentEnv": "{name}: 設定で {names} の値を入力し直してください。",
   "error.import.transferMcpValues":
     "{name}: MCP サーバーはオフの状態で追加されます。コマンドを確認し、値と完全なアドレスを入力し直してから、マーケットプレイス、アプリでオンにしてください。",
-  "error.import.transferMcpSignIn":
-    "{name}: アプリはオフの状態で追加されます。もう一度接続してから、マーケットプレイス、アプリでオンにしてください。",
   "error.import.transferValuesCleared":
     "{name}: シークレットを含む可能性のある値が、引数またはアドレスから削除されました。設定で入力し直してください。",
   "error.import.transferSharedKept":

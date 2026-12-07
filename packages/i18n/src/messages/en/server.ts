@@ -19,7 +19,7 @@ export const messages = defineMessages("server", {
   "server.connection.loadingHint": "You can select another server while this one loads.",
   "server.connection.cachedHint": "Loaded content and drafts are kept. Server actions will resume after reconnection.",
   "server.connection.computerOffline":
-    "{name} is offline. Make sure that its computer is on, dani-dex is open, and Publish this server is on in Server settings > Members.",
+    "{name} is offline. Make sure that its computer is on, Dani Dex is open, and Publish this server is on in Server settings > Members.",
   "server.connection.conversationFailed": "The conversation could not load. Try again.",
   "server.connection.panelsFailed": "Some workspace panels could not load. Try again.",
   "server.connection.retry": "Retry",
@@ -29,7 +29,7 @@ export const messages = defineMessages("server", {
 
   "server.status.steps": "Connection steps",
   "server.status.updateCause": "{name} restarts to install Dani Dex {version}.",
-  "server.status.updateCauseNoVersion": "{name} restarts to install an Dani Dex update.",
+  "server.status.updateCauseNoVersion": "{name} restarts to install a Dani Dex update.",
   "server.status.wakeCause": "{name} was stopped. Dani Dex starts it again.",
   "server.status.connectCause": "This app connects to {name}.",
   "server.status.connectionCause": "This app lost its connection to {name}. It connects again automatically.",
@@ -116,7 +116,7 @@ export const messages = defineMessages("server", {
   "server.local.create": "Create server",
   "server.local.creating": "Creating server…",
   "server.local.createFailed": "Could not create the server.",
-  "server.local.createFailedRetry": "Something went wrong. Try again. If it fails again, restart Dani Dex.",
+  "server.local.createFailedRetry": "Something went wrong. Try again. If it fails again, restart dani-dex.",
   "server.local.limitReached": "You can have at most {limit} servers on this computer. Delete one to create another.",
   "server.local.deleteConfirmTitle": "Delete {name}?",
   "server.local.deleteConfirmDescription":
@@ -149,7 +149,7 @@ export const messages = defineMessages("server", {
   "server.add.limit.manage": "Manage servers",
   "server.upsell.modal.title": "Routines stop when your computer sleeps",
   "server.upsell.modal.description":
-    "{name} runs only while your computer is on. An Dani Dex server keeps it running 24/7.",
+    "{name} runs only while your computer is on. a Dani Dex server keeps it running 24/7.",
   "server.upsell.modal.computer": "Your computer",
   "server.upsell.modal.server": "Dani Dex server",
   "server.upsell.modal.running": "Running",
@@ -162,8 +162,8 @@ export const messages = defineMessages("server", {
     one: "{count} routine needs {server} on",
     other: "{count} routines need {server} on",
   },
-  "server.upsell.notice.description": "An Dani Dex server runs them 24/7.",
-  "server.upsell.offline": "An Dani Dex server stays on 24/7, so routines keep running.",
+  "server.upsell.notice.description": "a Dani Dex server runs them 24/7.",
+  "server.upsell.offline": "a Dani Dex server stays on 24/7, so routines keep running.",
   "server.upsell.seePlans": "See plans",
   "server.upsell.notNow": "Not now",
   "server.upgrade.title": "Your agents are running out of space",
@@ -242,9 +242,6 @@ export const messages = defineMessages("server", {
   "server.rail.delete": "Delete server",
   "server.rail.hide": "Hide server",
   "server.rail.showLocal": "Show {name}",
-  "server.rail.hiddenServers": "Hidden servers",
-  "server.rail.hideFailed": "Could not hide {name}",
-  "server.rail.showFailed": "Could not show {name}",
   "server.plan.daysLeft": {
     one: "{count} day",
     other: "{count} days",
@@ -368,7 +365,6 @@ export const messages = defineMessages("server", {
     "Show the CRM page to owners and admins, let agents read the CRM, and sync Stripe. When you turn it off, the data stays.",
   "server.settings.agentDefaultsTitle": "Agent defaults",
   "server.settings.threadsCard": "Threads and timezone",
-  "server.settings.creditsCard": "Credits",
   "server.settings.memoryTitle": "Memory",
   "server.settings.memoryDescription": "Choose what agents on this server remember and learn.",
   "server.settings.memoriesCard": "Memories",
@@ -483,11 +479,6 @@ export const messages = defineMessages("server", {
   "server.settings.agentTaskLimitDescription":
     "How many threads each agent can run at the same time when the agent has no limit of its own.",
   "server.settings.agentTaskLimitDefault": "Default ({count})",
-  "server.settings.mediaApprovalCredits": "Ask before spending more than",
-  "server.settings.mediaApprovalCreditsUnit": "credits",
-  "server.settings.mediaApprovalCreditsLoadFailed": "Could not load the credit approval limit of this server.",
-  "server.settings.mediaApprovalAgents": "Agents can use credits",
-  "server.settings.mediaApprovalAsk": "Ask when credits are needed",
   "server.settings.memoryLimit": "Memories per agent",
   "server.settings.memoryLimitDescription": "How many memories each agent on this server can keep.",
   "server.settings.memoryLimitLoadFailed": "Could not load the memory limit of this server.",
@@ -662,9 +653,6 @@ export const messages = defineMessages("server", {
   "server.invite.accepted": "Invitation accepted",
   "server.invite.expired": "Invitation expired",
   "server.invite.sent": "Invitation sent",
-  "server.invite.emailFailed": "Invitation created, email not sent",
-  "server.invite.emailFailedDescription":
-    "The invitation stays active. Copy the link and share it directly, or send the invitation again.",
   "server.invite.linkReady": "Invitation link ready",
   "server.invite.acceptedDescription": "The member joined this server. Create a new link to invite someone else.",
   "server.invite.expiredDescription": "Create a new link to invite someone.",
@@ -746,11 +734,11 @@ export const messages = defineMessages("server", {
   "server.update.path.hosted":
     "The hosted service downloads updates in the background. A downloaded update starts when the server next starts. Wait for active work to finish before you stop and resume the server. If it stays on an old version, contact the host administrator.",
   "server.update.path.system":
-    "On the host, run sudo Dani Dex update to install the latest release. This command stops Dani Dex. Wait for active work to finish first. Automatic downloads install at the next boot.",
+    "On the host, run sudo dani-dex update to install the latest release. This command stops dani-dex. Wait for active work to finish first. Automatic downloads install at the next boot.",
   "server.update.path.container":
     "On the Docker host, pull the new Dani Dex image and create the container again with the same data volumes. Wait for active work to finish first. Keep the existing volumes to preserve your data.",
   "server.update.path.manual":
-    "This installation cannot replace itself. Ask the host administrator to install the compatible release from github.com/Dan-Labs-Agi/dani-dex/releases. Keep the existing Dani Dex data.",
+    "This installation cannot replace itself. Ask the host administrator to install the compatible release from github.com/somdipto/dani-dex/releases. Keep the existing Dani Dex data.",
   "server.update.path.unavailable":
     "This is a development build. Use an installed Dani Dex release to check for updates.",
   "server.update.check": "Check for updates",
@@ -769,7 +757,7 @@ export const messages = defineMessages("server", {
   "server.update.waitingFor": "Waiting for {reasons}.",
   "server.update.disabledTitle": "Remote updates are off",
   "server.update.disabledDescription":
-    "The user of {name} turned off updates from server members. Ask them to update dani-dex, or to open Settings > Updates on that computer and turn on “Allow updates from server members”.",
+    "The user of {name} turned off updates from server members. Ask them to update Dani Dex, or to open Settings > Updates on that computer and turn on “Allow updates from server members”.",
   "server.update.managedTitle": "A Host Manager controls updates",
   "server.update.managedDescription": "Dani Dex Host Manager updates {name}. Contact the host administrator.",
   "server.update.unsupportedTitle": "{name} cannot update itself",
@@ -886,8 +874,4 @@ export const messages = defineMessages("server", {
   "server.ownerTransfer.accepted": "You are now the owner of {server}",
   "server.ownerTransfer.acceptFailed": "Could not accept the ownership transfer.",
   "server.ownerTransfer.declineFailed": "Could not decline the ownership transfer.",
-  "server.settings.privacyTitle": "Privacy",
-  "server.settings.remoteChatContent": "Load remote content in chats",
-  "server.settings.remoteChatContentDescription":
-    "Show pictures, site icons, diagrams and pages that load content from other web sites in chats. When this is off, this content loads only after a click, so other web sites do not learn when a chat opens. This applies to everyone on this server.",
 });

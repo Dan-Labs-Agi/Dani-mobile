@@ -51,7 +51,7 @@ export const messages = defineMessages("connector", {
   "connector.github.disconnectConfirmTitle": "Disconnect GitHub?",
   "connector.github.disconnectConfirmDescription": "Disconnect removes the sign-in of @{login} from this computer.",
   "connector.github.disconnectEffectTools": "Every agent loses the GitHub tools, gh and git.",
-  "connector.github.disconnectEffectRevoke": "Then GitHub opens, where you can revoke Dani Dex.",
+  "connector.github.disconnectEffectRevoke": "Then GitHub opens, where you can revoke dani-dex.",
   "connector.github.disconnectEffectKept": "Chats, files and agent memory stay on this computer.",
   "connector.github.descriptionHost":
     "Every agent on {host} can use your GitHub repositories, issues and pull requests, and gh and git.",
@@ -69,7 +69,7 @@ export const messages = defineMessages("connector", {
 
   "connector.slack.title": "Slack",
   "connector.slack.description":
-    "People mention @Dani Dex in Slack or send it a direct message. The Slack Orchestrator asks the right agent and answers.",
+    "People mention @dani-dex in Slack or send it a direct message. The Slack Orchestrator asks the right agent and answers.",
   "connector.slack.statusConnected": "Connected",
   "connector.slack.statusAttention": "Needs attention",
   "connector.slack.summaryConnected": "{workspace} · Slack Orchestrator answers",
@@ -83,13 +83,13 @@ export const messages = defineMessages("connector", {
   "connector.slack.addAgent": "Add agent",
   "connector.slack.actionFailed": "Slack did not accept the change",
   "connector.slack.workspaceTitle": "Workspaces",
-  "connector.slack.workspaceDescription": "People mention @Dani Dex or send it a direct message.",
+  "connector.slack.workspaceDescription": "People mention @dani-dex or send it a direct message.",
   "connector.slack.disconnectWorkspace": "Disconnect",
   "connector.slack.disconnectAllTitle": "Disconnect Slack",
   "connector.slack.disconnectAllSummary":
-    "Every workspace disconnects. People can no longer reach your agents through @Dani Dex.",
+    "Every workspace disconnects. People can no longer reach your agents through @dani-dex.",
   "connector.slack.disconnectAllSummaryOrchestrator":
-    "Every workspace disconnects. The Slack Orchestrator and its conversations are deleted from Dani Dex.",
+    "Every workspace disconnects. The Slack Orchestrator and its conversations are deleted from dani-dex.",
   "connector.slack.missingScopes":
     "Dani Dex does not have these permissions in Slack: {scopes}. Disconnect the workspace, then connect it again.",
   "connector.slack.retryAt": "Slack asked Dani Dex to wait. It tries again at {time}.",
@@ -103,7 +103,7 @@ export const messages = defineMessages("connector", {
   "connector.slack.orchestratorNone": "No agent answers yet",
   "connector.slack.orchestratorNoneDescription": "Add the Slack Orchestrator, or Slack gets no answer.",
   "connector.slack.inviteNote":
-    "Dani Dex joins every public channel by itself, and each new one. For a private channel, invite it: /invite @Dani Dex.",
+    "Dani Dex joins every public channel by itself, and each new one. For a private channel, invite it: /invite @dani-dex.",
   "connector.slack.stepWorkspace": "Workspace",
   "connector.slack.stepAgent": "Agent",
   "connector.slack.connectTitle": "Connect a Slack workspace",
@@ -116,7 +116,7 @@ export const messages = defineMessages("connector", {
   "connector.slack.connectWaiting": "Waiting for Slack. Finish the install in your browser.",
   "connector.slack.agentStepTitle": "Add the Slack Orchestrator",
   "connector.slack.agentStepDescription":
-    "This new agent answers everything that people send to @Dani Dex in {workspace}.",
+    "This new agent answers everything that people send to @dani-dex in {workspace}.",
   "connector.slack.orchestratorName": "Slack Orchestrator",
   "connector.slack.orchestratorRole": "Answers in Slack and asks the team",
   "connector.slack.orchestratorDoesReceive": "Receives every Slack request first",
@@ -124,16 +124,16 @@ export const messages = defineMessages("connector", {
   "connector.slack.orchestratorDoesAnswer": "Posts the answer in the Slack thread",
   "connector.slack.orchestratorModel": "Model",
   "connector.slack.doneTitle": "Dani Dex is in {workspace}",
-  "connector.slack.doneDescription": "Mention @Dani Dex in any public channel, or send it a direct message.",
+  "connector.slack.doneDescription": "Mention @dani-dex in any public channel, or send it a direct message.",
   "connector.slack.done": "Done",
   "connector.slack.disconnectTitle": "Disconnect {workspace}?",
   "connector.slack.disconnectDescription":
     "Dani Dex stops answering in {workspace} and removes its Slack token from this computer.",
   "connector.slack.disconnectDescriptionHost":
     "Dani Dex stops answering in {workspace} and removes its Slack token from {host}.",
-  "connector.slack.disconnectEffect": "People in {workspace} can no longer reach your agents through @Dani Dex.",
-  "connector.slack.removeEffectKept": "The conversations and the Slack Orchestrator stay in Dani Dex.",
-  "connector.slack.removeEffectDeleted": "The Slack Orchestrator and its conversations are deleted from Dani Dex.",
+  "connector.slack.disconnectEffect": "People in {workspace} can no longer reach your agents through @dani-dex.",
+  "connector.slack.removeEffectKept": "The conversations and the Slack Orchestrator stay in dani-dex.",
+  "connector.slack.removeEffectDeleted": "The Slack Orchestrator and its conversations are deleted from dani-dex.",
   "connector.slack.keep": "Keep connected",
   "connector.slack.close": "Close",
   "connector.slack.addWorkspace": "Add workspace",
@@ -148,7 +148,7 @@ export const messages = defineMessages("connector", {
 
   "connector.discord.title": "Discord",
   "connector.discord.description":
-    "People mention @Dani Dex in a channel of a Discord server. The Discord Orchestrator asks the right agent and answers.",
+    "People mention @dani-dex in a channel of a Discord server. The Discord Orchestrator asks the right agent and answers.",
   "connector.discord.statusConnected": "Connected",
   "connector.discord.statusAttention": "Needs attention",
   "connector.discord.summaryConnected": "{workspace} · Discord Orchestrator answers",
@@ -162,13 +162,13 @@ export const messages = defineMessages("connector", {
   "connector.discord.addAgent": "Add agent",
   "connector.discord.actionFailed": "Discord did not accept the change",
   "connector.discord.workspaceTitle": "Discord servers",
-  "connector.discord.workspaceDescription": "Mention @Dani Dex in a channel. Reply to Dani Dex to continue.",
+  "connector.discord.workspaceDescription": "Mention @dani-dex in a channel. Reply to Dani Dex to continue.",
   "connector.discord.disconnectWorkspace": "Disconnect",
   "connector.discord.disconnectAllTitle": "Disconnect Discord",
   "connector.discord.disconnectAllSummary":
-    "Every server disconnects. People can no longer reach your agents through @Dani Dex.",
+    "Every server disconnects. People can no longer reach your agents through @dani-dex.",
   "connector.discord.disconnectAllSummaryOrchestrator":
-    "Every server disconnects. The Discord Orchestrator and its conversations are deleted from Dani Dex.",
+    "Every server disconnects. The Discord Orchestrator and its conversations are deleted from dani-dex.",
   "connector.discord.missingScopes":
     "Dani Dex does not have these permissions in Discord: {scopes}. Disconnect the Discord server, then connect it again.",
   "connector.discord.retryAt": "Discord asked Dani Dex to wait. It tries again at {time}.",
@@ -193,7 +193,7 @@ export const messages = defineMessages("connector", {
   "connector.discord.connectWaiting": "Waiting for Discord. Finish the authorization in your browser.",
   "connector.discord.agentStepTitle": "Add the Discord Orchestrator",
   "connector.discord.agentStepDescription":
-    "This new agent answers everything that people send to @Dani Dex in {workspace}.",
+    "This new agent answers everything that people send to @dani-dex in {workspace}.",
   "connector.discord.orchestratorName": "Discord Orchestrator",
   "connector.discord.orchestratorRole": "Answers in Discord and asks the team",
   "connector.discord.orchestratorDoesReceive": "Receives every Discord request first",
@@ -201,16 +201,16 @@ export const messages = defineMessages("connector", {
   "connector.discord.orchestratorDoesAnswer": "Replies with the answer in the Discord channel",
   "connector.discord.orchestratorModel": "Model",
   "connector.discord.doneTitle": "Dani Dex is in {workspace}",
-  "connector.discord.doneDescription": "Mention @Dani Dex in a channel. Reply to Dani Dex to continue.",
+  "connector.discord.doneDescription": "Mention @dani-dex in a channel. Reply to Dani Dex to continue.",
   "connector.discord.done": "Done",
   "connector.discord.disconnectTitle": "Disconnect {workspace}?",
   "connector.discord.disconnectDescription":
     "Dani Dex stops answering in {workspace} and removes the Discord connection from this computer.",
   "connector.discord.disconnectDescriptionHost":
     "Dani Dex stops answering in {workspace} and removes the Discord connection from {host}.",
-  "connector.discord.disconnectEffect": "People in {workspace} can no longer reach your agents through @Dani Dex.",
-  "connector.discord.removeEffectKept": "The conversations and the Discord Orchestrator stay in Dani Dex.",
-  "connector.discord.removeEffectDeleted": "The Discord Orchestrator and its conversations are deleted from Dani Dex.",
+  "connector.discord.disconnectEffect": "People in {workspace} can no longer reach your agents through @dani-dex.",
+  "connector.discord.removeEffectKept": "The conversations and the Discord Orchestrator stay in dani-dex.",
+  "connector.discord.removeEffectDeleted": "The Discord Orchestrator and its conversations are deleted from dani-dex.",
   "connector.discord.keep": "Keep connected",
   "connector.discord.close": "Close",
   "connector.discord.addWorkspace": "Add Discord server",
@@ -229,7 +229,7 @@ export const messages = defineMessages("connector", {
   "connector.discord.accessRoles": "Members with {roles}",
   "connector.discord.accessChoose": "Choose roles",
   "connector.discord.accessDialogTitle": "Who can use Dani Dex in {workspace}?",
-  "connector.discord.accessDialogDescription": "With no role selected, everyone can mention Dani Dex.",
+  "connector.discord.accessDialogDescription": "With no role selected, everyone can mention dani-dex.",
   "connector.discord.accessLoading": "Loading roles…",
   "connector.discord.accessLoadFailed": "Discord roles did not load",
   "connector.discord.accessNoRoles": "This server has no roles to pick.",
@@ -278,7 +278,7 @@ export const messages = defineMessages("connector", {
   "connector.telegram.disconnectAllSummary":
     "Every chat disconnects. People can no longer reach your agents through the Dani Dex bot.",
   "connector.telegram.disconnectAllSummaryOrchestrator":
-    "Every chat disconnects. The Telegram Orchestrator and its conversations are deleted from Dani Dex.",
+    "Every chat disconnects. The Telegram Orchestrator and its conversations are deleted from dani-dex.",
   "connector.telegram.rowAction": "{action}: {name}",
   "connector.telegram.linkChat": "Link a chat",
   "connector.telegram.addToGroup": "Add to a group",
@@ -313,9 +313,9 @@ export const messages = defineMessages("connector", {
   "connector.telegram.disconnectTitle": "Disconnect {chat}?",
   "connector.telegram.leaveDescription": "The Dani Dex bot leaves {chat}, and Dani Dex stops answering there.",
   "connector.telegram.disconnectEffect": "People in {chat} can no longer reach your agents through the Dani Dex bot.",
-  "connector.telegram.removeEffectKept": "The conversations and the Telegram Orchestrator stay in Dani Dex.",
+  "connector.telegram.removeEffectKept": "The conversations and the Telegram Orchestrator stay in dani-dex.",
   "connector.telegram.removeEffectDeleted":
-    "This is the last chat, so the Telegram Orchestrator and its conversations are deleted from Dani Dex.",
+    "This is the last chat, so the Telegram Orchestrator and its conversations are deleted from dani-dex.",
   "connector.telegram.keep": "Keep connected",
   "connector.telegram.close": "Close",
   "connector.whatsapp.title": "WhatsApp",
@@ -361,14 +361,14 @@ export const messages = defineMessages("connector", {
   "connector.whatsapp.disconnectAllSummary":
     "Every number disconnects. People can no longer reach your agents through WhatsApp.",
   "connector.whatsapp.disconnectAllSummaryOrchestrator":
-    "Every number disconnects. The WhatsApp Orchestrator and its conversations are deleted from Dani Dex.",
+    "Every number disconnects. The WhatsApp Orchestrator and its conversations are deleted from dani-dex.",
   "connector.whatsapp.rowAction": "{action}: {name}",
   "connector.whatsapp.ownNumber": "Personal number",
   "connector.whatsapp.ownNumberDescription":
     "Only your “Message yourself” chat and the people you allow can write. Other people get no reply. When it is off, Dani Dex replies to unknown people with a code.",
   "connector.whatsapp.workingMessage": "“Working on it…” message",
   "connector.whatsapp.workingMessageDescription":
-    "dani-dex posts it while the agent works, then replaces it with the answer. A request that waits for an earlier request gets a waiting message too. On a personal number, only your “Message yourself” chat gets these messages. Turn off to post only the answer.",
+    "Dani Dex posts it while the agent works, then replaces it with the answer. A request that waits for an earlier request gets a waiting message too. Turn off to post only the answer.",
   "connector.whatsapp.statusReactions": "Status reactions",
   "connector.whatsapp.statusReactionsDescription":
     "Dani Dex reacts with 👀 when a message arrives and with ✅ when the answer is ready. Turn off to send no reactions.",
@@ -432,9 +432,9 @@ export const messages = defineMessages("connector", {
   "connector.whatsapp.disconnectDescription":
     "Dani Dex logs out of WhatsApp on {number}. If Dani Dex was off, also remove the device in WhatsApp > Linked devices.",
   "connector.whatsapp.disconnectEffect": "People can no longer reach your agents through {number}.",
-  "connector.whatsapp.removeEffectKept": "The conversations and the WhatsApp Orchestrator stay in Dani Dex.",
+  "connector.whatsapp.removeEffectKept": "The conversations and the WhatsApp Orchestrator stay in dani-dex.",
   "connector.whatsapp.removeEffectDeleted":
-    "This is the last number, so the WhatsApp Orchestrator and its conversations are deleted from Dani Dex.",
+    "This is the last number, so the WhatsApp Orchestrator and its conversations are deleted from dani-dex.",
   "connector.whatsapp.keep": "Keep linked",
   "connector.whatsapp.close": "Close",
   "connector.whatsapp.sendersTitle": "Who can write to {number}",
@@ -443,9 +443,6 @@ export const messages = defineMessages("connector", {
   "connector.whatsapp.sendersLimit": "A number can allow up to {count} contacts and groups.",
   "connector.whatsapp.senderGroup": "Group",
   "connector.whatsapp.removeSender": "Remove",
-  "connector.whatsapp.senderAccess": "Access for {name}",
-  "connector.whatsapp.senderReplies": "Can give work",
-  "connector.whatsapp.senderReadOnly": "Read only",
   "connector.whatsapp.addContact": "Add contact",
   "connector.whatsapp.addGroup": "Add group",
   "connector.whatsapp.contactTitle": "Add a contact",
@@ -529,7 +526,7 @@ export const messages = defineMessages("connector", {
   "connector.bitwarden.setup":
     "Install the Bitwarden CLI and sign in with bw login. Create a folder named Shared with Dani Dex and put only the logins that agents may use in it. Run bw unlock --raw and paste the session key below. Do not paste your master password.",
   "connector.bitwarden.scope":
-    "All agents on this computer can use matching logins in Shared with Dani Dex. Dani Dex uses exact HTTPS origins. It does not use items that require a master password prompt or a custom URI match rule.",
+    "All agents on this computer can use matching logins in Shared with dani-dex. Dani Dex uses exact HTTPS origins. It does not use items that require a master password prompt or a custom URI match rule.",
   "connector.bitwarden.session":
     "The session key stays in memory. Connect again after 8 hours without vault use or after Dani Dex exits. Disconnect stops Dani Dex access; it does not lock other Bitwarden clients.",
   "connector.bitwarden.sessionKey": "Bitwarden session key",
@@ -546,7 +543,7 @@ export const messages = defineMessages("connector", {
   "connector.bitwarden.setupHost":
     "{host} signs in with its own Bitwarden CLI. In your vault, create a folder named Shared with Dani Dex and put only the logins that agents may use in it. In the web vault, open Settings › Security › Keys and view your API key. Enter the server address, client_id, client_secret and your master password below.",
   "connector.bitwarden.scopeHost":
-    "All agents on {host} can use matching logins in Shared with Dani Dex. Dani Dex uses exact HTTPS origins. It does not use items that require a master password prompt or a custom URI match rule.",
+    "All agents on {host} can use matching logins in Shared with dani-dex. Dani Dex uses exact HTTPS origins. It does not use items that require a master password prompt or a custom URI match rule.",
   "connector.bitwarden.sessionHost":
     "{host} keeps the API key and the master password encrypted, so it can unlock again after a restart. This computer does not keep them. Disconnect removes them from {host}. {host} must reach the server address over HTTPS.",
   "connector.bitwarden.serverUrl": "Server address",

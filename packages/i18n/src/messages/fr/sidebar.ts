@@ -30,9 +30,6 @@ export const messages = {
   "sidebar.filter.allFolders": "Tous les dossiers",
   "sidebar.filter.clear": "Effacer les filtres",
   "sidebar.filter.noMatch": "Aucune discussion ne correspond à ces filtres",
-  "sidebar.tabs.label": "Onglets de discussion",
-  "sidebar.tabs.all": "Tous",
-  "sidebar.tabs.edit": "Modifier les onglets",
   "sidebar.order.title": "Trier les discussions",
   "sidebar.order.manual": "Manuel",
   "sidebar.order.recent": "Activité récente",
@@ -147,7 +144,7 @@ export const messages = {
   "sidebar.delete.pending": "Suppression…",
   "sidebar.delete.title": "Supprimer {name} ?",
   "sidebar.delete.agentDescription":
-    "Cette action retire l’agent et sa conversation Dani Dex de l’application. Sa file d’attente, ses souvenirs, ses routines et son espace de travail sont supprimés. L’historique conservé séparément par le fournisseur CLI connecté n’est pas supprimé.",
+    "Cette action retire l’agent et sa conversation dani-dex de l’application. Sa file d’attente, ses souvenirs, ses routines et son espace de travail sont supprimés. L’historique conservé séparément par le fournisseur CLI connecté n’est pas supprimé.",
   "sidebar.delete.channelDescription":
     "Cette action arrête le canal. Son historique reste dans « Canaux supprimés », en aperçu uniquement. Vous pouvez le restaurer depuis cette liste. Les agents membres sont conservés.",
   "sidebar.delete.sectionDescription":
@@ -165,9 +162,6 @@ export const messages = {
   "sidebar.mobileApp.iphone": "iPhone",
   "sidebar.mobileApp.android": "Android",
   "sidebar.mobileApp.dismiss": "Masquer l’annonce de l’app mobile",
-  "sidebar.chromeExtension.title": "Vos agents, dans Chrome",
-  "sidebar.chromeExtension.add": "Ajouter à Chrome",
-  "sidebar.chromeExtension.dismiss": "Fermer l’annonce de l’extension Chrome",
   "sidebar.storage.lowTitle": "Stockage presque plein",
   "sidebar.storage.fullTitle": "Stockage plein",
   "sidebar.storage.body": "{used} sur {total} utilisés sur {server}.",
@@ -194,6 +188,6 @@ export const messages = {
   "sidebar.community.body":
     "Il y a une place pour vous dans le futur de l’IA. Rejoignez la communauté sur Discord et X.",
   "sidebar.community.joinDiscord": "Rejoindre Discord",
-  "sidebar.community.followX": "Suivre Dani Dex sur X",
+  "sidebar.community.followX": "Suivre dani-dex sur X",
   "sidebar.community.dismiss": "Masquer l’invitation à la communauté",
 } as const satisfies PartialTranslation<typeof source>;

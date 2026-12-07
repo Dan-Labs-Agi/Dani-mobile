@@ -25,17 +25,14 @@ export const messages = defineMessages("error.voice", {
   "error.voice.speech.runtimeUnavailable": "Local speech is not available on this platform.",
   "error.voice.speech.modelRequired": "Download the speech model in Settings → Voice.",
   "error.voice.speech.timedOut": "Reading the reply aloud timed out.",
-  "error.voice.speech.failed": "Dani Dex could not read the reply aloud.",
+  "error.voice.speech.failed": "dani-dex could not read the reply aloud.",
   "error.voice.speech.providerFailed": "{provider} did not send the audio. Try again.",
   "error.voice.speech.providerRefused": "{provider} refused to make the audio: {reason}",
   "error.voice.speech.providerUnreachable": "Could not connect to {provider}. Check the connection.",
-  "error.voice.recordingNotKept": "Dani Dex could not keep the voice recording.",
+  "error.voice.recordingNotKept": "dani-dex could not keep the voice recording.",
   "error.voice.live.timedOut": "Codex live voice did not start in time. Try again.",
   "error.voice.live.failed": "Live voice stopped: {reason}",
   "error.voice.live.disconnected": "Live voice disconnected.",
-  "error.voice.live.connectionLost": "Live voice lost its connection. Unmute the microphone to start it again.",
-  "error.voice.live.startFailed":
-    "Live voice could not start. Update Codex and sign in with ChatGPT on the computer that runs the agent, then try again. Reason: {reason}",
   "error.voice.live.hostFailed":
     "Codex on the server could not start live voice. Ask its owner to update Codex on that computer and sign in with ChatGPT, then try again.",
   "error.voice.live.signIn": "Sign in to Codex with your ChatGPT account to use live voice.",
@@ -49,13 +46,6 @@ export const messages = defineMessages("error.voice", {
   "error.voice.server.routeOff": "The voice server is not set up for this. Check Settings → Voice.",
   "error.voice.server.keyRefused": "{host} refused the API key.",
   "error.voice.server.invalidAnswer": "{host} did not send an OpenAI-compatible answer.",
-  "error.voice.server.invalidAudio": "{host} sent audio that Dani Dex cannot play. Use a server that sends WAV.",
+  "error.voice.server.invalidAudio": "{host} sent audio that dani-dex cannot play. Use a server that sends WAV.",
   "error.voice.server.tooLarge": "The answer from {host} is too large.",
-  "error.voice.server.modelUnsupported":
-    "{host} cannot transcribe with {model}. In Settings → Voice, choose a different dictation model for the voice server.",
-  "error.voice.host.preparing": "The server is downloading its speech recognition model. Try again in a few minutes.",
-  "error.voice.host.notSetUp":
-    "Speech recognition is not set up on this server. Ask its owner to set it up in Settings → Voice.",
-  "error.voice.host.invalidRecording": "The recording is not valid. Record again.",
-  "error.voice.host.tooLong": "The recording is too long. Speak for 2 minutes or less.",
 });

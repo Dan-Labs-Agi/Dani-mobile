@@ -42,14 +42,13 @@ export const messages = {
   "agentSettings.folders.inShared": "{folder} está na pasta compartilhada, então {agent} já pode alterá-la",
   "agentSettings.folders.inFolder": "{folder} está em {parent}, que já foi adicionada",
   "agentSettings.folders.protected":
-    "Não é possível adicionar {folder}: ela contém dados do Dani Dex ou arquivos de outros agentes",
+    "Não é possível adicionar {folder}: ela contém dados do dani-dex ou arquivos de outros agentes",
   "agentSettings.folders.missing": "{folder} não é uma pasta neste computador",
   "agentSettings.folders.limit": {
     one: "Você pode adicionar no máximo {count} pasta",
     other: "Você pode adicionar no máximo {count} pastas",
   },
   "agentSettings.folders.browse.places": "Ir para",
-  "agentSettings.folders.browse.path": "Caminho da pasta",
   "agentSettings.folders.browse.home": "Pasta pessoal",
   "agentSettings.folders.browse.parent": "Subir para {folder}",
   "agentSettings.folders.browse.failed": "Não foi possível abrir esta pasta.",
@@ -96,7 +95,6 @@ export const messages = {
   "agentSettings.backupModels.limited": "Limite de uso atingido · ignorado",
   "agentSettings.backupModels.unavailable": "Indisponível agora · ignorado",
   "agentSettings.backupModels.withAccount": "{model} · {account}",
-  "agentSettings.backupModels.withProvider": "{model} · {provider}",
   "agentSettings.backupModels.note":
     "Quando um limite de uso para {name} depois de começar a trabalhar, {name} continua o mesmo trabalho no primeiro modelo disponível da ordem. Volta para {model} quando o limite termina, ou 10 minutos após um erro do provedor.",
   "agentSettings.groups.brain": "Cérebro",
@@ -126,7 +124,17 @@ export const messages = {
   "agentSettings.avatar.replaceImage": "Substituir imagem",
   "agentSettings.avatar.uploadImage": "Enviar imagem",
   "agentSettings.avatar.imageHint": "PNG, JPEG, GIF ou WebP · recorte quadrado",
+  "agentSettings.avatar.resetToId": "Redefinir com base no ID",
   "agentSettings.avatar.shape": "Forma",
+  "agentSettings.avatar.shuffle": "Rosto aleatório",
+  "agentSettings.avatar.style": "Estilo do avatar",
+  "agentSettings.avatar.stylePlush": "Pelúcia",
+  "agentSettings.avatar.styleFlat": "Plano",
+  "agentSettings.avatar.shapes": "Formas do avatar",
+  "agentSettings.avatar.shapeOption": "Forma {number}",
+  "agentSettings.avatar.eyes": "Olhos",
+  "agentSettings.avatar.eyesLabel": "Olhos do avatar",
+  "agentSettings.avatar.eyesOption": "Olhos {number}",
   "agentSettings.avatar.color": "Cor",
   "agentSettings.avatar.colorLabel": "Cor do avatar",
   "agentSettings.avatar.autoColor": "Cor automática do avatar",
@@ -145,7 +153,7 @@ export const messages = {
   "agentSettings.runtime.fullAccessNote":
     "O agente tem acesso completo ao computador a partir do seu espaço de trabalho e da pasta compartilhada.",
   "agentSettings.runtime.askNote":
-    "Ele pergunta antes de usar uma ferramenta do Dani Dex ou publicar um site, e quando o provedor pede aprovação.",
+    "Ele pergunta antes de usar uma ferramenta do dani-dex ou publicar um site, e quando o provedor pede aprovação.",
   "agentSettings.runtime.fullNote": "Ele age sem perguntar, exceto pelas perguntas que faz a você.",
   "agentSettings.access.workspace": "Espaço de trabalho",
   "agentSettings.access.ask": "Perguntar antes",
@@ -179,13 +187,9 @@ export const messages = {
   "agentSettings.deleteHistory.button": "Excluir",
   "agentSettings.deleteHistory.confirmTitle": "Excluir o histórico do chat com {name}?",
   "agentSettings.deleteHistory.confirmDescription":
-    "Todas as mensagens e arquivos deste chat são excluídos do Dani Dex e o agente os esquece. Não é possível desfazer. Threads paralelas, instruções, modelo, ferramentas, memórias, espaço de trabalho e navegador não mudam.",
+    "Todas as mensagens e arquivos deste chat são excluídos do dani-dex e o agente os esquece. Não é possível desfazer. Threads paralelas, instruções, modelo, ferramentas, memórias, espaço de trabalho e navegador não mudam.",
   "agentSettings.deleteHistory.confirm": "Excluir histórico",
   "agentSettings.deleteHistory.failed": "Não foi possível excluir o histórico.",
-  "agentSettings.deleteAgent.title": "Excluir agente",
-  "agentSettings.deleteAgent.description":
-    "O agente, o chat, as memórias, as rotinas e o espaço de trabalho dele saem do dani-dex.",
-  "agentSettings.deleteAgent.button": "Excluir",
   "agentSettings.fullAccess.title": "Dar acesso completo a este agente?",
   "agentSettings.fullAccess.askTitle": "Deixar este agente trabalhar fora do espaço de trabalho?",
   "agentSettings.fullAccess.description":
@@ -213,7 +217,7 @@ export const messages = {
   "agentSettings.runtime.workspaceEnforcedClaude":
     "A edição de um arquivo fora desses locais pede sua aprovação. Um comando não pode gravar fora desses locais.",
   "agentSettings.runtime.workspaceUnlimited":
-    "O Uso do computador e o navegador do Dani Dex não são limitados; você pode desativar o Uso do computador abaixo.",
+    "O Uso do computador e o navegador do dani-dex não são limitados; você pode desativar o Uso do computador abaixo.",
   "agentSettings.computerUse.title": "Uso do computador",
   "agentSettings.computerUse.description": "Permitir que este agente controle aplicativos neste computador",
   "agentSettings.automation.title": "Scripts locais",
@@ -224,7 +228,7 @@ export const messages = {
     "Permite que o agente inicie um novo chat quando o chat dele ficar longo. Ele salva notas antes.",
   "agentSettings.quickAcknowledgement.title": "Mostrar o plano antes de tarefas longas",
   "agentSettings.quickAcknowledgement.description": "Antes de uma tarefa longa, o agente mostra o plano.",
-  "agentSettings.builtinMemory.title": "Memória do Dani Dex",
+  "agentSettings.builtinMemory.title": "Memória do dani-dex",
   "agentSettings.builtinMemory.description":
     "O agente salva e lê as próprias memórias. Desative para usar só um app de memória, como o Mem0. As memórias salvas continuam.",
   "agentSettings.browserProfile.label": "Perfil do navegador",

@@ -16,10 +16,10 @@ export const messages = {
   "error.workflow.newerSteps":
     "Este fluxo de trabalho tem etapas de uma versão mais recente do dani-dex. Atualize o dani-dex para alterá-lo.",
   "error.workflow.nodeUnsupported":
-    "Esta versão do Dani Dex ainda não pode executar etapas de imagem, arquivo e mensagem.",
-  "error.workflow.interrupted": "O Dani Dex parou enquanto esta etapa era executada. Execute-a novamente.",
+    "Esta versão do dani-dex ainda não pode executar etapas de imagem, arquivo e mensagem.",
+  "error.workflow.interrupted": "O dani-dex parou enquanto esta etapa era executada. Execute-a novamente.",
   "error.workflow.agentMissing": "Escolha um agente para esta etapa.",
-  "error.workflow.handoffFailed": "O Dani Dex não conseguiu enviar esta etapa ao agente.",
+  "error.workflow.handoffFailed": "O dani-dex não conseguiu enviar esta etapa ao agente.",
   "error.workflow.agentStepEnded": "A mensagem ao agente foi removida antes da resposta.",
   "error.workflow.agentStepStopped": "O agente parou antes de responder a esta etapa. Execute a etapa novamente.",
   "error.workflow.conditionUnclear": "O modelo não respondeu sim ou não.",
@@ -47,24 +47,11 @@ export const messages = {
   "error.workflow.providerBusy": "O provedor está ocupado. Aguarde alguns minutos e execute a etapa novamente.",
   "error.workflow.providerOffline":
     "O dani-dex não conseguiu acessar o provedor. Verifique a conexão com a internet e execute a etapa novamente.",
-  "error.workflow.providerBilling":
-    "A conta não tem crédito, ou o plano dela não inclui este modelo. Verifique o plano ou escolha outro modelo.",
-  "error.workflow.modelRefused": "O provedor não permite este modelo para esta conta. Escolha outro modelo.",
-  "error.workflow.modelRefusedReason":
-    'Escolha outro modelo. O provedor não permite este modelo para esta conta: "{reason}"',
-  "error.workflow.contentBlocked":
-    "O provedor bloqueou a entrada. Altere a entrada ou o prompt e execute a etapa novamente.",
-  "error.workflow.inputTooLong": "A entrada é longa demais para este modelo. Encurte-a ou escolha outro modelo.",
-  "error.workflow.requestRefused": "O provedor não aceitou esta etapa. Escolha outro modelo.",
-  "error.workflow.requestRefusedReason": 'Escolha outro modelo. O provedor não aceitou esta etapa: "{reason}"',
-  "error.workflow.providerRefused": 'Escolha outro modelo ou execute a etapa novamente. O provedor disse: "{reason}"',
   "error.workflow.modelBusy": "Outra solicitação ao modelo está em andamento. Execute a etapa novamente em breve.",
   "error.workflow.mediaFailed": "O modelo não conseguiu criar a imagem ou o vídeo. Execute a etapa novamente.",
   "error.workflow.mediaNotMade": "O modelo não criou a imagem ou o vídeo. Ele respondeu: {answer}",
   "error.workflow.pictureMissing": "A imagem não está mais no servidor. Envie-a novamente.",
   "error.workflow.pictureType": "Use uma imagem PNG, JPEG ou WebP.",
-  "error.workflow.assetType":
-    "Use uma imagem PNG, JPEG ou WebP, um vídeo MP4 ou MOV, ou um arquivo de áudio MP3, M4A, WAV, AAC, OGG ou FLAC.",
   "error.workflow.mediaInputMissing":
     "Uma imagem de uma etapa anterior não está disponível. Execute essa etapa novamente.",
   "error.workflow.mediaEmptyRequest":
@@ -81,7 +68,7 @@ export const messages = {
   "error.workflow.outputPlaceMissing": "Escolha um local de mensagens para esta saída.",
   "error.workflow.outputChannelMissing": "Escolha um canal para esta saída.",
   "error.workflow.outputChannelFailed":
-    "O Dani Dex não conseguiu publicar o resultado no canal. Execute a etapa novamente.",
+    "O dani-dex não conseguiu publicar o resultado no canal. Execute a etapa novamente.",
   "error.workflow.discordNoMessage":
     "Esta saída age na mensagem do Discord que iniciou a execução. Inicie a execução a partir de uma menção no Discord ou escolha Publicar no canal.",
   "error.workflow.slackNoMessage":
@@ -91,7 +78,7 @@ export const messages = {
   "error.workflow.outputConnectionOff":
     "A conexão de mensagens desta saída está desativada ou foi removida. Escolha um local novamente.",
   "error.workflow.outputNotRunning": "A conexão de mensagens não está em execução agora. Tente de novo quando estiver.",
-  "error.workflow.outputRefused": "O local recusou a publicação. Verifique se o Dani Dex pode publicar lá.",
+  "error.workflow.outputRefused": "O local recusou a publicação. Verifique se o dani-dex pode publicar lá.",
   "error.workflow.outputUncertain":
     "A publicação parou no caminho. Uma parte pode já estar no local. Verifique antes de tentar de novo.",
   "error.workflow.tooLarge":
@@ -112,12 +99,12 @@ export const messages = {
   "error.workflow.githubChoseNothing": "O modelo não escolheu nenhum rótulo ou pessoa deste repositório.",
   "error.workflow.githubNotConnected": "Conecte o GitHub no computador que executa este fluxo de trabalho.",
   "error.workflow.githubNoAccess":
-    "O GitHub App do Dani Dex não consegue ver este repositório ou item. Abra o GitHub e dê acesso ao app.",
+    "O GitHub App do dani-dex não consegue ver este repositório ou item. Abra o GitHub e dê acesso ao app.",
   "error.workflow.githubNoWrite":
-    "O GitHub App do Dani Dex não pode alterar este repositório. Abra o GitHub e dê acesso ao app.",
+    "O GitHub App do dani-dex não pode alterar este repositório. Abra o GitHub e dê acesso ao app.",
   "error.workflow.githubLocked": "Esta conversa está bloqueada no GitHub.",
   "error.workflow.githubRefused": "O GitHub recusou a alteração: {detail}",
-  "error.workflow.githubUnreachable": "O Dani Dex não conseguiu acessar o GitHub. Execute a etapa novamente.",
+  "error.workflow.githubUnreachable": "O dani-dex não conseguiu acessar o GitHub. Execute a etapa novamente.",
   "error.workflow.githubUncertain":
     "A alteração parou no caminho. Ela pode já estar no GitHub. Verifique lá antes de executar a etapa novamente.",
   "error.workflow.githubNoEvent": "O GitHub não tem issue nem pull request para este gatilho iniciar.",
@@ -130,7 +117,7 @@ export const messages = {
     "O Sunra usa imagens de entrada apenas com uma conta pessoal. Selecione sua conta pessoal no Sunra ou remova as conexões de imagem.",
   "error.workflow.sunraFailed": "O Sunra não conseguiu criar o arquivo: {reason}",
   "error.workflow.sunraTimeout":
-    "O Sunra não terminou o arquivo a tempo. Veja o projeto Dani Dex em sunra.ai antes de executar a etapa novamente.",
+    "O Sunra não terminou o arquivo a tempo. Veja o projeto dani-dex em sunra.ai antes de executar a etapa novamente.",
   "error.workflow.higgsfieldSignIn": "Entre no Higgsfield em Apps para usar os modelos do Higgsfield.",
   "error.workflow.higgsfieldNoCredits":
     "Sua conta do Higgsfield não tem créditos suficientes. Adicione créditos em higgsfield.ai/pricing e execute a etapa novamente.",

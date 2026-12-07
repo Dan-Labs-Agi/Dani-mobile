@@ -53,7 +53,7 @@ export const messages = {
   "agentSettings.folders.inShared": "Folder {folder} jest w folderze współdzielonym, więc {agent} już może go zmieniać",
   "agentSettings.folders.inFolder": "Folder {folder} jest w folderze {parent}, który jest już dodany",
   "agentSettings.folders.protected":
-    "Nie możesz dodać folderu {folder}: zawiera dane Dani Dex lub pliki innych agentów",
+    "Nie możesz dodać folderu {folder}: zawiera dane dani-dex lub pliki innych agentów",
   "agentSettings.folders.missing": "{folder} nie jest folderem na tym komputerze",
   "agentSettings.folders.limit": {
     one: "Możesz dodać maksymalnie {count} folder",
@@ -62,7 +62,6 @@ export const messages = {
     other: "Możesz dodać maksymalnie {count} folderu",
   },
   "agentSettings.folders.browse.places": "Przejdź do",
-  "agentSettings.folders.browse.path": "Ścieżka folderu",
   "agentSettings.folders.browse.home": "Folder domowy",
   "agentSettings.folders.browse.parent": "W górę: {folder}",
   "agentSettings.folders.browse.failed": "Nie można otworzyć tego folderu.",
@@ -118,7 +117,6 @@ export const messages = {
   "agentSettings.backupModels.limited": "Osiągnięto limit użycia · pominięto",
   "agentSettings.backupModels.unavailable": "Chwilowo niedostępny · pominięto",
   "agentSettings.backupModels.withAccount": "{model} · {account}",
-  "agentSettings.backupModels.withProvider": "{model} · {provider}",
   "agentSettings.backupModels.note":
     "Gdy limit użycia zatrzyma agenta {name} po rozpoczęciu pracy, {name} kontynuuje tę samą pracę na pierwszym dostępnym modelu z kolejności. Wraca do modelu {model}, gdy limit się skończy, lub 10 minut po błędzie dostawcy.",
   "agentSettings.groups.brain": "Mózg",
@@ -148,7 +146,17 @@ export const messages = {
   "agentSettings.avatar.replaceImage": "Zastąp obraz",
   "agentSettings.avatar.uploadImage": "Prześlij obraz",
   "agentSettings.avatar.imageHint": "PNG, JPEG, GIF lub WebP · kwadratowe kadrowanie",
+  "agentSettings.avatar.resetToId": "Przywróć twarz z ID",
   "agentSettings.avatar.shape": "Kształt",
+  "agentSettings.avatar.shuffle": "Losowa twarz",
+  "agentSettings.avatar.style": "Styl awatara",
+  "agentSettings.avatar.stylePlush": "Pluszowy",
+  "agentSettings.avatar.styleFlat": "Płaski",
+  "agentSettings.avatar.shapes": "Kształty awatara",
+  "agentSettings.avatar.shapeOption": "Kształt {number}",
+  "agentSettings.avatar.eyes": "Oczy",
+  "agentSettings.avatar.eyesLabel": "Oczy awatara",
+  "agentSettings.avatar.eyesOption": "Oczy {number}",
   "agentSettings.avatar.color": "Kolor",
   "agentSettings.avatar.colorLabel": "Kolor awatara",
   "agentSettings.avatar.autoColor": "Automatyczny kolor awatara",
@@ -167,7 +175,7 @@ export const messages = {
   "agentSettings.runtime.fullAccessNote":
     "Agent działa z pełnym dostępem do komputera ze swojego obszaru roboczego i folderu współdzielonego.",
   "agentSettings.runtime.askNote":
-    "Pyta cię, zanim użyje narzędzia Dani Dex lub opublikuje witrynę, oraz gdy jego dostawca prosi o zgodę.",
+    "Pyta cię, zanim użyje narzędzia dani-dex lub opublikuje witrynę, oraz gdy jego dostawca prosi o zgodę.",
   "agentSettings.runtime.fullNote": "Działa bez pytania, z wyjątkiem pytań, które ci zadaje.",
   "agentSettings.access.workspace": "Tylko obszar roboczy",
   "agentSettings.access.ask": "Najpierw pytaj",
@@ -200,12 +208,9 @@ export const messages = {
   "agentSettings.deleteHistory.button": "Usuń",
   "agentSettings.deleteHistory.confirmTitle": "Usunąć historię czatu z {name}?",
   "agentSettings.deleteHistory.confirmDescription":
-    "Wszystkie wiadomości i pliki tego czatu znikną z Dani Dex, a agent o nich zapomni. Nie można tego cofnąć. Wątki poboczne, instrukcje, model, narzędzia, wspomnienia, przestrzeń robocza i przeglądarka się nie zmienią.",
+    "Wszystkie wiadomości i pliki tego czatu znikną z dani-dex, a agent o nich zapomni. Nie można tego cofnąć. Wątki poboczne, instrukcje, model, narzędzia, wspomnienia, przestrzeń robocza i przeglądarka się nie zmienią.",
   "agentSettings.deleteHistory.confirm": "Usuń historię",
   "agentSettings.deleteHistory.failed": "Nie udało się usunąć historii.",
-  "agentSettings.deleteAgent.title": "Usuń agenta",
-  "agentSettings.deleteAgent.description": "Agent, jego czat, wspomnienia, rutyny i obszar roboczy znikają z dani-dex.",
-  "agentSettings.deleteAgent.button": "Usuń",
   "agentSettings.fullAccess.title": "Dać temu agentowi pełny dostęp?",
   "agentSettings.fullAccess.askTitle": "Pozwolić temu agentowi pracować poza obszarem roboczym?",
   "agentSettings.fullAccess.description":
@@ -253,7 +258,7 @@ export const messages = {
   "agentSettings.runtime.workspaceEnforcedClaude":
     "Edycja pliku poza tymi folderami najpierw zapyta cię o zgodę. Polecenie nie może zapisać poza nimi.",
   "agentSettings.runtime.workspaceUnlimited":
-    "Sterowanie komputerem i przeglądarka Dani Dex nie są ograniczone; Sterowanie komputerem możesz wyłączyć poniżej.",
+    "Sterowanie komputerem i przeglądarka dani-dex nie są ograniczone; Sterowanie komputerem możesz wyłączyć poniżej.",
   "agentSettings.computerUse.title": "Sterowanie komputerem",
   "agentSettings.computerUse.description": "Pozwól temu agentowi sterować aplikacjami na tym komputerze",
   "agentSettings.automation.title": "Lokalne skrypty",
@@ -264,7 +269,7 @@ export const messages = {
     "Agent może rozpocząć nowy czat, gdy jego czat staje się długi. Najpierw zapisuje notatki.",
   "agentSettings.quickAcknowledgement.title": "Pokaż plan przed długimi zadaniami",
   "agentSettings.quickAcknowledgement.description": "Przed długim zadaniem agent pokazuje swój plan.",
-  "agentSettings.builtinMemory.title": "Pamięć Dani Dex",
+  "agentSettings.builtinMemory.title": "Pamięć dani-dex",
   "agentSettings.builtinMemory.description":
     "Agent zapisuje i czyta własne wspomnienia. Wyłącz, aby używać tylko aplikacji pamięci, takiej jak Mem0. Zapisane wspomnienia zostają.",
   "agentSettings.browserProfile.label": "Profil przeglądarki",

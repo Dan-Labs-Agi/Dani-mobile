@@ -43,14 +43,13 @@ export const messages = {
   "agentSettings.folders.inShared": "{folder} est dans le dossier partagé, donc {agent} peut déjà le modifier",
   "agentSettings.folders.inFolder": "{folder} est dans {parent}, qui est déjà ajouté",
   "agentSettings.folders.protected":
-    "Vous ne pouvez pas ajouter {folder}, car il contient des données Dani Dex ou les fichiers d’autres agents",
+    "Vous ne pouvez pas ajouter {folder}, car il contient des données dani-dex ou les fichiers d’autres agents",
   "agentSettings.folders.missing": "{folder} n’est pas un dossier de cet ordinateur",
   "agentSettings.folders.limit": {
     one: "Vous pouvez ajouter {count} dossier au maximum",
     other: "Vous pouvez ajouter {count} dossiers au maximum",
   },
   "agentSettings.folders.browse.places": "Aller à",
-  "agentSettings.folders.browse.path": "Chemin du dossier",
   "agentSettings.folders.browse.home": "Dossier personnel",
   "agentSettings.folders.browse.parent": "Remonter à {folder}",
   "agentSettings.folders.browse.failed": "Impossible d’ouvrir ce dossier.",
@@ -97,7 +96,6 @@ export const messages = {
   "agentSettings.backupModels.limited": "Limite d’utilisation atteinte · ignoré",
   "agentSettings.backupModels.unavailable": "Indisponible pour le moment · ignoré",
   "agentSettings.backupModels.withAccount": "{model} · {account}",
-  "agentSettings.backupModels.withProvider": "{model} · {provider}",
   "agentSettings.backupModels.note":
     "Si une limite d’utilisation arrête {name} après le début du travail, {name} poursuit le même travail avec le premier modèle disponible dans l’ordre. Il revient à {model} quand la limite prend fin, ou 10 minutes après une erreur du fournisseur.",
   "agentSettings.groups.brain": "Cerveau",
@@ -129,7 +127,17 @@ export const messages = {
   "agentSettings.avatar.replaceImage": "Remplacer l’image",
   "agentSettings.avatar.uploadImage": "Importer une image",
   "agentSettings.avatar.imageHint": "PNG, JPEG, GIF ou WebP · recadrage carré",
+  "agentSettings.avatar.resetToId": "Réinitialiser selon l’ID",
   "agentSettings.avatar.shape": "Forme",
+  "agentSettings.avatar.shuffle": "Visage au hasard",
+  "agentSettings.avatar.style": "Style d’avatar",
+  "agentSettings.avatar.stylePlush": "Peluche",
+  "agentSettings.avatar.styleFlat": "Plat",
+  "agentSettings.avatar.shapes": "Formes de l’avatar",
+  "agentSettings.avatar.shapeOption": "Forme {number}",
+  "agentSettings.avatar.eyes": "Yeux",
+  "agentSettings.avatar.eyesLabel": "Yeux de l’avatar",
+  "agentSettings.avatar.eyesOption": "Yeux {number}",
   "agentSettings.avatar.color": "Couleur",
   "agentSettings.avatar.colorLabel": "Couleur de l’avatar",
   "agentSettings.avatar.autoColor": "Couleur d’avatar automatique",
@@ -150,7 +158,7 @@ export const messages = {
   "agentSettings.runtime.fullAccessNote":
     "L’agent s’exécute avec un accès complet à l’ordinateur depuis son espace de travail et le dossier partagé.",
   "agentSettings.runtime.askNote":
-    "Il vous demande avant d’utiliser un outil Dani Dex ou de publier un site, et quand son fournisseur demande une approbation.",
+    "Il vous demande avant d’utiliser un outil dani-dex ou de publier un site, et quand son fournisseur demande une approbation.",
   "agentSettings.runtime.fullNote": "Il agit sans demander, sauf pour les questions qu’il vous pose.",
 
   "agentSettings.access.workspace": "Espace de travail seul",
@@ -186,13 +194,9 @@ export const messages = {
   "agentSettings.deleteHistory.button": "Supprimer",
   "agentSettings.deleteHistory.confirmTitle": "Supprimer l’historique de la discussion avec {name} ?",
   "agentSettings.deleteHistory.confirmDescription":
-    "Tous les messages et fichiers de cette discussion sont supprimés d’Dani Dex et l’agent les oublie. Cette action est irréversible. Les fils secondaires, les instructions, le modèle, les outils, les mémoires, l’espace de travail et le navigateur ne changent pas.",
+    "Tous les messages et fichiers de cette discussion sont supprimés d’dani-dex et l’agent les oublie. Cette action est irréversible. Les fils secondaires, les instructions, le modèle, les outils, les mémoires, l’espace de travail et le navigateur ne changent pas.",
   "agentSettings.deleteHistory.confirm": "Supprimer l’historique",
   "agentSettings.deleteHistory.failed": "Impossible de supprimer l’historique.",
-  "agentSettings.deleteAgent.title": "Supprimer l’agent",
-  "agentSettings.deleteAgent.description":
-    "L’agent, sa discussion, ses souvenirs, ses routines et son espace de travail sont retirés d’dani-dex.",
-  "agentSettings.deleteAgent.button": "Supprimer",
 
   "agentSettings.fullAccess.title": "Donner un accès complet à cet agent ?",
   "agentSettings.fullAccess.askTitle": "Laisser cet agent travailler hors de son espace de travail ?",
@@ -221,7 +225,7 @@ export const messages = {
   "agentSettings.runtime.workspaceEnforcedClaude":
     "Une modification de fichier à l’extérieur vous demande d’abord. Une commande ne peut pas écrire à l’extérieur.",
   "agentSettings.runtime.workspaceUnlimited":
-    "Computer Use et le navigateur Dani Dex ne sont pas limités ; vous pouvez désactiver Computer Use ci-dessous.",
+    "Computer Use et le navigateur dani-dex ne sont pas limités ; vous pouvez désactiver Computer Use ci-dessous.",
   "agentSettings.computerUse.title": "Computer Use",
   "agentSettings.computerUse.description": "Autoriser cet agent à contrôler les apps de cet ordinateur",
   "agentSettings.automation.title": "Scripts locaux",
@@ -232,7 +236,7 @@ export const messages = {
     "L’agent peut démarrer une nouvelle discussion quand la sienne devient longue. Il enregistre d’abord des notes.",
   "agentSettings.quickAcknowledgement.title": "Montrer le plan avant les longues tâches",
   "agentSettings.quickAcknowledgement.description": "Avant une longue tâche, l’agent montre son plan.",
-  "agentSettings.builtinMemory.title": "Mémoire Dani Dex",
+  "agentSettings.builtinMemory.title": "Mémoire dani-dex",
   "agentSettings.builtinMemory.description":
     "L’agent enregistre et lit ses propres souvenirs. Désactivez-la pour utiliser seulement une app de mémoire, comme Mem0. Les souvenirs enregistrés restent.",
   "agentSettings.browserProfile.label": "Profil de navigateur",

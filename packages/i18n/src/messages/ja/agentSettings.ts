@@ -43,11 +43,10 @@ export const messages = {
   "agentSettings.folders.inShared": "{folder} は共有フォルダー内にあるため、{agent} はすでに変更できます",
   "agentSettings.folders.inFolder": "{folder} は追加済みの {parent} 内にあります",
   "agentSettings.folders.protected":
-    "{folder} は追加できません。Dani Dex のデータか他のエージェントのファイルが含まれています",
+    "{folder} は追加できません。dani-dex のデータか他のエージェントのファイルが含まれています",
   "agentSettings.folders.missing": "{folder} はこのコンピューター上のフォルダーではありません",
   "agentSettings.folders.limit": { other: "追加できるフォルダーは最大 {count} 個です" },
   "agentSettings.folders.browse.places": "移動",
-  "agentSettings.folders.browse.path": "フォルダのパス",
   "agentSettings.folders.browse.home": "ホームフォルダ",
   "agentSettings.folders.browse.parent": "上へ: {folder}",
   "agentSettings.folders.browse.failed": "このフォルダを開けませんでした。",
@@ -91,7 +90,6 @@ export const messages = {
   "agentSettings.backupModels.limited": "使用量の上限に達しました · スキップ",
   "agentSettings.backupModels.unavailable": "現在使用できません · スキップ",
   "agentSettings.backupModels.withAccount": "{model} · {account}",
-  "agentSettings.backupModels.withProvider": "{model} · {provider}",
   "agentSettings.backupModels.note":
     "作業の開始後に利用上限で {name} が止まると、{name} は順序の中で最初に使えるモデルで同じ作業を続けます。上限が解除されると、またはプロバイダーのエラーから 10 分後に {model} に戻ります。",
   "agentSettings.groups.brain": "頭脳",
@@ -123,7 +121,17 @@ export const messages = {
   "agentSettings.avatar.replaceImage": "画像を置き換える",
   "agentSettings.avatar.uploadImage": "画像をアップロード",
   "agentSettings.avatar.imageHint": "PNG、JPEG、GIF、WebP · 正方形に切り抜き",
+  "agentSettings.avatar.resetToId": "ID に戻す",
   "agentSettings.avatar.shape": "形",
+  "agentSettings.avatar.shuffle": "ランダムな顔",
+  "agentSettings.avatar.style": "アバターのスタイル",
+  "agentSettings.avatar.stylePlush": "ぬいぐるみ",
+  "agentSettings.avatar.styleFlat": "フラット",
+  "agentSettings.avatar.shapes": "アバターの形",
+  "agentSettings.avatar.shapeOption": "形 {number}",
+  "agentSettings.avatar.eyes": "目",
+  "agentSettings.avatar.eyesLabel": "アバターの目",
+  "agentSettings.avatar.eyesOption": "目 {number}",
   "agentSettings.avatar.color": "色",
   "agentSettings.avatar.colorLabel": "アバターの色",
   "agentSettings.avatar.autoColor": "アバターの色を自動で設定",
@@ -143,7 +151,7 @@ export const messages = {
   "agentSettings.runtime.fullAccessNote":
     "エージェントは、ワークスペースと共有フォルダーからコンピューターへのフルアクセスで実行されます。",
   "agentSettings.runtime.askNote":
-    "Dani Dex のツールを使う前、サイトを公開する前、およびプロバイダーが承認を求めたときに確認します。",
+    "dani-dex のツールを使う前、サイトを公開する前、およびプロバイダーが承認を求めたときに確認します。",
   "agentSettings.runtime.fullNote": "あなたへの質問を除き、確認せずに操作します。",
 
   "agentSettings.access.workspace": "ワークスペースのみ",
@@ -183,10 +191,6 @@ export const messages = {
     "このチャットのすべてのメッセージとファイルをdani-dexから削除し、エージェントも忘れます。元に戻せません。サイドスレッド、指示、モデル、ツール、メモリー、ワークスペース、ブラウザーは変わりません。",
   "agentSettings.deleteHistory.confirm": "履歴を削除",
   "agentSettings.deleteHistory.failed": "履歴を削除できませんでした。",
-  "agentSettings.deleteAgent.title": "エージェントを削除",
-  "agentSettings.deleteAgent.description":
-    "エージェントとそのチャット、メモリー、ルーティン、ワークスペースが dani-dex から削除されます。",
-  "agentSettings.deleteAgent.button": "削除",
 
   "agentSettings.fullAccess.title": "このエージェントにフルアクセスを許可しますか？",
   "agentSettings.fullAccess.askTitle": "このエージェントにワークスペースの外での作業を許可しますか？",
@@ -215,7 +219,7 @@ export const messages = {
   "agentSettings.runtime.workspaceEnforcedClaude":
     "外部のファイル編集は、先に確認します。コマンドは外部に書き込めません。",
   "agentSettings.runtime.workspaceUnlimited":
-    "Computer Use と Dani Dex ブラウザーは制限されません。Computer Use は下でオフにできます。",
+    "Computer Use と dani-dex ブラウザーは制限されません。Computer Use は下でオフにできます。",
   "agentSettings.computerUse.title": "Computer Use",
   "agentSettings.computerUse.description": "このエージェントにこのコンピューターのアプリの操作を許可します",
   "agentSettings.automation.title": "ローカルスクリプト",
@@ -226,7 +230,7 @@ export const messages = {
     "チャットが長くなったときに、エージェントが新しいチャットを開始できます。開始前にメモを保存します。",
   "agentSettings.quickAcknowledgement.title": "長いタスクの前に計画を表示",
   "agentSettings.quickAcknowledgement.description": "長いタスクの前に、エージェントが計画を表示します。",
-  "agentSettings.builtinMemory.title": "Dani Dex のメモリー",
+  "agentSettings.builtinMemory.title": "dani-dex のメモリー",
   "agentSettings.builtinMemory.description":
     "エージェントが自分のメモリーを保存して読み込みます。Mem0 などのメモリーアプリだけを使うにはオフにします。保存済みのメモリーは残ります。",
   "agentSettings.browserProfile.label": "ブラウザープロファイル",

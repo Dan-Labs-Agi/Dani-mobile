@@ -15,7 +15,7 @@ export const messages = {
   "error.workflow.nodeUnsupported": "لا يستطيع هذا الإصدار من dani-dex تشغيل خطوات الصور والملفات والرسائل بعد.",
   "error.workflow.interrupted": "توقف dani-dex أثناء تشغيل هذه الخطوة. شغّلها مرة أخرى.",
   "error.workflow.agentMissing": "اختر وكيلًا لهذه الخطوة.",
-  "error.workflow.handoffFailed": "تعذّر على Dani Dex إرسال هذه الخطوة إلى وكيلها.",
+  "error.workflow.handoffFailed": "تعذّر على dani-dex إرسال هذه الخطوة إلى وكيلها.",
   "error.workflow.agentStepEnded": "أُزيلت رسالة الوكيل لهذه الخطوة قبل أن يجيب.",
   "error.workflow.agentStepStopped": "توقّف الوكيل قبل أن يجيب عن هذه الخطوة. شغّل الخطوة مرة أخرى.",
   "error.workflow.conditionUnclear": "لم يجب النموذج بـ «نعم» أو «لا».",
@@ -40,22 +40,11 @@ export const messages = {
   "error.workflow.providerBusy": "المزوّد مشغول. انتظر بضع دقائق، ثم شغّل الخطوة مرة أخرى.",
   "error.workflow.providerOffline":
     "تعذّر على dani-dex الوصول إلى المزوّد. تحقّق من الاتصال بالإنترنت، ثم شغّل الخطوة مرة أخرى.",
-  "error.workflow.providerBilling":
-    "لا يوجد رصيد في الحساب، أو أن خطته لا تشمل هذا النموذج. تحقّق من الخطة، أو اختر نموذجًا آخر.",
-  "error.workflow.modelRefused": "لا يسمح المزوّد بهذا النموذج لهذا الحساب. اختر نموذجًا آخر.",
-  "error.workflow.modelRefusedReason": 'اختر نموذجًا آخر. لا يسمح المزوّد بهذا النموذج لهذا الحساب: "{reason}"',
-  "error.workflow.contentBlocked": "حظر المزوّد المُدخل. غيّر المُدخل أو الطلب، ثم شغّل الخطوة مرة أخرى.",
-  "error.workflow.inputTooLong": "المُدخل طويل جدًا على هذا النموذج. اجعله أقصر، أو اختر نموذجًا آخر.",
-  "error.workflow.requestRefused": "لم يقبل المزوّد هذه الخطوة. اختر نموذجًا آخر.",
-  "error.workflow.requestRefusedReason": 'اختر نموذجًا آخر. لم يقبل المزوّد هذه الخطوة: "{reason}"',
-  "error.workflow.providerRefused": 'اختر نموذجًا آخر، أو شغّل الخطوة مرة أخرى. قال المزوّد: "{reason}"',
   "error.workflow.modelBusy": "يجري تنفيذ طلب نموذج آخر. شغّل الخطوة مرة أخرى بعد قليل.",
   "error.workflow.mediaFailed": "تعذّر على النموذج إنشاء الصورة أو الفيديو. شغّل الخطوة مرة أخرى.",
   "error.workflow.mediaNotMade": "لم يُنشئ النموذج الصورة أو الفيديو. قال: {answer}",
   "error.workflow.pictureMissing": "الصورة لم تعد على الخادم. أرسلها مرة أخرى.",
   "error.workflow.pictureType": "استخدم صورة بتنسيق PNG أو JPEG أو WebP.",
-  "error.workflow.assetType":
-    "استخدم صورة PNG أو JPEG أو WebP، أو فيديو MP4 أو MOV، أو ملف صوت MP3 أو M4A أو WAV أو AAC أو OGG أو FLAC.",
   "error.workflow.mediaInputMissing": "صورة من خطوة سابقة غير متاحة. شغّل تلك الخطوة مرة أخرى.",
   "error.workflow.mediaEmptyRequest": "اكتب وصفًا، أو شغّل الخطوات التي قبل هذه الخطوة حتى يصل نص أو صورة.",
   "error.workflow.mediaInputNotImage": "تقبل هذه الخطوة الصور فقط، لا مقاطع الفيديو. أزل الاتصال من الفيديو.",
@@ -67,7 +56,7 @@ export const messages = {
   "error.workflow.noDecision": "لا تنتظر هذه الخطوة قرارًا.",
   "error.workflow.outputPlaceMissing": "اختر مكان مراسلة لهذا المُخرَج.",
   "error.workflow.outputChannelMissing": "اختر قناة لهذا المُخرَج.",
-  "error.workflow.outputChannelFailed": "لم يتمكن Dani Dex من نشر النتيجة في القناة. شغّل الخطوة مرة أخرى.",
+  "error.workflow.outputChannelFailed": "لم يتمكن dani-dex من نشر النتيجة في القناة. شغّل الخطوة مرة أخرى.",
   "error.workflow.discordNoMessage":
     "يعمل هذا المُخرَج على رسالة Discord التي بدأت التشغيل. ابدأ التشغيل من إشارة في Discord، أو اختر «النشر في القناة».",
   "error.workflow.slackNoMessage":
@@ -76,7 +65,7 @@ export const messages = {
     "يعمل هذا المُخرَج على رسالة Telegram التي بدأت التشغيل. ابدأ التشغيل من إشارة في Telegram، أو اختر «نشر في الدردشة».",
   "error.workflow.outputConnectionOff": "اتصال المراسلة لهذا المُخرَج متوقف أو محذوف. اختر مكانًا مرة أخرى.",
   "error.workflow.outputNotRunning": "اتصال المراسلة لا يعمل الآن. أعد المحاولة عندما يعمل.",
-  "error.workflow.outputRefused": "رفض المكان المنشور. تأكد من أن Dani Dex يستطيع النشر هناك.",
+  "error.workflow.outputRefused": "رفض المكان المنشور. تأكد من أن dani-dex يستطيع النشر هناك.",
   "error.workflow.outputUncertain":
     "توقف المنشور في الطريق. قد يكون جزء منه في المكان. تحقق هناك قبل أن تعيد المحاولة.",
   "error.workflow.tooLarge": "سير العمل هذا أكبر من أن يُحفَظ. أزل بعض الرسومات أو النصوص الطويلة، ثم أعد المحاولة.",
@@ -93,11 +82,11 @@ export const messages = {
   "error.workflow.githubChoseNothing": "لم يختر النموذج أي تسمية أو شخص من هذا المستودع.",
   "error.workflow.githubNotConnected": "اربط GitHub على الحاسوب الذي يشغّل سير العمل هذا.",
   "error.workflow.githubNoAccess":
-    "لا يستطيع تطبيق Dani Dex على GitHub رؤية هذا المستودع أو العنصر. افتح GitHub وامنحه الوصول.",
-  "error.workflow.githubNoWrite": "لا يستطيع تطبيق Dani Dex على GitHub تغيير هذا المستودع. افتح GitHub وامنحه الوصول.",
+    "لا يستطيع تطبيق dani-dex على GitHub رؤية هذا المستودع أو العنصر. افتح GitHub وامنحه الوصول.",
+  "error.workflow.githubNoWrite": "لا يستطيع تطبيق dani-dex على GitHub تغيير هذا المستودع. افتح GitHub وامنحه الوصول.",
   "error.workflow.githubLocked": "هذه المحادثة مقفلة على GitHub.",
   "error.workflow.githubRefused": "رفض GitHub التغيير: {detail}",
-  "error.workflow.githubUnreachable": "تعذّر على Dani Dex الوصول إلى GitHub. شغّل الخطوة مرة أخرى.",
+  "error.workflow.githubUnreachable": "تعذّر على dani-dex الوصول إلى GitHub. شغّل الخطوة مرة أخرى.",
   "error.workflow.githubUncertain":
     "توقف التغيير في الطريق. قد يكون على GitHub. تحقق هناك قبل أن تشغّل الخطوة مرة أخرى.",
   "error.workflow.githubNoEvent": "لا توجد على GitHub مشكلة أو طلب سحب يبدأ عليه هذا المشغّل.",
@@ -110,7 +99,7 @@ export const messages = {
     "يستخدم Sunra صور الإدخال مع الحساب الشخصي فقط. اختر حسابك الشخصي في Sunra أو أزل اتصالات الصور.",
   "error.workflow.sunraFailed": "تعذّر على Sunra إنشاء الملف: {reason}",
   "error.workflow.sunraTimeout":
-    "لم يُنهِ Sunra الملف في الوقت المحدد. راجع مشروع Dani Dex على sunra.ai قبل تشغيل الخطوة مرة أخرى.",
+    "لم يُنهِ Sunra الملف في الوقت المحدد. راجع مشروع dani-dex على sunra.ai قبل تشغيل الخطوة مرة أخرى.",
   "error.workflow.higgsfieldSignIn": "سجّل الدخول إلى Higgsfield في «التطبيقات» لاستخدام نماذج Higgsfield.",
   "error.workflow.higgsfieldNoCredits":
     "لا يحتوي حسابك في Higgsfield على أرصدة كافية. أضف أرصدة من higgsfield.ai/pricing، ثم شغّل الخطوة مرة أخرى.",

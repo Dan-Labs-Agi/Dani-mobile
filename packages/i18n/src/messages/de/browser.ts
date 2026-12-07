@@ -40,7 +40,6 @@ export const messages = {
   "browser.tab.closeUnnamed": "Browser-Tab schließen",
   "browser.newTab": "Neuer Browser-Tab",
   "browser.backToChat": "Zurück zum Chat",
-  "browser.fullView.open": "In Vollansicht öffnen",
   "browser.goBack": "Zurück",
   "browser.goForward": "Vorwärts",
   "browser.reload": "Seite neu laden",
@@ -57,10 +56,10 @@ export const messages = {
   "browser.pip.reattach": "Browser wieder an die rechte Seitenleiste andocken",
   "browser.pip.reattachTitle": "Browser wieder andocken",
   "browser.pip.close": "Browser-Popup schließen",
-  "browser.pip.reattachFailed": "Dani Dex konnte den Browser nicht wieder andocken.",
-  "browser.pip.closeFailed": "Dani Dex konnte das Browser-Popup nicht schließen.",
+  "browser.pip.reattachFailed": "dani-dex konnte den Browser nicht wieder andocken.",
+  "browser.pip.closeFailed": "dani-dex konnte das Browser-Popup nicht schließen.",
   "browser.window.open": "Browser in neuem Fenster öffnen",
-  "browser.window.openFailed": "Dani Dex konnte das Browserfenster nicht öffnen.",
+  "browser.window.openFailed": "dani-dex konnte das Browserfenster nicht öffnen.",
   "browser.popupBlocked.title": "Popup blockiert",
   "browser.popupBlocked.dismiss": "Popup-Meldung schließen",
   "browser.liveView.label": "Live-Ansicht der Seite auf dem Server",
@@ -73,10 +72,6 @@ export const messages = {
   "browser.liveView.copyFailed": "Der Text konnte nicht kopiert werden. Klicke auf die Seite und versuche es erneut.",
   "browser.liveView.pageCopied":
     "Die Seite hat Text kopiert. Wähle „Kopieren“, um ihn in deine Zwischenablage zu legen.",
-  "browser.liveView.dialog.site": "{site} meldet",
-  "browser.liveView.dialog.page": "Diese Seite meldet",
-  "browser.liveView.dialog.waiting": "Die Seite wartet auf deine Antwort.",
-  "browser.liveView.dialog.ok": "OK",
   "browser.previews.label": "Browser-Vorschauen",
   "browser.previews.resize": "Größe des rechten Bereichs ändern",
   "browser.previews.empty": "Keine Browser-Tabs",
@@ -104,17 +99,17 @@ export const messages = {
     "Die Anfrage konnte nicht abgeschlossen werden. Prüfe die Verbindung und versuche es erneut.",
   "browser.secret.ended": "Diese Anmeldeanfrage ist beendet. Bitte den Agenten, es noch einmal zu versuchen.",
   "browser.secret.vaultSkip.agentScript":
-    "Dani Dex hat deine gespeicherten Zugangsdaten nicht verwendet, weil der Agent ein Skript auf dieser Seite ausgeführt hat. Bitte den Agenten, die Seite neu zu laden und es noch einmal zu versuchen.",
+    "dani-dex hat deine gespeicherten Zugangsdaten nicht verwendet, weil der Agent ein Skript auf dieser Seite ausgeführt hat. Bitte den Agenten, die Seite neu zu laden und es noch einmal zu versuchen.",
   "browser.secret.vaultSkip.fieldKind":
-    "Dani Dex hat deine gespeicherten Zugangsdaten nicht verwendet, weil der Agent das falsche Feld auf der Seite gewählt hat.",
+    "dani-dex hat deine gespeicherten Zugangsdaten nicht verwendet, weil der Agent das falsche Feld auf der Seite gewählt hat.",
   "browser.secret.vaultSkip.loginChoice":
-    "Dani Dex hat keine gespeicherten Zugangsdaten verwendet, weil der Agent keine der für diese Website gespeicherten Zugangsdaten gewählt hat. Sag dem Agenten, welches Konto er verwenden soll.",
+    "dani-dex hat keine gespeicherten Zugangsdaten verwendet, weil der Agent keine der für diese Website gespeicherten Zugangsdaten gewählt hat. Sag dem Agenten, welches Konto er verwenden soll.",
   "browser.secret.vaultSkip.noPassword":
-    "Dani Dex hat deine gespeicherten Zugangsdaten nicht verwendet, weil sie kein Passwort für diese Website enthalten.",
+    "dani-dex hat deine gespeicherten Zugangsdaten nicht verwendet, weil sie kein Passwort für diese Website enthalten.",
   "browser.secret.vaultSkip.noAuthenticatorKey":
-    "Dani Dex hat deine gespeicherten Zugangsdaten nicht verwendet, weil sie keinen Authenticator-Schlüssel enthalten.",
+    "dani-dex hat deine gespeicherten Zugangsdaten nicht verwendet, weil sie keinen Authenticator-Schlüssel enthalten.",
   "browser.secret.vaultSkip.vaultUnreadable":
-    "Dani Dex hat keine gespeicherten Zugangsdaten verwendet, weil dein Passwort-Manager nicht gelesen werden konnte.",
+    "dani-dex hat keine gespeicherten Zugangsdaten verwendet, weil dein Passwort-Manager nicht gelesen werden konnte.",
   "browser.error.openAddress": "Die Adresse konnte in diesem Tab nicht geöffnet werden.",
   "browser.error.channelNoBrowserMember": "Kein Mitglied kann in diesem Kanal einen neuen Tab öffnen.",
   "browser.error.closeTab": "Der Browser-Tab konnte nicht geschlossen werden.",
@@ -175,28 +170,22 @@ export const messages = {
   "browser.signIn.local": "Auf diesem Computer anmelden",
   "browser.signIn.title": "Bei {site} anmelden",
   "browser.signIn.description":
-    "Manche Websites lehnen eine Anmeldung von einem Server ab. Melde dich auf diesem Computer an, und Dani Dex sendet die Anmeldung für {site} an {server}. Alle Agenten und Mitglieder auf {server} können sie dann im Browser verwenden.",
+    "Manche Websites lehnen eine Anmeldung von einem Server ab. Melde dich auf diesem Computer an, und dani-dex sendet die Anmeldung für {site} an {server}. Alle Agenten und Mitglieder auf {server} können sie dann im Browser verwenden.",
   "browser.signIn.windowOpen":
-    "Melde dich in dem geöffneten Fenster an. Dani Dex sendet die Anmeldung, wenn sie fertig ist. Wenn das Fenster offen bleibt, wähle Fertig.",
+    "Melde dich in dem geöffneten Fenster an. dani-dex sendet die Anmeldung, wenn sie fertig ist. Wenn das Fenster offen bleibt, wähle Fertig.",
   "browser.signIn.windowClosed":
     "Das Anmeldefenster ist geschlossen. Wähle Fertig, um die Anmeldung zu senden, oder öffne das Fenster erneut.",
   "browser.signIn.reopen": "Anmeldefenster öffnen",
   "browser.signIn.sending": "Wird an {server} gesendet…",
   "browser.signIn.sent": "Bei {site} auf {server} angemeldet",
   "browser.signIn.notFound":
-    "Dani Dex hat keine Anmeldung für {site} gefunden. Melde dich im Fenster an und wähle dann Fertig.",
+    "dani-dex hat keine Anmeldung für {site} gefunden. Melde dich im Fenster an und wähle dann Fertig.",
   "browser.signIn.stillSignedOut":
     "{server} zeigt für {site} noch eine Anmeldeseite. Schließe die Anmeldung im Fenster ab.",
   "browser.signIn.failed": "dani-dex konnte die Anmeldung nicht senden.",
-  "browser.httpSignIn.title": "Bei {site} anmelden",
-  "browser.httpSignIn.description": "Diese Website fragt nach ihrem eigenen Benutzernamen und Passwort.",
-  "browser.httpSignIn.refused": "Die Website hat diesen Benutzernamen oder dieses Passwort nicht angenommen.",
-  "browser.httpSignIn.username": "Benutzername",
-  "browser.httpSignIn.password": "Passwort",
-  "browser.httpSignIn.submit": "Anmelden",
   "browser.profiles.title": "Browser-Profile",
   "browser.profiles.subtitle":
-    "Jedes Profil behält eigene Anmeldungen, Cookies und Website-Daten auf dem Computer, auf dem Dani Dex läuft.",
+    "Jedes Profil behält eigene Anmeldungen, Cookies und Website-Daten auf dem Computer, auf dem dani-dex läuft.",
   "browser.profiles.label": "Browser-Profile",
   "browser.profiles.newName": "Profilname",
   "browser.profiles.create": "Hinzufügen",
@@ -215,8 +204,8 @@ export const messages = {
   "browser.profiles.deleteDescription":
     "Dies löscht die Anmeldungen, Cookies und Website-Daten des Profils. Seine offenen Tabs werden geschlossen.",
   "browser.profiles.deleteAgents": "Diese Agenten wechseln zum gemeinsamen Profil: {agents}.",
-  "browser.profiles.failed": "Dani Dex konnte die Browser-Profile nicht ändern.",
-  "browser.profiles.loadFailed": "Dani Dex konnte die Browser-Profile nicht laden.",
+  "browser.profiles.failed": "dani-dex konnte die Browser-Profile nicht ändern.",
+  "browser.profiles.loadFailed": "dani-dex konnte die Browser-Profile nicht laden.",
   "browser.profiles.tabLabel": "Profil: {name}",
   "browser.profiles.tabLabelProxy": "Profil: {name} · Proxy: {proxy}",
   "browser.profiles.agentTabLabel": "Eigenes Profil des Agenten",
@@ -231,7 +220,7 @@ export const messages = {
   "browser.proxies.addTitle": "Proxy hinzufügen",
   "browser.proxies.editTitle": "{name} bearbeiten",
   "browser.proxies.dialogDescription":
-    "Verwende socks5, http oder https. Benutzername und Passwort sind bei jedem Typ optional. Das Passwort bleibt verschlüsselt auf dem Computer, auf dem Dani Dex läuft.",
+    "Verwende socks5, http oder https. Benutzername und Passwort sind bei jedem Typ optional. Das Passwort bleibt verschlüsselt auf dem Computer, auf dem dani-dex läuft.",
   "browser.proxies.address": "Adresse",
   "browser.proxies.addressPlaceholder": "socks5://user:password@host:1080",
   "browser.proxies.deleteUsed": {
@@ -241,7 +230,7 @@ export const messages = {
   "browser.proxies.deleteUnused": "Kein Profil nutzt diesen Proxy.",
   "browser.proxies.failing": "{name} antwortet nicht",
   "browser.proxies.signInRefused": "{name} hat die Anmeldung abgelehnt",
-  "browser.proxies.unsupported": "Dieser Server kann keine Proxys verwenden. Aktualisiere Dani Dex auf dem Server.",
+  "browser.proxies.unsupported": "Dieser Server kann keine Proxys verwenden. Aktualisiere dani-dex auf dem Server.",
   "browser.proxies.yourComputer": "Dein Computer",
   "browser.proxies.memberComputer": "Computer von {name}",
   "browser.proxies.unknownComputer": "Computer eines Mitglieds",
@@ -252,7 +241,7 @@ export const messages = {
   "browser.proxies.offlineBadge": "{name} ist offline",
   "browser.proxies.shareTitle": "Verbindung dieses Computers teilen?",
   "browser.proxies.shareDescription":
-    "Die Profile, die deinen Computer verwenden, öffnen öffentliche Websites über die Internetverbindung dieses Computers. Das funktioniert nur, solange Dani Dex hier geöffnet ist. Der Server kann keine Adressen in deinem lokalen Netzwerk öffnen.",
+    "Die Profile, die deinen Computer verwenden, öffnen öffentliche Websites über die Internetverbindung dieses Computers. Das funktioniert nur, solange dani-dex hier geöffnet ist. Der Server kann keine Adressen in deinem lokalen Netzwerk öffnen.",
   "browser.proxies.share": "Teilen",
   "browser.proxies.stopSharing": "Teilen beenden",
   "browser.proxies.closesTabs": {
@@ -261,11 +250,4 @@ export const messages = {
   },
   "browser.proxies.changeTitle": "Proxy von {name} ändern?",
   "browser.proxies.change": "Proxy ändern",
-  "browser.location.title": "{site} möchte deinen Standort wissen",
-  "browser.location.description": "Erlaube das nur für Websites, denen du vertraust.",
-  "browser.location.block": "Blockieren",
-  "browser.location.allow": "Erlauben",
-  "browser.location.allowAlways": "Immer erlauben",
-  "browser.location.unavailable": "Der Standort dieses Geräts ist nicht verfügbar.",
-  "browser.location.answerFailed": "Die Standortanfrage konnte nicht beantwortet werden.",
 } as const satisfies PartialTranslation<typeof source>;

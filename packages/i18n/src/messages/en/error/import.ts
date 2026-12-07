@@ -2,8 +2,8 @@ import { defineMessages } from "../../../message";
 
 export const messages = defineMessages("error.import", {
   "error.import.manifestNotJson": "{manifest} is not valid JSON.",
-  "error.import.notAgentExport": "{manifest} is not an Dani Dex agent export.",
-  "error.import.newerExportSkill": "This export was made by a newer export skill. Update Dani Dex and try again.",
+  "error.import.notAgentExport": "{manifest} is not an dani-dex agent export.",
+  "error.import.newerExportSkill": "This export was made by a newer export skill. Update dani-dex and try again.",
   "error.import.noAgents": "The export contains no agents.",
   "error.import.tooManyAgents": "The export contains more than {limit} agents.",
   "error.import.tooManyChannels": "The export contains more than {limit} channels.",
@@ -46,7 +46,7 @@ export const messages = defineMessages("error.import", {
   "error.import.uploadDiskSpace":
     "The export needs {size} GB of free disk space on the server, and {free} GB is free. Free up space on the server, then choose the export again.",
   "error.import.remoteZipTooLargeOldHost":
-    "This server accepts an export of up to 100 MB. Update Dani Dex on the server to import a larger export.",
+    "This server accepts an export of up to 100 MB. Update dani-dex on the server to import a larger export.",
   "error.import.skillKept":
     '{name}: the server already has the skill "{skill}", so the agent uses that skill. Ask an admin to update it.',
   "error.import.skillRenamed":
@@ -61,11 +61,11 @@ export const messages = defineMessages("error.import", {
   "error.import.hermesSkillCodeAdded":
     "It has code that it did not have when the profiles were read. Read them again to allow it.",
   "error.import.hermesLinkNotSaved":
-    "{name}: Dani Dex could not save which agent came from this profile, so the next import adds it as a new agent.",
+    "{name}: dani-dex could not save which agent came from this profile, so the next import adds it as a new agent.",
   "error.import.transferRemoteTooLarge":
     "A transfer file for a joined server must be under 100 MB. Turn off workspace files, or export fewer agents.",
-  "error.import.transferNotFile": "This file is not an Dani Dex transfer file.",
-  "error.import.transferNewer": "A newer version of Dani Dex made this file. Update Dani Dex and try again.",
+  "error.import.transferNotFile": "This file is not an dani-dex transfer file.",
+  "error.import.transferNewer": "A newer version of dani-dex made this file. Update dani-dex and try again.",
   "error.import.transferEmpty": "The file contains no agents and no settings.",
   "error.import.transferTooLarge":
     "A transfer file must be under 2 GB and 50,000 files. Turn off workspace files, or export fewer agents.",
@@ -99,8 +99,6 @@ export const messages = defineMessages("error.import", {
   "error.import.transferAgentEnv": "{name}: enter the values of {names} again in Settings.",
   "error.import.transferMcpValues":
     "{name}: the MCP server is added turned off. Check its command, enter its values and full address again, and turn it on in Marketplace, Apps.",
-  "error.import.transferMcpSignIn":
-    "{name}: the app is added turned off. Connect it again and turn it on in Marketplace, Apps.",
   "error.import.transferValuesCleared":
     "{name}: values that can hold a secret were removed from its arguments or address. Enter them again in Settings.",
   "error.import.transferSharedKept":

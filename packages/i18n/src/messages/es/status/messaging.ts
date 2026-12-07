@@ -5,13 +5,13 @@ export const messages = {
   "status.messaging.working": "Trabajando en ello…",
   "status.messaging.queued": "En espera hasta que termine una solicitud anterior. La respuesta llegará aquí.",
   "status.messaging.busy": "Hay demasiadas solicitudes en espera. Inténtalo más tarde.",
-  "status.messaging.failed": "Dani Dex no pudo completar esta solicitud. El host de Dani Dex tiene los detalles.",
-  "status.messaging.noAnswer": "Dani Dex terminó sin una respuesta escrita.",
-  "status.messaging.noAgent": "Aún no puede responder ningún agente aquí. Añade el Orquestador de Slack en Dani Dex.",
+  "status.messaging.failed": "dani-dex no pudo completar esta solicitud. El host de dani-dex tiene los detalles.",
+  "status.messaging.noAnswer": "dani-dex terminó sin una respuesta escrita.",
+  "status.messaging.noAgent": "Aún no puede responder ningún agente aquí. Añade el Orquestador de Slack en dani-dex.",
   "status.messaging.delegated": "Un compañero está trabajando en ello. La respuesta llegará aquí.",
   "status.messaging.stopped": "Detenido.",
   "status.messaging.stop": "Detener",
-  "status.messaging.approvalTitle": "Dani Dex pide aprobación para continuar.",
+  "status.messaging.approvalTitle": "dani-dex pide aprobación para continuar.",
   "status.messaging.approvalTitleTeammate": "El compañero {agent} pide aprobación para continuar.",
   "status.messaging.approvalCommand": "Ejecutar un comando",
   "status.messaging.approvalFileChange": "Cambiar archivos",
@@ -20,22 +20,22 @@ export const messages = {
   "status.messaging.deny": "Rechazar",
   "status.messaging.approvedBy": "Aprobado por {user}.",
   "status.messaging.deniedBy": "Rechazado por {user}.",
-  "status.messaging.answeredOnHost": "Respondido en el host de Dani Dex.",
+  "status.messaging.answeredOnHost": "Respondido en el host de dani-dex.",
   "status.messaging.requestInactive": "Esta solicitud ya no está activa.",
-  "status.messaging.onlyRequester": "Solo {user} puede hacerlo. El host de Dani Dex también puede responder.",
-  "status.messaging.hostOnly": "Solo el host de Dani Dex puede responder a esta solicitud.",
+  "status.messaging.onlyRequester": "Solo {user} puede hacerlo. El host de dani-dex también puede responder.",
+  "status.messaging.hostOnly": "Solo el host de dani-dex puede responder a esta solicitud.",
   "status.messaging.filesSkipped": "Algunos archivos no se enviaron: {names}.",
   "status.messaging.orchestratorName": "Orquestador de Slack",
   "status.messaging.orchestratorTitle": "Responde en Slack y consulta al equipo",
   "status.messaging.discordNoAgent":
-    "Aún no puede responder ningún agente aquí. Añade el Orquestador de Discord en Dani Dex.",
+    "Aún no puede responder ningún agente aquí. Añade el Orquestador de Discord en dani-dex.",
   "status.messaging.discordOrchestratorName": "Orquestador de Discord",
   "status.messaging.discordOrchestratorTitle": "Responde en Discord y consulta al equipo",
   "status.messaging.integrationsSection": "Integraciones",
-  "status.messaging.signInReceived": "Dani Dex recibió la instalación de Slack. Puedes cerrar esta pestaña.",
-  "status.messaging.signInUnknown": "Dani Dex no inició esta instalación de Slack. Iníciala de nuevo en Dani Dex.",
+  "status.messaging.signInReceived": "dani-dex recibió la instalación de Slack. Puedes cerrar esta pestaña.",
+  "status.messaging.signInUnknown": "dani-dex no inició esta instalación de Slack. Iníciala de nuevo en dani-dex.",
   "status.messaging.telegramNoAgent":
-    "Aún no hay ningún agente que pueda responder aquí. En Dani Dex, abre Marketplace > Apps > Telegram y haz clic en Añadir agente.",
+    "Aún no hay ningún agente que pueda responder aquí. En dani-dex, abre Marketplace > Apps > Telegram y haz clic en Añadir agente.",
   "status.messaging.telegramLinked":
     "dani-dex está conectado a este chat. Menciona a {bot} o responde a un mensaje de dani-dex para consultar a los agentes.",
   "status.messaging.telegramNotLinked":
@@ -43,7 +43,7 @@ export const messages = {
   "status.messaging.telegramOrchestratorName": "Orquestador de Telegram",
   "status.messaging.telegramOrchestratorTitle": "Responde en Telegram y consulta al equipo",
   "status.messaging.whatsappNoAgent":
-    "Aún no hay ningún agente que pueda responder aquí. Añade el Orquestador de WhatsApp en Dani Dex.",
+    "Aún no hay ningún agente que pueda responder aquí. Añade el Orquestador de WhatsApp en dani-dex.",
   "status.messaging.whatsappApprovalMenu": "Responde 1 para aprobar o 2 para rechazar.",
   "status.messaging.whatsappStopMenu": "Responde «stop» para detener.",
   "status.messaging.whatsappPairingCode":
@@ -51,16 +51,13 @@ export const messages = {
   "status.messaging.whatsappPairingApproved": "Ya puedes enviar solicitudes a este número.",
   "status.messaging.whatsappOwnChat": "Envíate un mensaje",
   "status.messaging.whatsappWelcomeOwn":
-    "👋 *Dani Dex está conectado*\n\nEscribe aquí para preguntar a tus agentes. El WhatsApp Orchestrator responde o pasa el trabajo al agente adecuado.\n\nEnvía *stop* para detener una solicitud.",
+    "👋 *dani-dex está conectado*\n\nEscribe aquí para preguntar a tus agentes. El WhatsApp Orchestrator responde o pasa el trabajo al agente adecuado.\n\nEnvía *stop* para detener una solicitud.",
   "status.messaging.whatsappWelcomeDedicated":
-    "👋 *Dani Dex está conectado*\n\nLas personas que permitas en Dani Dex ya pueden escribir a este número. Una persona nueva recibe un código: apruébalo en Dani Dex, en Solicitudes.\n\nEnvía *stop* para detener una solicitud.",
+    "👋 *dani-dex está conectado*\n\nLas personas que permitas en dani-dex ya pueden escribir a este número. Una persona nueva recibe un código: apruébalo en dani-dex, en Solicitudes.\n\nEnvía *stop* para detener una solicitud.",
   "status.messaging.whatsappOtherOpenBot":
-    "Otro Dani Dex está vinculado a este número de WhatsApp, así que puedes recibir dos respuestas. Para solucionarlo, abre Dispositivos vinculados en WhatsApp en tu teléfono y cierra la sesión del Dani Dex que no usas.",
+    "Otro dani-dex está vinculado a este número de WhatsApp, así que puedes recibir dos respuestas. Para solucionarlo, abre Dispositivos vinculados en WhatsApp en tu teléfono y cierra la sesión del dani-dex que no usas.",
   "status.messaging.whatsappPaused":
     "dani-dex dejó de responder aquí durante 10 minutos: llegaron demasiados mensajes en poco tiempo. Si otro dani-dex está vinculado a este número, abre Dispositivos vinculados en WhatsApp en tu teléfono y cierra la sesión del dani-dex que no usas.",
-  "status.messaging.whatsappNotDelivered": "WhatsApp no aceptó esta respuesta, así que la persona no la recibió.",
-  "status.messaging.whatsappPartlyDelivered":
-    "WhatsApp no aceptó toda esta respuesta, así que la persona solo recibió una parte.",
   "status.messaging.whatsappOrchestratorName": "Orquestador de WhatsApp",
   "status.messaging.whatsappOrchestratorTitle": "Responde en WhatsApp y consulta al equipo",
 } as const satisfies PartialTranslation<typeof source>;

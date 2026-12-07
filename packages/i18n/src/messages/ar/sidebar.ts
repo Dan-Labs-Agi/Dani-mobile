@@ -41,9 +41,6 @@ export const messages = {
   "sidebar.filter.allFolders": "كل المجلدات",
   "sidebar.filter.clear": "مسح عوامل التصفية",
   "sidebar.filter.noMatch": "لا توجد دردشات تطابق عوامل التصفية هذه",
-  "sidebar.tabs.label": "علامات تبويب الدردشة",
-  "sidebar.tabs.all": "الكل",
-  "sidebar.tabs.edit": "تعديل علامات التبويب",
   "sidebar.order.title": "ترتيب الدردشات",
   "sidebar.order.manual": "يدوي",
   "sidebar.order.recent": "النشاط الأخير",
@@ -253,7 +250,7 @@ export const messages = {
   "sidebar.delete.pending": "جارٍ الحذف…",
   "sidebar.delete.title": "حذف {name}؟",
   "sidebar.delete.agentDescription":
-    "يزيل هذا الوكيل ومحادثته في Dani Dex من التطبيق. تُحذف قائمة انتظاره وذكرياته ومهامه الدورية ومساحة العمل الخاصة به. لا يُحذف السجل الذي يخزّنه مزوّد CLI المتصل بشكل منفصل.",
+    "يزيل هذا الوكيل ومحادثته في dani-dex من التطبيق. تُحذف قائمة انتظاره وذكرياته ومهامه الدورية ومساحة العمل الخاصة به. لا يُحذف السجل الذي يخزّنه مزوّد CLI المتصل بشكل منفصل.",
   "sidebar.delete.channelDescription":
     "يوقف هذا القناة. يبقى سجلها في «القنوات المحذوفة» للمعاينة فقط. يمكنك استعادتها من هناك. يُحتفَظ بالوكلاء الأعضاء.",
   "sidebar.delete.sectionDescription":
@@ -271,9 +268,6 @@ export const messages = {
   "sidebar.mobileApp.iphone": "iPhone",
   "sidebar.mobileApp.android": "Android",
   "sidebar.mobileApp.dismiss": "إغلاق إعلان تطبيق الهاتف المحمول",
-  "sidebar.chromeExtension.title": "وكلاؤك في Chrome",
-  "sidebar.chromeExtension.add": "إضافة إلى Chrome",
-  "sidebar.chromeExtension.dismiss": "إغلاق إعلان إضافة Chrome",
   "sidebar.storage.lowTitle": "التخزين ممتلئ تقريبًا",
   "sidebar.storage.fullTitle": "التخزين ممتلئ",
   "sidebar.storage.body": "تم استخدام {used} من {total} على {server}.",
@@ -298,6 +292,6 @@ export const messages = {
   "sidebar.community.title": "انضم إلينا.",
   "sidebar.community.body": "هناك مكان لك في مستقبل الذكاء الاصطناعي. انضم إلى المجتمع على Discord وX.",
   "sidebar.community.joinDiscord": "الانضمام إلى Discord",
-  "sidebar.community.followX": "متابعة Dani Dex على X",
+  "sidebar.community.followX": "متابعة dani-dex على X",
   "sidebar.community.dismiss": "إغلاق دعوة المجتمع",
 } as const satisfies PartialTranslation<typeof source>;

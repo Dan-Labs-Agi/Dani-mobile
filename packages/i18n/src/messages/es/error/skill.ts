@@ -44,8 +44,7 @@ export const messages = {
   "error.skill.publishUntracked":
     "{name} se instaló antes del seguimiento de versiones exactas. Actualízala o repárala antes de publicar.",
   "error.skill.tooManySkills": "Un agente puede tener hasta {limit} habilidades.",
-  "error.skill.ownSkillExists":
-    "Este agente ya tiene su propia habilidad llamada {slug}. Pide al agente que cambie el nombre de esa habilidad o la elimine y vuelve a añadir esta habilidad.",
+  "error.skill.unmanagedExists": "Ya existe una habilidad no gestionada en {path}.",
   "error.skill.managedSlug":
     "dani-dex da a cada agente su propia habilidad {slug}. Ponle otro nombre a esta habilidad.",
   "error.skill.templateMarkdownTooLarge": "{name}: SKILL.md supera los 64 KB. Acórtalo antes de publicar.",
@@ -65,13 +64,13 @@ export const messages = {
   "error.skill.pathSymlink": "Las rutas de habilidades no pueden contener enlaces simbólicos.",
   "error.skill.folderNotRead": "{provider} no lee {folder}. Copia esta carpeta a {target}.",
   "error.skill.githubLinkInvalid": "Pega un enlace a un repositorio o carpeta de GitHub.",
-  "error.skill.githubNotFound": "Dani Dex no puede abrir {repository}. El repositorio es privado o no existe.",
+  "error.skill.githubNotFound": "dani-dex no puede abrir {repository}. El repositorio es privado o no existe.",
   "error.skill.githubNoSkills": "No hay ningún SKILL.md en {folder}.",
-  "error.skill.githubUnavailable": "Dani Dex no puede leer GitHub ahora. Inténtalo de nuevo más tarde.",
+  "error.skill.githubUnavailable": "dani-dex no puede leer GitHub ahora. Inténtalo de nuevo más tarde.",
   "error.skill.githubRateLimited":
-    "GitHub limita la frecuencia con la que Dani Dex puede leerlo sin una cuenta. Inténtalo de nuevo en una hora.",
+    "GitHub limita la frecuencia con la que dani-dex puede leerlo sin una cuenta. Inténtalo de nuevo en una hora.",
   "error.skill.githubTooLarge":
-    "Dani Dex no puede leer todos los archivos de {repository}. El repositorio es demasiado grande.",
+    "dani-dex no puede leer todos los archivos de {repository}. El repositorio es demasiado grande.",
   "error.skill.githubHostTooOld": "Actualiza este servidor para añadir habilidades desde GitHub.",
   "error.skill.publishGithub": "{name} viene de GitHub. Solo puedes publicar las habilidades que creaste tú.",
 } as const satisfies PartialTranslation<typeof source>;

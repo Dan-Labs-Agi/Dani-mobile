@@ -16,10 +16,10 @@ export const messages = {
   "error.workflow.newerSteps":
     "В этом рабочем процессе есть шаги из более новой версии dani-dex. Обновите dani-dex, чтобы изменить его.",
   "error.workflow.nodeUnsupported":
-    "Эта версия Dani Dex пока не может выполнять шаги с изображениями, файлами и сообщениями.",
-  "error.workflow.interrupted": "Dani Dex остановился во время этого шага. Запустите его снова.",
+    "Эта версия dani-dex пока не может выполнять шаги с изображениями, файлами и сообщениями.",
+  "error.workflow.interrupted": "dani-dex остановился во время этого шага. Запустите его снова.",
   "error.workflow.agentMissing": "Выберите агента для этого шага.",
-  "error.workflow.handoffFailed": "Dani Dex не смог отправить этот шаг агенту.",
+  "error.workflow.handoffFailed": "dani-dex не смог отправить этот шаг агенту.",
   "error.workflow.agentStepEnded": "Сообщение агенту было удалено до его ответа.",
   "error.workflow.agentStepStopped": "Агент остановился, не ответив на этот шаг. Запустите шаг снова.",
   "error.workflow.conditionUnclear": "Модель не ответила «да» или «нет».",
@@ -46,25 +46,11 @@ export const messages = {
   "error.workflow.providerBusy": "Провайдер занят. Подождите несколько минут и запустите шаг снова.",
   "error.workflow.providerOffline":
     "dani-dex не смог связаться с провайдером. Проверьте подключение к интернету и запустите шаг снова.",
-  "error.workflow.providerBilling":
-    "На счёте нет средств, или тариф не включает эту модель. Проверьте тариф или выберите другую модель.",
-  "error.workflow.modelRefused": "Провайдер не разрешает эту модель для этого аккаунта. Выберите другую модель.",
-  "error.workflow.modelRefusedReason":
-    'Выберите другую модель. Провайдер не разрешает эту модель для этого аккаунта: "{reason}"',
-  "error.workflow.contentBlocked":
-    "Провайдер заблокировал входные данные. Измените их или промпт и запустите шаг снова.",
-  "error.workflow.inputTooLong":
-    "Входные данные слишком длинные для этой модели. Сократите их или выберите другую модель.",
-  "error.workflow.requestRefused": "Провайдер не принял этот шаг. Выберите другую модель.",
-  "error.workflow.requestRefusedReason": 'Выберите другую модель. Провайдер не принял этот шаг: "{reason}"',
-  "error.workflow.providerRefused": 'Выберите другую модель или запустите шаг снова. Ответ провайдера: "{reason}"',
   "error.workflow.modelBusy": "Выполняется другой запрос к модели. Скоро запустите шаг снова.",
   "error.workflow.mediaFailed": "Модели не удалось создать изображение или видео. Запустите шаг снова.",
   "error.workflow.mediaNotMade": "Модель не создала изображение или видео. Её ответ: {answer}",
   "error.workflow.pictureMissing": "Изображения больше нет на сервере. Отправьте его снова.",
   "error.workflow.pictureType": "Используйте изображение PNG, JPEG или WebP.",
-  "error.workflow.assetType":
-    "Используйте изображение PNG, JPEG или WebP, видео MP4 или MOV либо аудиофайл MP3, M4A, WAV, AAC, OGG или FLAC.",
   "error.workflow.mediaInputMissing": "Изображение из предыдущего шага недоступно. Запустите этот шаг снова.",
   "error.workflow.mediaEmptyRequest":
     "Напишите описание или запустите предыдущие шаги, чтобы пришёл текст или изображение.",
@@ -77,7 +63,7 @@ export const messages = {
   "error.workflow.noDecision": "Этот шаг не ждет решения.",
   "error.workflow.outputPlaceMissing": "Выберите место в мессенджере для этого вывода.",
   "error.workflow.outputChannelMissing": "Выберите канал для этого вывода.",
-  "error.workflow.outputChannelFailed": "Dani Dex не смог опубликовать результат в канале. Запустите шаг снова.",
+  "error.workflow.outputChannelFailed": "dani-dex не смог опубликовать результат в канале. Запустите шаг снова.",
   "error.workflow.discordNoMessage":
     "Этот вывод действует на сообщение Discord, которое запустило выполнение. Запустите его упоминанием в Discord или выберите «Опубликовать в канале».",
   "error.workflow.slackNoMessage":
@@ -87,7 +73,7 @@ export const messages = {
   "error.workflow.outputConnectionOff":
     "Подключение мессенджера для этого вывода выключено или удалено. Выберите место снова.",
   "error.workflow.outputNotRunning": "Подключение мессенджера сейчас не работает. Повторите, когда оно заработает.",
-  "error.workflow.outputRefused": "Место отклонило публикацию. Убедитесь, что Dani Dex может публиковать там.",
+  "error.workflow.outputRefused": "Место отклонило публикацию. Убедитесь, что dani-dex может публиковать там.",
   "error.workflow.outputUncertain":
     "Публикация остановилась на полпути. Часть её может уже быть в этом месте. Проверьте перед повтором.",
   "error.workflow.tooLarge":
@@ -108,12 +94,12 @@ export const messages = {
   "error.workflow.githubChoseNothing": "Модель не выбрала ни одной метки или человека из этого репозитория.",
   "error.workflow.githubNotConnected": "Подключите GitHub на компьютере, на котором работает этот рабочий процесс.",
   "error.workflow.githubNoAccess":
-    "Dani Dex GitHub App не видит этот репозиторий или элемент. Откройте GitHub и дайте приложению доступ.",
+    "dani-dex GitHub App не видит этот репозиторий или элемент. Откройте GitHub и дайте приложению доступ.",
   "error.workflow.githubNoWrite":
-    "Dani Dex GitHub App не может изменять этот репозиторий. Откройте GitHub и дайте приложению доступ.",
+    "dani-dex GitHub App не может изменять этот репозиторий. Откройте GitHub и дайте приложению доступ.",
   "error.workflow.githubLocked": "Это обсуждение заблокировано на GitHub.",
   "error.workflow.githubRefused": "GitHub отклонил изменение: {detail}",
-  "error.workflow.githubUnreachable": "Dani Dex не удалось связаться с GitHub. Запустите шаг снова.",
+  "error.workflow.githubUnreachable": "dani-dex не удалось связаться с GitHub. Запустите шаг снова.",
   "error.workflow.githubUncertain":
     "Изменение остановилось на полпути. Оно может уже быть на GitHub. Проверьте там, прежде чем запускать шаг снова.",
   "error.workflow.githubNoEvent": "На GitHub нет задачи или пул-реквеста, на которых запускается этот триггер.",
@@ -126,7 +112,7 @@ export const messages = {
     "Sunra принимает входные изображения только с личным аккаунтом. Выберите личный аккаунт в Sunra или удалите связи с изображениями.",
   "error.workflow.sunraFailed": "Sunra не удалось создать файл: {reason}",
   "error.workflow.sunraTimeout":
-    "Sunra не завершила файл вовремя. Проверьте проект Dani Dex на sunra.ai, прежде чем запускать шаг снова.",
+    "Sunra не завершила файл вовремя. Проверьте проект dani-dex на sunra.ai, прежде чем запускать шаг снова.",
   "error.workflow.higgsfieldSignIn":
     "Войдите в Higgsfield в разделе «Приложения», чтобы использовать модели Higgsfield.",
   "error.workflow.higgsfieldNoCredits":

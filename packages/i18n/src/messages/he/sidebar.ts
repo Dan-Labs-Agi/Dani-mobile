@@ -31,9 +31,6 @@ export const messages = {
   "sidebar.filter.allFolders": "כל התיקיות",
   "sidebar.filter.clear": "ניקוי מסננים",
   "sidebar.filter.noMatch": "אין צ'אטים שתואמים למסננים האלה",
-  "sidebar.tabs.label": "כרטיסיות צ׳אט",
-  "sidebar.tabs.all": "הכול",
-  "sidebar.tabs.edit": "עריכת כרטיסיות",
   "sidebar.order.title": "מיון צ'אטים",
   "sidebar.order.manual": "ידני",
   "sidebar.order.recent": "פעילות אחרונה",
@@ -157,7 +154,7 @@ export const messages = {
   "sidebar.delete.pending": "מוחק…",
   "sidebar.delete.title": "למחוק את {name}?",
   "sidebar.delete.agentDescription":
-    "הפעולה מסירה מהאפליקציה את הסוכן ואת שיחת Dani Dex שלו. התור, הזיכרונות, השגרות וסביבת העבודה שלו נמחקים. היסטוריה שנשמרת בנפרד אצל ספק ה-CLI המחובר אינה נמחקת.",
+    "הפעולה מסירה מהאפליקציה את הסוכן ואת שיחת dani-dex שלו. התור, הזיכרונות, השגרות וסביבת העבודה שלו נמחקים. היסטוריה שנשמרת בנפרד אצל ספק ה-CLI המחובר אינה נמחקת.",
   "sidebar.delete.channelDescription":
     "הפעולה עוצרת את הערוץ. ההיסטוריה שלו נשארת בערוצים שנמחקו לצפייה בלבד. אפשר לשחזר אותו משם. הסוכנים החברים בו נשמרים.",
   "sidebar.delete.sectionDescription": "הצ'אטים והתיקיות שבתיקייה הזו עולים רמה אחת. אף סוכן או ערוץ לא נמחקים.",
@@ -174,9 +171,6 @@ export const messages = {
   "sidebar.mobileApp.iphone": "iPhone",
   "sidebar.mobileApp.android": "Android",
   "sidebar.mobileApp.dismiss": "סגירת ההודעה על אפליקציית הנייד",
-  "sidebar.chromeExtension.title": "הסוכנים שלך, ב-Chrome",
-  "sidebar.chromeExtension.add": "הוספה ל-Chrome",
-  "sidebar.chromeExtension.dismiss": "סגירת ההודעה על התוסף ל-Chrome",
   "sidebar.storage.lowTitle": "האחסון כמעט מלא",
   "sidebar.storage.fullTitle": "האחסון מלא",
   "sidebar.storage.body": "{used} מתוך {total} בשימוש ב-{server}.",
@@ -200,6 +194,6 @@ export const messages = {
   "sidebar.community.title": "מתיישבים לידנו.",
   "sidebar.community.body": "יש לך מקום בעתיד של הבינה המלאכותית. מצטרפים לקהילה ב-Discord וב-X.",
   "sidebar.community.joinDiscord": "הצטרפות ל-Discord",
-  "sidebar.community.followX": "מעקב אחרי Dani Dex ב-X",
+  "sidebar.community.followX": "מעקב אחרי dani-dex ב-X",
   "sidebar.community.dismiss": "סגירת ההזמנה לקהילה",
 } as const satisfies PartialTranslation<typeof source>;

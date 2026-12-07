@@ -174,9 +174,8 @@ export const messages = {
   "chat.usageLimit.failed": "모델을 변경할 수 없어요. 다시 시도해 주세요.",
   "chat.marker.marketplaceSuggestion": "마켓플레이스 앱을 추천함",
   "chat.marker.settingLink": "설정을 표시함",
-  "chat.settingLink.desktopOnly": "내 컴퓨터의 Dani Dex 앱에서 열어 주세요.",
+  "chat.settingLink.desktopOnly": "내 컴퓨터의 dani-dex 앱에서 열어 주세요.",
   "chat.settingLink.agentChatOnly": "이 에이전트와의 채팅에서 열어 주세요.",
-  "chat.settingLink.adminOnly": "서버 소유자나 관리자만 이 설정을 변경할 수 있습니다.",
   "chat.marker.skillSuggestion": "스킬을 추천함",
   "chat.marker.mcpSignIn": "MCP 서버에 로그인하도록 요청함",
   "chat.marker.serverInstall": "서버를 설치하는 명령을 만들었습니다",
@@ -503,7 +502,7 @@ export const messages = {
   "chat.reference.open.thread": "스레드 {name} 열기",
   "chat.feedbackSent.title": "피드백 감사합니다 🙏",
   "chat.feedbackSent.badge": "보냄",
-  "chat.feedbackSent.body": "Dani Dex 팀이 읽고 처리합니다 💜",
+  "chat.feedbackSent.body": "dani-dex 팀이 읽고 처리합니다 💜",
   "chat.feedbackSent.openNamed": "GitHub에서 이슈 #{number} 열기",
   "chat.feedbackSent.remove": "삭제",
   "chat.feedbackSent.removeConfirm": "이 보고서를 GitHub에서 삭제할까요? 모든 사람에게서 삭제되며 되돌릴 수 없어요.",
@@ -525,16 +524,8 @@ export const messages = {
   "chat.feedbackSent.removeLimited": "시도 횟수가 너무 많아요. 1분 기다린 뒤 다시 시도하세요.",
   "chat.feedbackSent.removeNotFound": "dani-dex이 채팅에서 이 보고서를 찾을 수 없어요.",
   "chat.feedbackSent.removeMoved":
-    "dani-dex이 이 보고서를 삭제할 수 없습니다. GitHub의 다른 위치로 옮겨졌습니다. Dani Dex 팀에 삭제를 요청하세요.",
+    "dani-dex이 이 보고서를 삭제할 수 없습니다. GitHub의 다른 위치로 옮겨졌습니다. dani-dex 팀에 삭제를 요청하세요.",
   "chat.feedbackWithdrawn.title": "보고서 삭제됨",
   "chat.feedbackWithdrawn.badge": "삭제됨",
   "chat.feedbackWithdrawn.body": "보고서가 더 이상 GitHub에 없어요. 수정한 보고서를 보내려면 에이전트에게 요청하세요.",
-  "chat.remoteContent.pictureNotLoaded":
-    "{host}의 그림입니다. 이 서버에서 원격 콘텐츠가 꺼져 있어 불러오지 않았습니다.",
-  "chat.remoteContent.loadPicture": "그림 불러오기",
-  "chat.remoteContent.diagramNotDrawn":
-    "이 다이어그램은 다른 웹사이트의 그림을 불러올 수 있습니다. 이 서버에서 원격 콘텐츠가 꺼져 있어 그리지 않았습니다.",
-  "chat.remoteContent.loadDiagram": "다이어그램 불러오기",
-  "chat.remoteContent.pageStatic": "이 서버에서 원격 콘텐츠가 꺼져 있어 스크립트와 원격 콘텐츠 없이 표시합니다.",
-  "chat.remoteContent.runPage": "페이지 실행",
 } as const satisfies PartialTranslation<typeof source>;
