@@ -1,3 +1,12 @@
+import {
+  CHARACTER_KIT,
+  CHARACTER_SEEDS,
+  CHIEF_SEED,
+  characterIndex,
+  isChiefSeed,
+  OPTIONAL_CHARACTER_SEEDS,
+} from "@openbot/brand/characters";
+
 // Same seven characters, same order and same seed rules as the desktop app, so an agent looks the same on both.
 // Each entry is the character's name, its natural hue in degrees, and its picture.
 export interface CharacterSprite {
@@ -6,48 +15,24 @@ export interface CharacterSprite {
   art: number;
 }
 
-export const CHARACTERS: readonly CharacterSprite[] = [
-  { name: "dani", hue: 268, art: require("../../../../assets/characters/dani.webp") },
-  { name: "sprout", hue: 181, art: require("../../../../assets/characters/sprout.webp") },
-  { name: "tuft", hue: 205, art: require("../../../../assets/characters/tuft.webp") },
-  { name: "sweep", hue: 150, art: require("../../../../assets/characters/sweep.webp") },
-  { name: "cap", hue: 29, art: require("../../../../assets/characters/cap.webp") },
-  { name: "shades", hue: 343, art: require("../../../../assets/characters/shades.webp") },
-  { name: "bow", hue: 322, art: require("../../../../assets/characters/bow.webp") },
-];
+const ART: Record<CharacterSprite["name"], number> = {
+  dani: require("../../../../assets/characters/dani.webp"),
+  sprout: require("../../../../assets/characters/sprout.webp"),
+  tuft: require("../../../../assets/characters/tuft.webp"),
+  sweep: require("../../../../assets/characters/sweep.webp"),
+  cap: require("../../../../assets/characters/cap.webp"),
+  shades: require("../../../../assets/characters/shades.webp"),
+  bow: require("../../../../assets/characters/bow.webp"),
+};
 
-function seedIndex(seed: string): number {
-  let hash = 0;
-  for (const char of seed) hash = (hash * 31 + char.charCodeAt(0)) >>> 0;
-  return hash % CHARACTERS.length;
-}
+// Names, order and base hues come from the shared kit, so they cannot drift from the desktop app.
+export const CHARACTERS: readonly CharacterSprite[] = CHARACTER_KIT.map((entry) => ({
+  name: entry.id,
+  hue: entry.hue,
+  art: ART[entry.id],
+}));
 
-/** One seed per character, in order, so a picker can list each one once. */
-export const CHARACTER_SEEDS: readonly string[] = CHARACTERS.map((_, index) => {
-  for (let attempt = 0; attempt < 1000; attempt += 1) {
-    const seed = `character:${attempt}`;
-    if (seedIndex(seed) === index) return seed;
-  }
-  return "character";
-});
-
-/** The purple king is Chief. The other six are the choices for every other agent. */
-export const CHIEF_SEED: string = CHARACTER_SEEDS[0] ?? "character";
-export const OPTIONAL_CHARACTER_SEEDS: readonly string[] = CHARACTER_SEEDS.slice(1);
-
-export function isChiefSeed(seed: string): boolean {
-  return seed === CHIEF_SEED || seed === "chief";
-}
-
-// Only Chief wears the crown. Any other seed that would land on the purple king gets one of the other six.
-export function characterIndex(seed: string): number {
-  if (isChiefSeed(seed)) return 0;
-  const index = seedIndex(seed);
-  if (index !== 0) return index;
-  let hash = 0;
-  for (const char of seed) hash = (hash * 17 + char.charCodeAt(0)) >>> 0;
-  return 1 + (hash % (CHARACTERS.length - 1));
-}
+export { CHARACTER_SEEDS, CHIEF_SEED, characterIndex, isChiefSeed, OPTIONAL_CHARACTER_SEEDS };
 
 export function characterFor(seed: string): CharacterSprite {
   return CHARACTERS[characterIndex(seed)] ?? (CHARACTERS[1] as CharacterSprite);
