@@ -310,6 +310,8 @@ export interface RemoteTeamDiagnostic {
     | "route"
     | "ice-recovery"
     | "channels-open"
+    | "channel-error"
+    | "channel-close"
     | "authenticated"
     | "stalled"
     | "failed";
@@ -1664,8 +1666,14 @@ export function createRemoteTeamPeer(
         )
         .catch((error) => failPeer(state, error, actions));
     };
-    channel.onerror = () => {
+    channel.onerror = (event) => {
       if (state.channels[kind] !== channel) return;
+      const reason = (event as { error?: { message?: string; errorDetail?: string } }).error;
+      diagnose(
+        state,
+        "channel-error",
+        `${kind} state ${channel.readyState} ${reason?.errorDetail ?? ""} ${reason?.message ?? "no detail"}`.trim(),
+      );
       failPeer(
         state,
         state.binding && !state.authenticated
@@ -1679,6 +1687,7 @@ export function createRemoteTeamPeer(
     };
     channel.onclose = () => {
       if (state.channels[kind] !== channel) return;
+      diagnose(state, "channel-close", `${kind} authenticated ${state.authenticated}`);
       if (state.authenticated)
         failPeer(state, referenced(sourceText("error.remote.desktopOffline"), "webrtc/channel/closed"), actions);
       else if (state.binding)
