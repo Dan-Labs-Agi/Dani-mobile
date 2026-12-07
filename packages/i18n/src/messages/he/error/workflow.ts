@@ -15,7 +15,7 @@ export const messages = {
   "error.workflow.nodeUnsupported": "הגרסה הזו של dani-dex עדיין לא יכולה להריץ שלבי תמונה, קובץ והודעה.",
   "error.workflow.interrupted": "dani-dex נעצר בזמן שהשלב הזה רץ. יש להריץ אותו שוב.",
   "error.workflow.agentMissing": "יש לבחור סוכן לשלב הזה.",
-  "error.workflow.handoffFailed": "dani-dex לא הצליח לשלוח את השלב הזה לסוכן שלו.",
+  "error.workflow.handoffFailed": "Dani Dex לא הצליח לשלוח את השלב הזה לסוכן שלו.",
   "error.workflow.agentStepEnded": "ההודעה של הסוכן לשלב הזה הוסרה לפני שהוא ענה.",
   "error.workflow.agentStepStopped": "הסוכן נעצר לפני שענה על השלב הזה. יש להריץ את השלב שוב.",
   "error.workflow.conditionUnclear": "המודל לא ענה כן או לא.",
@@ -39,11 +39,22 @@ export const messages = {
   "error.workflow.modelUnavailable": "המודל של השלב הזה לא זמין. יש לבחור מודל אחר לשלב הזה.",
   "error.workflow.providerBusy": "הספק עמוס. יש להמתין כמה דקות ואז להריץ את השלב שוב.",
   "error.workflow.providerOffline": "ל-dani-dex אין גישה לספק. יש לבדוק את החיבור לאינטרנט ואז להריץ את השלב שוב.",
+  "error.workflow.providerBilling":
+    "אין יתרה בחשבון, או שהתוכנית שלו לא כוללת את המודל הזה. יש לבדוק את התוכנית, או לבחור מודל אחר.",
+  "error.workflow.modelRefused": "הספק לא מאפשר את המודל הזה לחשבון הזה. יש לבחור מודל אחר.",
+  "error.workflow.modelRefusedReason": 'יש לבחור מודל אחר. הספק לא מאפשר את המודל הזה לחשבון הזה: "{reason}"',
+  "error.workflow.contentBlocked": "הספק חסם את הקלט. יש לשנות את הקלט או את ההנחיה ואז להריץ את השלב שוב.",
+  "error.workflow.inputTooLong": "הקלט ארוך מדי בשביל המודל הזה. יש לקצר אותו, או לבחור מודל אחר.",
+  "error.workflow.requestRefused": "הספק לא קיבל את השלב הזה. יש לבחור מודל אחר.",
+  "error.workflow.requestRefusedReason": 'יש לבחור מודל אחר. הספק לא קיבל את השלב הזה: "{reason}"',
+  "error.workflow.providerRefused": 'יש לבחור מודל אחר, או להריץ את השלב שוב. הספק אמר: "{reason}"',
   "error.workflow.modelBusy": "בקשה אחרת למודל רצה כעת. יש להריץ את השלב שוב בעוד רגע.",
   "error.workflow.mediaFailed": "המודל לא הצליח ליצור את התמונה או את הווידאו. יש להריץ את השלב שוב.",
   "error.workflow.mediaNotMade": "המודל לא יצר את התמונה או את הווידאו. תשובתו: {answer}",
   "error.workflow.pictureMissing": "התמונה כבר לא בשרת. יש לשלוח אותה שוב.",
   "error.workflow.pictureType": "יש להשתמש בתמונה בפורמט PNG,‏ JPEG או WebP.",
+  "error.workflow.assetType":
+    "יש להשתמש בתמונה בפורמט PNG,‏ JPEG או WebP, בסרטון MP4 או MOV, או בקובץ שמע MP3,‏ M4A,‏ WAV,‏ AAC,‏ OGG או FLAC.",
   "error.workflow.mediaInputMissing": "תמונה משלב קודם אינה זמינה. יש להריץ את השלב הזה שוב.",
   "error.workflow.mediaEmptyRequest": "יש לכתוב תיאור, או להריץ את השלבים שלפני השלב הזה כדי שיגיע טקסט או תמונה.",
   "error.workflow.mediaInputNotImage": "שלב זה מקבל רק תמונות, לא סרטונים. יש להסיר את החיבור מהסרטון.",
@@ -55,7 +66,7 @@ export const messages = {
   "error.workflow.noDecision": "השלב הזה לא ממתין להחלטה.",
   "error.workflow.outputPlaceMissing": "יש לבחור מקום הודעות לפלט הזה.",
   "error.workflow.outputChannelMissing": "בחרו ערוץ לפלט הזה.",
-  "error.workflow.outputChannelFailed": "dani-dex לא הצליח לפרסם את התוצאה בערוץ. הריצו את השלב שוב.",
+  "error.workflow.outputChannelFailed": "Dani Dex לא הצליח לפרסם את התוצאה בערוץ. הריצו את השלב שוב.",
   "error.workflow.discordNoMessage":
     "הפלט הזה פועל על הודעת Discord שהפעילה את ההרצה. יש להפעיל את ההרצה מאזכור ב-Discord, או לבחור ״פרסום בערוץ״.",
   "error.workflow.slackNoMessage":
@@ -82,10 +93,10 @@ export const messages = {
   "error.workflow.githubNotConnected": "יש לחבר את GitHub במחשב שמפעיל את תהליך העבודה הזה.",
   "error.workflow.githubNoAccess":
     "ל-dani-dex GitHub App אין גישה למאגר או לפריט הזה. יש לפתוח את GitHub ולתת לו גישה.",
-  "error.workflow.githubNoWrite": "dani-dex GitHub App לא יכול לשנות את המאגר הזה. יש לפתוח את GitHub ולתת לו גישה.",
+  "error.workflow.githubNoWrite": "Dani Dex GitHub App לא יכול לשנות את המאגר הזה. יש לפתוח את GitHub ולתת לו גישה.",
   "error.workflow.githubLocked": "השיחה הזו נעולה ב-GitHub.",
   "error.workflow.githubRefused": "GitHub דחה את השינוי: {detail}",
-  "error.workflow.githubUnreachable": "dani-dex לא הצליח להגיע ל-GitHub. יש להריץ את השלב שוב.",
+  "error.workflow.githubUnreachable": "Dani Dex לא הצליח להגיע ל-GitHub. יש להריץ את השלב שוב.",
   "error.workflow.githubUncertain":
     "השינוי נעצר באמצע. ייתכן שהוא נמצא ב-GitHub. יש לבדוק שם לפני שמריצים את השלב שוב.",
   "error.workflow.githubNoEvent": "ב-GitHub אין issue או pull request שהטריגר הזה מתחיל מהם.",
@@ -98,7 +109,7 @@ export const messages = {
     "Sunra משתמש בתמונות קלט רק עם חשבון אישי. צריך לבחור את החשבון האישי ב-Sunra או להסיר את חיבורי התמונות.",
   "error.workflow.sunraFailed": "Sunra לא הצליח ליצור את הקובץ: {reason}",
   "error.workflow.sunraTimeout":
-    "Sunra לא סיים את הקובץ בזמן. כדאי לבדוק את הפרויקט dani-dex ב-sunra.ai לפני שמריצים את השלב שוב.",
+    "Sunra לא סיים את הקובץ בזמן. כדאי לבדוק את הפרויקט Dani Dex ב-sunra.ai לפני שמריצים את השלב שוב.",
   "error.workflow.higgsfieldSignIn": "יש להתחבר ל-Higgsfield ב״אפליקציות״ כדי להשתמש במודלים של Higgsfield.",
   "error.workflow.higgsfieldNoCredits":
     "בחשבון Higgsfield אין מספיק קרדיטים. אפשר להוסיף קרדיטים ב-higgsfield.ai/pricing ואז להריץ את השלב שוב.",

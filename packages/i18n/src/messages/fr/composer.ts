@@ -8,6 +8,13 @@ export const messages = {
   "composer.feedbackFix.body":
     "Correction du rapport #{number}. Envoyez la demande, ou annulez pour garder le rapport tel quel.",
   "composer.feedbackFix.cancel": "Annuler",
+  "composer.browserTab.opened": "{name} a ouvert {title} dans le navigateur.",
+  "composer.browserTab.openedMany": {
+    one: "{name} a ouvert {count} page dans le navigateur.",
+    other: "{name} a ouvert {count} pages dans le navigateur.",
+  },
+  "composer.browserTab.open": "Ouvrir la page",
+  "composer.browserTab.hide": "Masquer",
   "composer.providerWait.offlineTitle": "Pas de connexion Internet",
   "composer.providerWait.offline":
     "{provider} ne peut pas répondre tant que cet ordinateur n’est pas de nouveau en ligne.",
@@ -73,12 +80,12 @@ export const messages = {
   "composer.voice.transcribing": "Transcription de la demande vocale",
   "composer.voice.start": "Créer une demande à la voix",
   "composer.voice.blocked":
-    "L’accès au microphone est bloqué. Autorisez dani-dex à utiliser le microphone dans les réglages du système.",
+    "L’accès au microphone est bloqué. Autorisez Dani Dex à utiliser le microphone dans les réglages du système.",
   "composer.voice.noMicrophone": "Aucun microphone n’est disponible.",
-  "composer.voice.startFailed": "dani-dex n’a pas pu démarrer l’enregistrement vocal.",
+  "composer.voice.startFailed": "Dani Dex n’a pas pu démarrer l’enregistrement vocal.",
   "composer.voice.microphoneUnavailable":
-    "dani-dex n’a pas pu ouvrir le microphone. Fermez les autres apps qui l’utilisent, vérifiez qu’il est branché et autorisé dans les réglages du système, puis réessayez.",
-  "composer.voice.transcribeFailed": "dani-dex n’a pas pu transcrire cet enregistrement.",
+    "Dani Dex n’a pas pu ouvrir le microphone. Fermez les autres apps qui l’utilisent, vérifiez qu’il est branché et autorisé dans les réglages du système, puis réessayez.",
+  "composer.voice.transcribeFailed": "Dani Dex n’a pas pu transcrire cet enregistrement.",
   "composer.reply.toYou": "Réponse à votre message",
   "composer.reply.toAgent": "Réponse à l’agent",
   "composer.reply.attachment": "Pièce jointe",
@@ -108,6 +115,9 @@ export const messages = {
   "composer.voice.limitSoon": "L’enregistrement s’arrête dans {seconds} secondes.",
   "composer.voice.limitReached":
     "L’enregistrement s’est arrêté à la limite de 10 minutes. Ce que vous avez dit est dans le message.",
+  "composer.voice.languageNotice":
+    "La dictée connaît 25 langues européennes, comme l’anglais. Les autres langues demandent un modèle plus grand ({size}), et le texte s’affiche après l’arrêt.",
+  "composer.voice.languageNotice.action": "Je parle une autre langue",
   "composer.send.saveQueued": "Enregistrer le message en attente",
   "composer.send.voice": "Envoyer le message vocal",
   "composer.send.message": "Envoyer le message",

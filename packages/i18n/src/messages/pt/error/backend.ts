@@ -4,6 +4,9 @@ import type { messages as source } from "../../en/error/backend";
 export const messages = {
   "error.backend.eventsUnavailable": "Os eventos não estão disponíveis neste computador anfitrião.",
   "error.backend.databaseIntegrity": "O banco de dados do dani-dex falhou na verificação de integridade.",
+  "error.backend.creditsHoldAdminOnly":
+    "Somente um proprietário ou administrador deste servidor pode permitir que os agentes usem créditos.",
+  "error.backend.creditsHoldShort": "Ainda não há créditos suficientes.",
   "error.backend.webhookRouteLimit": "Um computador anfitrião pode ter no máximo {limit} rotinas de webhook.",
   "error.backend.webhookSettingsInvalid": "Verifique as configurações do webhook e tente de novo.",
   "error.backend.webhookSenderSecretInvalid":
@@ -17,8 +20,8 @@ export const messages = {
   "error.backend.browserViewLimit": "Há visualizações do navegador demais abertas neste computador anfitrião.",
   "error.backend.browserViewEnded": "A visualização ao vivo desta página terminou.",
   "error.backend.browserViewFailed": "A visualização ao vivo desta página falhou.",
-  "error.backend.windowTemporarilyUnavailable": "A janela do dani-dex está temporariamente indisponível.",
-  "error.backend.windowUnavailable": "A janela do dani-dex está indisponível.",
+  "error.backend.windowTemporarilyUnavailable": "A janela do Dani Dex está temporariamente indisponível.",
+  "error.backend.windowUnavailable": "A janela do Dani Dex está indisponível.",
   "error.backend.sunshineApiHttp": "A API do Sunshine falhou com HTTP {status}.",
   "error.backend.sunshinePortsUnavailable":
     "Não foi possível reservar um conjunto de portas livres do Sunshine para a área de trabalho remota.",
@@ -36,7 +39,7 @@ export const messages = {
   "error.backend.moonlightRejectedPairing": "O Moonlight rejeitou o pareamento com o Sunshine.",
   "error.backend.moonlightNoPin": "O Moonlight não retornou um PIN de pareamento.",
   "error.backend.moonlightPairingIncomplete": "O pareamento do Moonlight não foi concluído.",
-  "error.backend.moonlightWebNotEmbedded": "O Moonlight Web não é uma versão integrada ao dani-dex.",
+  "error.backend.moonlightWebNotEmbedded": "O Moonlight Web não é uma versão integrada ao Dani Dex.",
   "error.backend.moonlightEmptyResponse": "O Moonlight retornou uma resposta vazia.",
   "error.backend.remoteDesktopTimeout": "O tempo da solicitação de área de trabalho remota esgotou.",
   "error.backend.moonlightApiHttp": "A API do Moonlight falhou com HTTP {status}.",
@@ -63,6 +66,11 @@ export const messages = {
   "error.backend.browserSignInReadFailed": "O dani-dex não conseguiu ler o login da janela.",
   "error.backend.browserStopUnsupported":
     "Este computador anfitrião remoto não consegue parar o carregamento de uma página.",
+  "error.backend.browserLocationFailed": "Não foi possível definir a localização da página.",
+  "error.backend.browserPermissionsUnsupported": "Este host remoto não pode responder a pedidos de localização.",
+  "error.backend.browserLocationRequired": "Envie a localização do dispositivo para permitir o pedido.",
+  "error.backend.browserHttpSignInInactive": "Este site não pede mais login. Recarregue a página para tentar de novo.",
+  "error.backend.browserHttpSignInUnsupported": "Este host remoto não pode receber um login de site.",
   "error.backend.sharedDataLocalOnly":
     "Os dados compartilhados são gerenciados no computador que executa estes agentes.",
   "error.backend.browserUrlProtocol": "Somente URLs HTTP(S) são permitidas no navegador.",
@@ -70,17 +78,23 @@ export const messages = {
   "error.backend.sunshineNotReadyReason": "O Sunshine não ficou pronto. {reason}",
   "error.backend.channelLeadModelUnavailable": "O modelo do líder do canal está indisponível.",
   "error.backend.contextCompactionIneffective":
-    "A compactação não reduz este chat: após duas compactações, ele ainda usa {percent}% da janela de contexto do modelo, por isso o dani-dex para de compactá-lo. Ferramentas e instruções usam a maior parte da janela. Desative os servidores MCP ou o uso do computador de que este agente não precisa, ou escolha um modelo com uma janela maior. Depois, inicie um novo chat.",
+    "A compactação não reduz este chat: após duas compactações, ele ainda usa {percent}% da janela de contexto do modelo, por isso o Dani Dex para de compactá-lo. Ferramentas e instruções usam a maior parte da janela. Desative os servidores MCP ou o uso do computador de que este agente não precisa, ou escolha um modelo com uma janela maior. Depois, inicie um novo chat.",
   "error.backend.contextCompactionStopped":
     'Duas compactações seguidas deste chat falharam, então o dani-dex para de compactá-lo automaticamente. Cada tentativa envia o chat inteiro ao modelo e consome o limite do seu plano. Selecione "Compactar agora" para tentar de novo ou inicie um novo chat.',
+  "error.backend.contextCompactionRetrying":
+    "O provedor não conseguiu compactar este chat e está tentando de novo. As novas mensagens deste chat esperam até a compactação terminar. Se ela não terminar logo, o dani-dex a interrompe e envia suas mensagens.",
+  "error.backend.contextCompactionFailed":
+    "A compactação deste chat falhou. O chat não mudou. As mensagens em espera vão agora para o agente.",
+  "error.backend.contextCompactionTimedOut":
+    "A compactação deste chat demorou demais, então o dani-dex a interrompeu. O chat não mudou. As mensagens em espera vão agora para o agente.",
   "error.backend.providerModelAtCapacity":
     "O modelo está no limite da capacidade. O provedor vai tentar de novo em alguns minutos. Para continuar agora, pare o turno e escolha outro modelo.",
   "error.backend.providerRetrying":
     "O provedor falhou nesta solicitação {attempts} vezes e tenta novamente. Se o agente não continuar, pare o turno.",
   "error.backend.providerRetryingLargeContext":
-    "O provedor falhou nesta solicitação {attempts} vezes e tenta novamente. Este chat usa {percent}% da janela de contexto do modelo. Se o agente não continuar, pare o turno: o dani-dex compacta o chat antes da próxima mensagem.",
+    "O provedor falhou nesta solicitação {attempts} vezes e tenta novamente. Este chat usa {percent}% da janela de contexto do modelo. Se o agente não continuar, pare o turno: o Dani Dex compacta o chat antes da próxima mensagem.",
   "error.backend.sharedDataUnavailable": "Os dados compartilhados estão indisponíveis.",
-  "error.backend.shuttingDown": "O dani-dex está encerrando.",
+  "error.backend.shuttingDown": "O Dani Dex está encerrando.",
   "error.backend.channelUnconfirmedStart":
     "O canal tem uma tarefa atribuída cujo início não foi confirmado. Verifique o resultado antes de excluí-lo.",
   "error.backend.channelNotFound": "Canal não encontrado.",
@@ -117,6 +131,28 @@ export const messages = {
   "error.backend.channelLeadTimedOut": "O líder do canal não respondeu a tempo. Escolha um membro ou tente novamente.",
   "error.backend.channelLeadFailed":
     "O líder do canal não conseguiu encaminhar esta mensagem. Escolha um membro ou tente novamente.",
+  "error.backend.channelLeadBusy":
+    "O modelo do líder está ocupado agora. Tente novamente em alguns minutos ou escolha um membro.",
+  "error.backend.channelLeadOffline": "O modelo do líder perdeu a conexão. Tente novamente ou escolha um membro.",
+  "error.backend.channelLeadSignIn": "O login no provedor do líder expirou. Entre novamente ou escolha um membro.",
+  "error.backend.channelLeadModelGone":
+    "O modelo do líder não está disponível. Escolha outro modelo para o líder ou escolha um membro.",
+  "error.backend.channelLeadRefused":
+    "O modelo do líder recusou esta solicitação. Escolha um membro ou outro modelo para o líder.",
+  "error.backend.channelLeadNotPermitted":
+    "O provedor do líder recusou o acesso desta conta. Verifique a conta ou escolha um membro.",
+  "error.backend.channelLeadBilling":
+    "A conta do líder não tem crédito, ou o plano dela não inclui este modelo. Verifique o plano ou escolha um membro.",
+  "error.backend.channelLeadUsageLimit":
+    "O modelo do líder atingiu o limite de uso. Escolha um membro ou outro modelo para o líder.",
+  "error.backend.channelLeadBlocked":
+    "O provedor do líder bloqueou esta solicitação. Altere a solicitação ou escolha um membro.",
+  "error.backend.channelLeadNoAnswer":
+    "O modelo do líder não deu nenhuma resposta. Tente novamente ou escolha um membro.",
+  "error.backend.channelLeadProviderError":
+    "O provedor do líder teve um erro. Tente novamente em alguns minutos ou escolha um membro.",
+  "error.backend.channelLeadStopped":
+    "O modelo do líder parou antes de responder. Tente novamente ou escolha um membro.",
   "error.backend.channelRequestMemberRequired": "Escolha um membro para esta solicitação.",
   "error.backend.channelDeliveryNotCreated": "A entrega do canal não foi criada.",
   "error.backend.channelAssignmentStopped": "Esta tarefa atribuída pelo canal foi interrompida ou substituída.",
@@ -179,7 +215,7 @@ export const messages = {
   "error.backend.fileGone": "O arquivo não existe ou já foi excluído.",
   "error.backend.managedAttachmentChanged": "O anexo gerenciado não foi encontrado ou mudou: {name}",
   "error.backend.mailboxStateCorrupt":
-    "O estado da caixa de mensagens está corrompido ou é de uma versão mais recente do dani-dex; ele não será sobrescrito.",
+    "O estado da caixa de mensagens está corrompido ou é de uma versão mais recente do Dani Dex; ele não será sobrescrito.",
   "error.backend.recipientDeleting": "O destinatário está sendo excluído. Tente novamente quando a exclusão terminar.",
   "error.backend.recipientHidden": "Este agente está oculto. Restaure-o para enviar mensagens.",
   "error.backend.agentIdUnknown":
@@ -193,8 +229,9 @@ export const messages = {
   "error.backend.videoGenerationFailed": "A geração do vídeo falhou.",
   "error.backend.videoGenerationNoVideo": "A geração do vídeo não retornou nenhum vídeo.",
   "error.backend.videoGenerationInterrupted": "A geração do vídeo foi interrompida.",
+  "error.backend.grokVideoNoQuota": "Sua conta do Grok não pode criar vídeos. Gere o vídeo com créditos.",
   "error.backend.attachmentNotRegularFile": "Somente arquivos comuns podem ser anexados: {name}",
-  "error.backend.attachmentCopyFailed": "O dani-dex não conseguiu copiar {name}.",
+  "error.backend.attachmentCopyFailed": "O Dani Dex não conseguiu copiar {name}.",
   "error.backend.routineNameRequired": "É necessário informar um nome para a rotina.",
   "error.backend.routineNameTooLong": "O nome da rotina é muito longo.",
   "error.backend.routineInstructionRequired": "É necessário informar uma instrução para a rotina.",
@@ -218,7 +255,7 @@ export const messages = {
   "error.backend.routineRunStarting":
     "Esta execução da rotina ainda está iniciando. Tente novamente após o início do turno.",
   "error.backend.routineRunNoSession":
-    "O dani-dex não pode interromper a execução ativa da rotina porque a sessão do provedor está indisponível.",
+    "O Dani Dex não pode interromper a execução ativa da rotina porque a sessão do provedor está indisponível.",
   "error.backend.interruptSelf": "Um agente não pode interromper a si mesmo.",
   "error.backend.interruptOtherWork":
     "Este agente trabalha em uma tarefa que sua mensagem não iniciou. Somente o usuário ou quem enviou a tarefa pode interrompê-lo.",
@@ -227,7 +264,7 @@ export const messages = {
   "error.backend.interruptStarting":
     "Este agente ainda está iniciando um turno. Tente novamente após o início do turno.",
   "error.backend.interruptNoSession":
-    "O dani-dex não pode interromper este agente porque a sessão do provedor está indisponível.",
+    "O Dani Dex não pode interromper este agente porque a sessão do provedor está indisponível.",
   "error.backend.memoryTextRequired": "É necessário informar o texto da memória.",
   "error.backend.memoryTextTooLong": "O texto da memória é muito longo.",
   "error.backend.mcpServerGone": "Este servidor MCP não existe mais.",
@@ -259,7 +296,7 @@ export const messages = {
   "error.backend.messagePinNotFound": "Esta mensagem não está no chat.",
   "error.backend.messagePinLimit": "Este chat tem 50 mensagens fixadas. Desafixe uma antes de fixar outra.",
   "error.backend.routineFlowHandoffFailed": "A rotina não conseguiu passar o trabalho para este agente.",
-  "error.backend.mcpServerLimit": "O dani-dex mantém até {limit} servidores MCP.",
+  "error.backend.mcpServerLimit": "O Dani Dex mantém até {limit} servidores MCP.",
   "error.backend.mcpServerNameTaken": "Já existe um servidor MCP chamado {name}.",
   "error.backend.mcpServerInvalid": "O dani-dex não pode salvar esta configuração de servidor MCP.",
   "error.backend.mcpHeaderNameInvalid":
@@ -271,16 +308,18 @@ export const messages = {
   "error.backend.mcpSignInAccountRefused":
     "O servidor recusou a conta com que você entrou. Verifique se essa conta pode usar o serviço. Para usar outra conta, saia e entre de novo.",
   "error.backend.mcpSignInClientRefused":
-    "O servidor de login não aceitou o dani-dex ao concluir o login. Entre de novo: o dani-dex se registra outra vez no servidor.",
+    "O servidor de login não aceitou o Dani Dex ao concluir o login. Entre de novo: o Dani Dex se registra outra vez no servidor.",
   "error.backend.mcpSignInAppRefused":
     "O servidor de login não aceitou o app de login deste servidor. Confira o ID do cliente e o segredo do cliente do app de login e entre de novo.",
   "error.backend.mcpCommandNotFound": "Comando não encontrado: {command}",
   "error.backend.mcpProviderLimit":
     "Este agente só pode usar um número limitado de servidores MCP. Para usar este servidor, desative um servidor MCP de que o agente não precisa.",
   "error.backend.mcpRegistrationRefused":
-    "O servidor de login ainda não aceita o dani-dex como aplicativo. Sua conta não é a causa. Use outra forma de conexão, como um servidor MCP local.",
+    "O servidor de login ainda não aceita o Dani Dex como aplicativo. Sua conta não é a causa. Use outra forma de conexão, como um servidor MCP local.",
   "error.backend.mcpRegistrationUnavailable":
     "O servidor de login não consegue registrar o dani-dex como aplicativo. Sua conta não é a causa. Para conectar, salve este servidor na Loja, Apps, e depois adicione um app de login a ele.",
+  "error.backend.mcpSignInAppNeeded":
+    "O servidor de login não consegue registrar o dani-dex como aplicativo. Sua conta não é a causa. Para conectar, abra este servidor na Loja, Apps, clique em Testar conexão e depois adicione um app de login.",
   "error.backend.mcpSignInAbandonedGeneric": "O login foi abandonado.",
   "error.backend.mcpSignInForgotten": "O login MCP foi esquecido enquanto estava em andamento.",
   "error.backend.mcpSignInAbandoned": "O login MCP foi abandonado.",
@@ -288,7 +327,7 @@ export const messages = {
   "error.backend.mcpSignInNotWebPage": "O endereço de login não é uma página da web.",
   "error.backend.mcpSignInRequired":
     "Este servidor pede que você se autentique. Escolha Entrar para continuar no navegador.",
-  "error.backend.mcpSignInOnHost": "Este servidor pede login. Entre nele pelo dani-dex no computador anfitrião.",
+  "error.backend.mcpSignInOnHost": "Este servidor pede login. Entre nele pelo Dani Dex no computador anfitrião.",
   "error.backend.mcpSignInNeedsHttps":
     "Este servidor pede login, e o dani-dex só faz login por https. Altere a URL para {url}.",
   "error.backend.mcpSignInOtherAddress":
@@ -298,13 +337,17 @@ export const messages = {
   "error.backend.mcpSignInRefused": "A página de login recusou o acesso. Entre novamente.",
   "error.backend.mcpSignInResponseTimedOut": "A resposta do login não chegou a tempo.",
   "error.backend.mcpSignInMetadataUnreadable":
-    "O dani-dex não conseguiu ler as informações de login deste servidor. Verifique o endereço do servidor e tente novamente.",
+    "O Dani Dex não conseguiu ler as informações de login deste servidor. Verifique o endereço do servidor e tente novamente.",
   "error.backend.mcpSignInAnswerUnreadable":
-    "O servidor de login enviou uma resposta que o dani-dex não consegue ler. Se o serviço fornecer uma chave de API ou um token, adicione-o nas configurações deste servidor e teste a conexão novamente.",
+    "O servidor de login enviou uma resposta que o Dani Dex não consegue ler. Se o serviço fornecer uma chave de API ou um token, adicione-o nas configurações deste servidor e teste a conexão novamente.",
   "error.backend.mcpServerExited":
     "O servidor parou antes de responder. Execute o comando em um terminal para ver o erro.",
   "error.backend.mcpServerExitedWithOutput": "O servidor parou antes de responder. Ele escreveu: {detail}",
+  "error.backend.mcpServerDownloadFailed":
+    "O servidor não iniciou, porque o download falhou. Verifique a conexão com a internet e tente novamente.",
   "error.backend.mcpServerFailedToStart": "O servidor não iniciou: {reason}",
+  "error.backend.mcpServerProgramMissing":
+    "O dani-dex não conseguiu iniciar o servidor MCP {name}, porque o programa dele não está instalado no computador que executa o dani-dex. Instale o app que fornece {name} nesse computador, ou desative {name} na Loja, Apps.",
   "error.backend.mcpServerStartAbandoned":
     "{provider} parou de esperar antes de o servidor iniciar, por isso os agentes dele não recebem as ferramentas deste servidor.",
   "error.backend.mcpServerStoppedDuringCall": "O servidor MCP parou antes de responder a esta chamada.",
@@ -317,7 +360,7 @@ export const messages = {
   "error.backend.mcpServerFailedForProvider":
     "{provider} não conseguiu iniciar o servidor MCP {name}. Abra {name} na Loja, Apps, e escolha Testar conexão para ver a causa.",
   "error.backend.mcpServerFailedInProvider":
-    "{provider} não conseguiu iniciar o servidor MCP {name}. As ferramentas dele não estão disponíveis para o {provider}. O {provider} inicia o servidor por conta própria, então o teste de conexão no dani-dex pode funcionar. Inicie um novo chat para tentar de novo.",
+    "{provider} não conseguiu iniciar o servidor MCP {name}. As ferramentas dele não estão disponíveis para o {provider}. O {provider} inicia o servidor por conta própria, então o teste de conexão no Dani Dex pode funcionar. Inicie um novo chat para tentar de novo.",
   "error.backend.mcpServerTimedOutInProvider":
     "{provider} não conseguiu iniciar o servidor MCP {name}, porque o servidor não respondeu a tempo. Inicie um novo chat para tentar de novo.",
   "error.backend.mcpServerUnavailableInProvider":
@@ -328,27 +371,30 @@ export const messages = {
     "{provider} não conseguiu obter as ferramentas do GitHub, porque o GitHub não respondeu. Abra o GitHub na Loja, Apps, e conecte-o de novo se ele pedir. Depois inicie um novo chat para tentar de novo.",
   "error.backend.mcpAppReconnect":
     "{name} no ChatGPT pede que você entre de novo. Reconecte {name} no ChatGPT e peça de novo ao agente.",
+  "error.backend.mcpAppAutoReview":
+    "Este app do ChatGPT não funciona quando o agente tem Perguntar antes ou Acesso completo. O app precisa da revisão automática de aprovações do Codex, que o dani-dex ainda não suporta. Você pode tentar Espaço de trabalho em Acesso, nas configurações do agente, e pedir de novo ao agente.",
   "error.backend.mcpServerSignInPage":
-    "O servidor MCP {name} pediu que você entre em uma página da web. O dani-dex não abre essa página para um servidor, então recusou o pedido. Abra {name} na Loja, Apps, entre e peça de novo ao agente.",
+    "O servidor MCP {name} pediu que você entre em uma página da web. O Dani Dex não abre essa página para um servidor, então recusou o pedido. Abra {name} na Loja, Apps, entre e peça de novo ao agente.",
   "error.backend.mcpServerRequestDeclined":
-    "O servidor MCP {name} pediu algo que o dani-dex não consegue mostrar, então o dani-dex recusou o pedido.",
+    "O servidor MCP {name} pediu algo que o Dani Dex não consegue mostrar, então o Dani Dex recusou o pedido.",
   "error.backend.mcpRequestDeclined":
-    "Um servidor MCP pediu algo que o dani-dex não consegue mostrar, então o dani-dex recusou o pedido.",
+    "Um servidor MCP pediu algo que o Dani Dex não consegue mostrar, então o Dani Dex recusou o pedido.",
   "error.backend.mcpOAuthProxyUnavailable":
-    "O dani-dex não conseguiu iniciar a conexão local de login para este servidor. Reinicie o dani-dex e tente novamente.",
+    "O Dani Dex não conseguiu iniciar a conexão local de login para este servidor. Reinicie o Dani Dex e tente novamente.",
   "error.backend.mcpOAuthSignInNeeded":
-    "O login neste servidor MCP terminou. O usuário precisa entrar novamente no dani-dex.",
+    "O login neste servidor MCP terminou. O usuário precisa entrar novamente no Dani Dex.",
   "error.backend.mcpOAuthRenewalFailed":
-    "O dani-dex não conseguiu renovar agora o login neste servidor MCP. O login continua salvo, e a próxima solicitação tentará de novo. Se o erro continuar, o usuário pode sair do servidor no dani-dex e entrar de novo.",
-  "error.backend.mcpServerUnreachable": "O dani-dex não conseguiu acessar o servidor. Verifique a URL e sua rede.",
+    "O Dani Dex não conseguiu renovar agora o login neste servidor MCP. O login continua salvo, e a próxima solicitação tentará de novo. Se o erro continuar, o usuário pode sair do servidor no Dani Dex e entrar de novo.",
+  "error.backend.mcpServerUnreachable": "O Dani Dex não conseguiu acessar o servidor. Verifique a URL e sua rede.",
   "error.backend.mcpLocalServerOff":
     "Nenhum servidor responde em {address} neste computador. Inicie o servidor ou ative-o no app que o executa e tente novamente.",
   "error.backend.mcpServerBlocked":
     "Este computador bloqueou a conexão com o servidor. Verifique seu firewall ou software de segurança e tente novamente.",
   "error.backend.mcpServerIncompatible":
     "Algo respondeu neste endereço, mas não como um servidor MCP por Streamable HTTP. Verifique a URL e atualize o app que executa o servidor.",
+  "error.backend.mcpServerKeyNotAccepted": "O servidor não aceitou a chave de API. Confira a chave e tente de novo.",
   "error.backend.mcpRemoteBridge":
-    "{reason} Este comando executa a ponte mcp-remote. Escolha Streamable HTTP com a URL {url} e o dani-dex faz o login para você.",
+    "{reason} Este comando executa a ponte mcp-remote. Escolha Streamable HTTP com a URL {url} e o Dani Dex faz o login para você.",
   "error.backend.oauthNotHttps": "O endpoint OAuth {origin} não usa https, por isso as credenciais não foram enviadas.",
   "error.backend.oauthTooManyRedirects": "O endpoint OAuth redirecionou vezes demais.",
   "error.backend.oauthRedirectOrigin":
@@ -400,14 +446,14 @@ export const messages = {
   "error.backend.promptAnswerMismatch": "Uma resposta não corresponde a uma pergunta ativa.",
   "error.backend.approvalInactive": "Esta aprovação não está mais ativa.",
   "error.backend.feedbackNeedsPhone":
-    "Só o app do dani-dex para celular pode enviar este relato, porque ele adiciona a versão e o registro de suporte do celular. Abra este chat no celular. Se você vir esta mensagem lá, atualize o app do celular.",
+    "Só o app do Dani Dex para celular pode enviar este relato, porque ele adiciona a versão e o registro de suporte do celular. Abra este chat no celular. Se você vir esta mensagem lá, atualize o app do celular.",
   "error.backend.takeoverInactive": "Este controle manual do navegador não está mais ativo.",
   "error.backend.authSubmitting": "O envio da autenticação já está em andamento.",
   "error.backend.apiKeyListFailed": "O dani-dex não conseguiu ler as chaves de API salvas.",
   "error.backend.apiKeySaveFailed": "O dani-dex não conseguiu salvar a chave de API. Tente novamente.",
   "error.backend.apiKeySaving": "A chave de API já está sendo salva.",
   "error.backend.apiKeyAnswerUnreadable":
-    "O dani-dex não conseguiu ler a chave de API. Digite uma chave de até 8.000 caracteres e escolha quem pode usá-la.",
+    "O Dani Dex não conseguiu ler a chave de API. Digite uma chave de até 8.000 caracteres e escolha quem pode usá-la.",
   "error.backend.authRequestInactive": "Esta solicitação de autenticação segura não está mais ativa.",
   "error.backend.secureAuthUnavailable": "A autenticação segura está indisponível.",
   "error.backend.browserUrlRequired": "É necessário informar uma URL para o navegador.",
@@ -430,6 +476,10 @@ export const messages = {
   "error.backend.browserProxySignInRefused": "O proxy {name} recusou o início de sessão, por isso a página não abriu.",
   "error.backend.browserSystemProxyFailed":
     "O proxy nas configurações do computador que executa o dani-dex não responde ou recusou a conexão, por isso a página não abriu. Verifique as configurações de proxy desse computador.",
+  "error.backend.browserSystemProxyOrSiteClosed":
+    "O site ou o proxy nas configurações do computador que executa o dani-dex fechou a conexão sem resposta, por isso a página não abriu. Se nenhum site abrir, verifique as configurações de proxy desse computador.",
+  "error.backend.browserProfileProxyOrSiteClosed":
+    "O site ou o proxy deste perfil do navegador fechou a conexão sem resposta, por isso a página não abriu. Se nenhum site abrir, verifique o proxy do perfil.",
   "error.backend.browserProxyComputerUnreachable":
     "O computador que este perfil usa não responde, por isso a página não abriu.",
   "error.backend.browserProxyComputerLocalAddress":
@@ -438,6 +488,8 @@ export const messages = {
     "O certificado de segurança deste site não é confiável, por isso a página não abriu.",
   "error.backend.browserLowMemory":
     "Este servidor está com pouca memória, por isso o navegador não pode abrir outra aba. Feche uma aba ou aguarde os outros agentes terminarem.",
+  "error.backend.browserNoMemory":
+    "Este servidor está quase sem memória, por isso o navegador não pode abrir uma aba agora. Aguarde os outros agentes terminarem e tente novamente.",
   "error.backend.browserOpenFailed": "Não foi possível abrir {url}: {reason}",
   "error.backend.popupSecureInput":
     "Pop-ups são bloqueados durante a entrada segura. Conclua ou cancele a entrada segura e tente novamente na página.",
@@ -466,7 +518,7 @@ export const messages = {
   "error.backend.mcpSignInAppUrl": "O app de login precisa de uma URL de servidor válida.",
   "error.backend.mcpSignInAppClientId": "Digite o ID do cliente do app de login.",
   "error.backend.mcpSignInAppIssuerChanged":
-    "O servidor de login deste servidor MCP mudou, então o dani-dex não enviou o app de login a ele. Se a mudança estiver correta, remova o app de login e adicione-o de novo.",
+    "O servidor de login deste servidor MCP mudou, então o Dani Dex não enviou o app de login a ele. Se a mudança estiver correta, remova o app de login e adicione-o de novo.",
   "error.backend.mcpSignInAppNoServer":
     "Salve este servidor MCP como servidor de URL antes de adicionar um app de login.",
   "error.backend.mcpSignInAppUnavailable": "Este computador não consegue guardar um app de login.",
@@ -502,6 +554,6 @@ export const messages = {
     "Este agente tem {count} tarefas abertas. Feche uma tarefa e depois inicie ou abra outra.",
   "error.backend.taskRemoteUnsupported": "As tarefas só estão disponíveis para agentes neste computador.",
   "error.backend.taskMessageFailed":
-    "O dani-dex não conseguiu enviar a mensagem para a tarefa. Tente novamente mais tarde.",
-  "error.backend.taskStartFailed": "O dani-dex não conseguiu iniciar a tarefa. Faça o trabalho neste turno.",
+    "O Dani Dex não conseguiu enviar a mensagem para a tarefa. Tente novamente mais tarde.",
+  "error.backend.taskStartFailed": "O Dani Dex não conseguiu iniciar a tarefa. Faça o trabalho neste turno.",
 } as const satisfies PartialTranslation<typeof source>;

@@ -24,6 +24,7 @@ export const messages = defineMessages("status.agent", {
   "status.agent.modelSwitchedForSpentBalance":
     "{previous} has no credits left. Switched to {model}. To use it again, add credits and then select it.",
   "status.agent.modelReturnedAfterError": "Switched back to {model} after the provider error.",
+  "status.agent.modelSwitchedForRemovedModel": "{previous} is no longer available. Switched to {model}.",
   "status.agent.marketplaceSuggested": "Suggested a Marketplace app: {app}.",
   "status.agent.settingShown": "Showed a setting: {setting}.",
   "status.agent.channelMemberAdded": "{agent} added {member} to the channel. {person} asked for it.",
@@ -36,6 +37,12 @@ export const messages = defineMessages("status.agent", {
   "status.agent.screenCaptureScreen": "Capture the main screen and send the image to the agent's model.",
   "status.agent.screenCaptureChannel":
     "The image shows in the channel {channel}, and each member of this server who reads the channel can see it.",
+  "status.agent.creditImageApproval": "Generate an image with {model}. This uses {credits} credits.",
+  "status.agent.creditVideoApproval": "Generate a video with {model}. This uses {credits} credits.",
+  "status.agent.creditMediaChannel":
+    "The result shows in the channel {channel}, and each member of this server who reads the channel can see it.",
+  "status.agent.creditsHoldBalance": "This uses {credits} credits, and the balance is {balance} credits.",
+  "status.agent.creditsHoldAgentsOff": "Agents on this server cannot use credits.",
   "status.agent.screenCapturePermissionNext": "macOS can then ask you to allow Screen Recording for dani-dex.",
   "status.agent.screenCaptureDisplay": "Capture the display {name} and send the image to the agent's model.",
   "status.agent.screenCaptureWindow": "Capture the window {name} and send the image to the agent's model.",
@@ -50,30 +57,47 @@ export const messages = defineMessages("status.agent", {
   "status.agent.sendIdea": "This becomes a public GitHub issue. Your name is not shown.",
   "status.agent.feedbackRecentErrors": "Recent errors in the chat:",
   "status.agent.feedbackSameAs": "Adds to issue #{issue}",
-  "status.agent.feedbackSent": "Sent to the dani-dex team: {title}",
+  "status.agent.feedbackSent": "Sent to the Dani Dex team: {title}",
   "status.agent.feedbackWithdrawn": "Removed from GitHub: {title}",
   "status.agent.feedbackWithdrawCommand": "Remove report #{issue} from GitHub",
   "status.agent.feedbackWithdrawReason":
     "Everyone loses access to this report on GitHub. You cannot undo this. To fix it, the agent can send a corrected report.",
   "status.agent.feedbackWithdrawing": "Removing your report from GitHub…",
   "status.agent.serverInstallCommand":
-    "Make a one-time command that installs dani-dex on another computer as the server {name} and signs it in to your account. The agent runs it there.",
+    "Make a one-time command that installs Dani Dex on another computer as the server {name} and signs it in to your account. The agent runs it there.",
   "status.agent.serverInstallCard": "Install command for the server {name}",
   "status.agent.browserProfileNamed":
     "Move {agents} to the browser profile {profile}. They get its sign-ins and cookies. Their open tabs close.",
-  "status.agent.commitCoAuthorOff": "Stop adding dani-dex as a co-author to the commits of all agents.",
-  "status.agent.commitCoAuthorOn": "Add dani-dex as a co-author to the commits of all agents again.",
+  "status.agent.commitCoAuthorOff": "Stop adding Dani Dex as a co-author to the commits of all agents.",
+  "status.agent.commitCoAuthorOn": "Add Dani Dex as a co-author to the commits of all agents again.",
   "status.agent.browserProfileNew":
     "Make the new browser profile {profile} and move {agents} to it. It has no sign-ins. Their open tabs close.",
   "status.agent.browserProfileShared":
     "Move {agents} to the shared browser profile. They get its sign-ins and cookies. Their open tabs close.",
   "status.agent.browserProfileOwn": "Give {agents} each a browser profile of its own. Their open tabs close.",
-  "status.agent.feedbackSending": "Sending your feedback to the dani-dex team…",
+  "status.agent.feedbackSending": "Sending your feedback to the Dani Dex team…",
   "status.agent.workflowDelete": "Delete the workflow {title} with its runs and versions. Its open steps stop.",
   "status.agent.deleteAgents": "Delete {agents} with their chats and files. You cannot undo this.",
   "status.agent.vaultCardFillFrames": "The card fields are in frames from {origins}.",
   "status.agent.linkCardFill":
     "Fill the one-time Link card {card} on {site}. You approved this payment in Link for {merchant}.",
+  "status.agent.nearSignatureReceived": "dani-dex received the signature. You can close this tab.",
+  "status.agent.nearSignatureUnknown": "dani-dex does not wait for this signature. Start it again in dani-dex.",
+  "status.agent.nearPayment": "Pay {amount} {symbol} to {recipient} from the crypto wallet, for {domain}: {reason}",
+  "status.agent.nearPaymentSending": "Paying {amount} for {domain}: {reason}",
+  "status.agent.nearPaymentPaid": "Paid {amount} for {domain}: {reason}",
+  "status.agent.nearPaymentNotPaid": "Not paid: {amount} for {domain}: {reason}",
+  "status.agent.nearPaymentUncertain": "Not confirmed: {amount} for {domain}: {reason}",
+  "status.agent.nearSummaryCreate": "All agents can pay up to {amount} USD a day. You can change it later in dani-dex.",
+  "status.agent.nearSummaryGrant": "Let this dani-dex app pay from the wallet for {days} days, within your rules.",
+  "status.agent.nearSummaryBudget": "Change the daily budget of the wallet to {amount} USD.",
+  "status.agent.nearSummaryAutoPay":
+    "Let dani-dex pay without your signature when a payment rule allows it. Other payments still ask you in the chat.",
+  "status.agent.nearSummaryManualPay":
+    "No payment rule is left. dani-dex asks for your signature for each payment again.",
+  "status.agent.nearSummaryPayment": "Approve the payment of {amount} to {recipient}.",
+  "status.agent.nearSummaryFreeze": "Agents cannot pay from this wallet until you resume payments.",
+  "status.agent.nearSummaryUnfreeze": "Agents can pay from this wallet again, within your rules.",
   "status.agent.screenCaptureProgress": "Asking to capture the screen…",
   "status.agent.screenCaptureReviewing": "Reviewing the screen capture…",
   "status.agent.browserOpening": "Opening a web page…",
@@ -81,6 +105,7 @@ export const messages = defineMessages("status.agent", {
   "status.agent.browserClicking": "Clicking on the web page…",
   "status.agent.browserTyping": "Typing on the web page…",
   "status.agent.browserActing": "Using the web page…",
+  "status.agent.browserPaying": "Sending the payment…",
   "status.agent.browserReviewing": "Reviewing the web page…",
   "status.agent.memoriesSearching": "Searching its memories…",
   "status.agent.chatsSearching": "Searching its past chats…",
@@ -123,9 +148,9 @@ export const messages = defineMessages("status.agent", {
   "status.agent.memoryChangesWithConflicts":
     "Memory: {saved} saved, {updated} updated, {forgotten} forgotten, {notChanged} not changed because another thread changed it first.",
   "status.agent.mcpServerAdd":
-    "Add the MCP server {name}: {target}. Every agent on this server gets its tools. dani-dex connects to it to test it.",
+    "Add the MCP server {name}: {target}. Every agent on this server gets its tools. Dani Dex connects to it to test it.",
   "status.agent.mcpServerChange":
-    "Change the MCP server {name} to {target}. Every agent on this server gets its tools. dani-dex connects to it to test it.",
+    "Change the MCP server {name} to {target}. Every agent on this server gets its tools. Dani Dex connects to it to test it.",
   "status.agent.mcpServerHeaders": "It also changes these headers: {names}.",
   "status.agent.mcpServerEnable": "Turn on the MCP server {name} for every agent on this server.",
   "status.agent.mcpServerDisable": "Turn off the MCP server {name} for every agent on this server.",
@@ -165,6 +190,8 @@ export const messages = defineMessages("status.agent", {
   "status.agent.nextStepContinues": "The agent stopped before its next step. It continues ({current} of {limit}).",
   "status.agent.planContinues": "The plan has open steps. The agent continues ({current} of {limit}).",
   "status.agent.planStopped": "The agent stopped with open steps in its plan. Send a message to continue.",
+  "status.agent.continuationLimitReached":
+    "The agent stopped before the request was done. It cannot continue by itself again. Send a message to continue.",
   "status.agent.compactionContinues":
     "The connection stopped while the agent compacted its context. The agent continues.",
   "status.agent.providerExitContinues": "The agent stopped before it finished its answer. The agent continues.",

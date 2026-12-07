@@ -18,7 +18,7 @@ export const messages = {
   "error.workflow.nodeUnsupported": "dani-dex'un bu sürümü görsel, dosya ve mesaj adımlarını henüz çalıştıramaz.",
   "error.workflow.interrupted": "Bu adım çalışırken dani-dex durdu. Adımı yeniden çalıştırın.",
   "error.workflow.agentMissing": "Bu adım için bir ajan seçin.",
-  "error.workflow.handoffFailed": "dani-dex bu adımı ajanına gönderemedi.",
+  "error.workflow.handoffFailed": "Dani Dex bu adımı ajanına gönderemedi.",
   "error.workflow.agentStepEnded": "Ajana giden mesaj, ajan yanıt vermeden kaldırıldı.",
   "error.workflow.agentStepStopped": "Ajan bu adımı yanıtlamadan durdu. Adımı yeniden çalıştırın.",
   "error.workflow.conditionUnclear": "Model evet ya da hayır yanıtı vermedi.",
@@ -45,11 +45,25 @@ export const messages = {
   "error.workflow.providerBusy": "Sağlayıcı meşgul. Birkaç dakika bekleyin, sonra adımı yeniden çalıştırın.",
   "error.workflow.providerOffline":
     "dani-dex sağlayıcıya ulaşamadı. İnternet bağlantısını kontrol edin, sonra adımı yeniden çalıştırın.",
+  "error.workflow.providerBilling":
+    "Hesapta kredi yok ya da plan bu modeli içermiyor. Planı kontrol edin ya da başka bir model seçin.",
+  "error.workflow.modelRefused": "Sağlayıcı bu hesap için bu modele izin vermiyor. Başka bir model seçin.",
+  "error.workflow.modelRefusedReason":
+    'Başka bir model seçin. Sağlayıcı bu hesap için bu modele izin vermiyor: "{reason}"',
+  "error.workflow.contentBlocked":
+    "Sağlayıcı girdiyi engelledi. Girdiyi ya da istemi değiştirin, sonra adımı yeniden çalıştırın.",
+  "error.workflow.inputTooLong": "Girdi bu model için çok uzun. Kısaltın ya da başka bir model seçin.",
+  "error.workflow.requestRefused": "Sağlayıcı bu adımı kabul etmedi. Başka bir model seçin.",
+  "error.workflow.requestRefusedReason": 'Başka bir model seçin. Sağlayıcı bu adımı kabul etmedi: "{reason}"',
+  "error.workflow.providerRefused":
+    'Başka bir model seçin ya da adımı yeniden çalıştırın. Sağlayıcının yanıtı: "{reason}"',
   "error.workflow.modelBusy": "Başka bir model isteği çalışıyor. Adımı birazdan yeniden çalıştırın.",
   "error.workflow.mediaFailed": "Model görseli veya videoyu oluşturamadı. Adımı yeniden çalıştırın.",
   "error.workflow.mediaNotMade": "Model görseli veya videoyu oluşturmadı. Modelin yanıtı: {answer}",
   "error.workflow.pictureMissing": "Görsel artık sunucuda değil. Yeniden gönderin.",
   "error.workflow.pictureType": "PNG, JPEG veya WebP görseli kullanın.",
+  "error.workflow.assetType":
+    "PNG, JPEG veya WebP görseli, MP4 veya MOV videosu ya da MP3, M4A, WAV, AAC, OGG veya FLAC ses dosyası kullanın.",
   "error.workflow.mediaInputMissing": "Önceki bir adımın görseli kullanılamıyor. O adımı yeniden çalıştırın.",
   "error.workflow.mediaEmptyRequest":
     "Bir açıklama yazın ya da bir metin veya görsel gelmesi için önceki adımları çalıştırın.",
@@ -63,7 +77,7 @@ export const messages = {
   "error.workflow.noDecision": "Bu adım bir karar beklemiyor.",
   "error.workflow.outputPlaceMissing": "Bu çıktı için bir mesajlaşma yeri seçin.",
   "error.workflow.outputChannelMissing": "Bu çıktı için bir kanal seçin.",
-  "error.workflow.outputChannelFailed": "dani-dex sonucu kanalda paylaşamadı. Adımı yeniden çalıştırın.",
+  "error.workflow.outputChannelFailed": "Dani Dex sonucu kanalda paylaşamadı. Adımı yeniden çalıştırın.",
   "error.workflow.discordNoMessage":
     "Bu çıktı, çalıştırmayı başlatan Discord mesajı üzerinde çalışır. Çalıştırmayı bir Discord anmasından başlatın veya Kanala gönder'i seçin.",
   "error.workflow.slackNoMessage":
@@ -73,7 +87,7 @@ export const messages = {
   "error.workflow.outputConnectionOff":
     "Bu çıktının mesajlaşma bağlantısı kapalı ya da kaldırılmış. Yeniden bir yer seçin.",
   "error.workflow.outputNotRunning": "Mesajlaşma bağlantısı şu anda çalışmıyor. Çalıştığında yeniden deneyin.",
-  "error.workflow.outputRefused": "Yer gönderiyi reddetti. dani-dex'un orada gönderi yapabildiğinden emin olun.",
+  "error.workflow.outputRefused": "Yer gönderiyi reddetti. Dani Dex'un orada gönderi yapabildiğinden emin olun.",
   "error.workflow.outputUncertain":
     "Gönderi yolda durdu. Bir kısmı yerde olabilir. Yeniden denemeden önce kontrol edin.",
   "error.workflow.tooLarge":
@@ -94,12 +108,12 @@ export const messages = {
   "error.workflow.githubChoseNothing": "Model bu depodan hiçbir etiket veya kişi seçmedi.",
   "error.workflow.githubNotConnected": "Bu iş akışını çalıştıran bilgisayarda GitHub'ı bağlayın.",
   "error.workflow.githubNoAccess":
-    "dani-dex GitHub Uygulaması bu depoyu veya öğeyi göremiyor. GitHub'ı açın ve uygulamaya erişim verin.",
+    "Dani Dex GitHub Uygulaması bu depoyu veya öğeyi göremiyor. GitHub'ı açın ve uygulamaya erişim verin.",
   "error.workflow.githubNoWrite":
-    "dani-dex GitHub Uygulaması bu depoyu değiştiremiyor. GitHub'ı açın ve uygulamaya erişim verin.",
+    "Dani Dex GitHub Uygulaması bu depoyu değiştiremiyor. GitHub'ı açın ve uygulamaya erişim verin.",
   "error.workflow.githubLocked": "Bu konuşma GitHub'da kilitli.",
   "error.workflow.githubRefused": "GitHub değişikliği reddetti: {detail}",
-  "error.workflow.githubUnreachable": "dani-dex GitHub'a ulaşamadı. Adımı yeniden çalıştırın.",
+  "error.workflow.githubUnreachable": "Dani Dex GitHub'a ulaşamadı. Adımı yeniden çalıştırın.",
   "error.workflow.githubUncertain":
     "Değişiklik yolda durdu. GitHub'da olabilir. Adımı yeniden çalıştırmadan önce orayı kontrol edin.",
   "error.workflow.githubNoEvent": "GitHub'da bu tetikleyicinin başladığı bir sorun veya çekme isteği yok.",
@@ -112,7 +126,7 @@ export const messages = {
     "Sunra giriş resimlerini yalnızca kişisel hesapla kullanır. Sunra'da kişisel hesabınızı seçin veya resim bağlantılarını kaldırın.",
   "error.workflow.sunraFailed": "Sunra dosyayı oluşturamadı: {reason}",
   "error.workflow.sunraTimeout":
-    "Sunra dosyayı zamanında bitirmedi. Adımı yeniden çalıştırmadan önce sunra.ai üzerindeki dani-dex projesine bakın.",
+    "Sunra dosyayı zamanında bitirmedi. Adımı yeniden çalıştırmadan önce sunra.ai üzerindeki Dani Dex projesine bakın.",
   "error.workflow.higgsfieldSignIn": "Higgsfield modellerini kullanmak için Uygulamalar'da Higgsfield'a giriş yapın.",
   "error.workflow.higgsfieldNoCredits":
     "Higgsfield hesabınızda yeterli kredi yok. higgsfield.ai/pricing adresinden kredi ekleyin, ardından adımı yeniden çalıştırın.",

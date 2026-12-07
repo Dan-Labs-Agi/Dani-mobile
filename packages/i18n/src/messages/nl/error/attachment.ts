@@ -13,14 +13,14 @@ export const messages = {
     "Geen app op deze computer heeft dit bestand geopend. Download het en open het daarna vanuit je bestandsbeheer.",
   "error.attachment.tooMany": "Kies maximaal {limit} bestanden.",
   "error.attachment.mediaUnsupported":
-    "Deze server ondersteunt geen MP3- of MOV-bijlagen. Werk dani-dex bij op de host en probeer het opnieuw.",
+    "Deze server ondersteunt geen MP3- of MOV-bijlagen. Werk Dani Dex bij op de host en probeer het opnieuw.",
   "error.attachment.emlUnsupported":
-    "Deze server ondersteunt geen EML-bijlagen. Werk dani-dex bij op de host en probeer het opnieuw.",
+    "Deze server ondersteunt geen EML-bijlagen. Werk Dani Dex bij op de host en probeer het opnieuw.",
   "error.attachment.zipUnsupported":
-    "Deze server ondersteunt geen ZIP-bijlagen. Werk dani-dex bij op de host en probeer het opnieuw.",
+    "Deze server ondersteunt geen ZIP-bijlagen. Werk Dani Dex bij op de host en probeer het opnieuw.",
   "error.attachment.mp4Unsupported":
-    "Deze server ondersteunt geen MP4-bijlagen. Werk dani-dex bij op de host en probeer het opnieuw.",
+    "Deze server ondersteunt geen MP4-bijlagen. Werk Dani Dex bij op de host en probeer het opnieuw.",
   "error.attachment.svgUnsupported":
-    "Deze server ondersteunt geen SVG-bijlagen. Werk dani-dex bij op de host en probeer het opnieuw.",
+    "Deze server ondersteunt geen SVG-bijlagen. Werk Dani Dex bij op de host en probeer het opnieuw.",
   "error.attachment.previewTooLarge": "Het bestand is groter dan de limiet van 100 MB.",
 } as const satisfies PartialTranslation<typeof source>;

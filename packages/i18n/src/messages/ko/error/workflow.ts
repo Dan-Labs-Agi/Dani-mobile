@@ -44,11 +44,23 @@ export const messages = {
   "error.workflow.providerBusy": "제공자가 바빠요. 몇 분 기다린 다음 단계를 다시 실행해 주세요.",
   "error.workflow.providerOffline":
     "dani-dex이 제공자에 연결할 수 없었어요. 인터넷 연결을 확인한 다음 단계를 다시 실행해 주세요.",
+  "error.workflow.providerBilling":
+    "계정에 크레딧이 없거나 요금제에 이 모델이 없어요. 요금제를 확인하거나 다른 모델을 골라 주세요.",
+  "error.workflow.modelRefused": "제공자가 이 계정에 이 모델을 허용하지 않아요. 다른 모델을 골라 주세요.",
+  "error.workflow.modelRefusedReason":
+    '다른 모델을 골라 주세요. 제공자가 이 계정에 이 모델을 허용하지 않아요: "{reason}"',
+  "error.workflow.contentBlocked": "제공자가 입력을 막았어요. 입력이나 프롬프트를 바꾼 다음 단계를 다시 실행해 주세요.",
+  "error.workflow.inputTooLong": "입력이 이 모델에 너무 길어요. 줄이거나 다른 모델을 골라 주세요.",
+  "error.workflow.requestRefused": "제공자가 이 단계를 받아들이지 않았어요. 다른 모델을 골라 주세요.",
+  "error.workflow.requestRefusedReason": '다른 모델을 골라 주세요. 제공자가 이 단계를 받아들이지 않았어요: "{reason}"',
+  "error.workflow.providerRefused": '다른 모델을 고르거나 단계를 다시 실행해 주세요. 제공자의 답: "{reason}"',
   "error.workflow.modelBusy": "다른 모델 요청이 실행 중이에요. 잠시 후 단계를 다시 실행해 주세요.",
   "error.workflow.mediaFailed": "모델이 이미지나 동영상을 만들 수 없었어요. 단계를 다시 실행해 주세요.",
   "error.workflow.mediaNotMade": "모델이 이미지나 동영상을 만들지 않았어요. 모델의 답변: {answer}",
   "error.workflow.pictureMissing": "이미지가 서버에 더 이상 없어요. 다시 보내 주세요.",
   "error.workflow.pictureType": "PNG, JPEG 또는 WebP 이미지를 사용해 주세요.",
+  "error.workflow.assetType":
+    "PNG, JPEG 또는 WebP 이미지, MP4 또는 MOV 동영상, 또는 MP3, M4A, WAV, AAC, OGG, FLAC 오디오 파일을 사용해 주세요.",
   "error.workflow.mediaInputMissing": "이전 단계의 이미지를 사용할 수 없어요. 그 단계를 다시 실행해 주세요.",
   "error.workflow.mediaEmptyRequest": "설명을 작성하거나 앞 단계를 실행해 텍스트나 이미지가 들어오게 해 주세요.",
   "error.workflow.mediaInputNotImage": "이 단계는 동영상이 아닌 이미지만 받아요. 동영상에서 오는 연결을 지워 주세요.",
@@ -89,9 +101,9 @@ export const messages = {
   "error.workflow.githubChoseNothing": "모델이 이 저장소의 레이블이나 사용자를 하나도 선택하지 않았어요.",
   "error.workflow.githubNotConnected": "이 워크플로를 실행하는 컴퓨터에서 GitHub를 연결하세요.",
   "error.workflow.githubNoAccess":
-    "dani-dex GitHub App이 이 저장소나 항목을 볼 수 없어요. GitHub를 열고 액세스 권한을 주세요.",
+    "Dani Dex GitHub App이 이 저장소나 항목을 볼 수 없어요. GitHub를 열고 액세스 권한을 주세요.",
   "error.workflow.githubNoWrite":
-    "dani-dex GitHub App이 이 저장소를 변경할 수 없어요. GitHub를 열고 액세스 권한을 주세요.",
+    "Dani Dex GitHub App이 이 저장소를 변경할 수 없어요. GitHub를 열고 액세스 권한을 주세요.",
   "error.workflow.githubLocked": "이 대화는 GitHub에서 잠겨 있어요.",
   "error.workflow.githubRefused": "GitHub가 변경을 거부했어요: {detail}",
   "error.workflow.githubUnreachable": "dani-dex이 GitHub에 연결하지 못했어요. 단계를 다시 실행해 주세요.",
@@ -107,7 +119,7 @@ export const messages = {
     "Sunra는 개인 계정에서만 입력 이미지를 사용합니다. Sunra에서 개인 계정을 선택하거나 이미지 연결을 제거하세요.",
   "error.workflow.sunraFailed": "Sunra가 파일을 만들지 못했습니다: {reason}",
   "error.workflow.sunraTimeout":
-    "Sunra가 제시간에 파일을 완성하지 못했습니다. 단계를 다시 실행하기 전에 sunra.ai의 dani-dex 프로젝트를 확인하세요.",
+    "Sunra가 제시간에 파일을 완성하지 못했습니다. 단계를 다시 실행하기 전에 sunra.ai의 Dani Dex 프로젝트를 확인하세요.",
   "error.workflow.higgsfieldSignIn": "Higgsfield 모델을 사용하려면 앱에서 Higgsfield에 로그인하세요.",
   "error.workflow.higgsfieldNoCredits":
     "Higgsfield 계정의 크레딧이 부족해요. higgsfield.ai/pricing에서 크레딧을 추가한 다음 단계를 다시 실행하세요.",

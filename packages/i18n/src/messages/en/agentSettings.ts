@@ -46,6 +46,7 @@ export const messages = defineMessages("agentSettings", {
     other: "You can add at most {count} folders",
   },
   "agentSettings.folders.browse.places": "Go to",
+  "agentSettings.folders.browse.path": "Folder path",
   "agentSettings.folders.browse.home": "Home folder",
   "agentSettings.folders.browse.parent": "Up to {folder}",
   "agentSettings.folders.browse.failed": "Could not open this folder.",
@@ -92,6 +93,7 @@ export const messages = defineMessages("agentSettings", {
   "agentSettings.backupModels.limited": "Usage limit reached · skipped",
   "agentSettings.backupModels.unavailable": "Not available now · skipped",
   "agentSettings.backupModels.withAccount": "{model} · {account}",
+  "agentSettings.backupModels.withProvider": "{model} · {provider}",
   "agentSettings.backupModels.note":
     "When a usage limit stops {name} after it starts to work, {name} continues the same work on the first available model in the order. It goes back to {model} when the limit ends, or 10 minutes after a provider error.",
   "agentSettings.groups.brain": "Brain",
@@ -123,17 +125,7 @@ export const messages = defineMessages("agentSettings", {
   "agentSettings.avatar.replaceImage": "Replace image",
   "agentSettings.avatar.uploadImage": "Upload image",
   "agentSettings.avatar.imageHint": "PNG, JPEG, GIF or WebP · square crop",
-  "agentSettings.avatar.resetToId": "Reset to ID",
   "agentSettings.avatar.shape": "Shape",
-  "agentSettings.avatar.shuffle": "Random face",
-  "agentSettings.avatar.style": "Avatar style",
-  "agentSettings.avatar.stylePlush": "Plush",
-  "agentSettings.avatar.styleFlat": "Flat",
-  "agentSettings.avatar.shapes": "Avatar shapes",
-  "agentSettings.avatar.shapeOption": "Shape {number}",
-  "agentSettings.avatar.eyes": "Eyes",
-  "agentSettings.avatar.eyesLabel": "Avatar eyes",
-  "agentSettings.avatar.eyesOption": "Eyes {number}",
   "agentSettings.avatar.color": "Color",
   "agentSettings.avatar.colorLabel": "Avatar color",
   "agentSettings.avatar.autoColor": "Automatic avatar color",
@@ -153,7 +145,7 @@ export const messages = defineMessages("agentSettings", {
   "agentSettings.runtime.fullAccessNote":
     "The agent runs with full computer access from its workspace and the shared folder.",
   "agentSettings.runtime.askNote":
-    "It asks you before it uses a Dani Dex tool or publishes a site, and when its provider asks for approval.",
+    "It asks you before it uses an Dani Dex tool or publishes a site, and when its provider asks for approval.",
   "agentSettings.runtime.fullNote": "It acts without asking, except for questions it puts to you.",
 
   "agentSettings.access.workspace": "Workspace only",
@@ -192,6 +184,9 @@ export const messages = defineMessages("agentSettings", {
     "All messages and files of this chat go from Dani Dex, and the agent forgets them. You cannot undo this. Side threads, instructions, model, tools, memories, workspace, and browser do not change.",
   "agentSettings.deleteHistory.confirm": "Delete history",
   "agentSettings.deleteHistory.failed": "Could not delete the history.",
+  "agentSettings.deleteAgent.title": "Delete agent",
+  "agentSettings.deleteAgent.description": "The agent, its chat, memories, routines, and workspace go from dani-dex.",
+  "agentSettings.deleteAgent.button": "Delete",
 
   "agentSettings.fullAccess.title": "Give this agent full access?",
   "agentSettings.fullAccess.askTitle": "Let this agent work outside its workspace?",

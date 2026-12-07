@@ -43,13 +43,14 @@ export const messages = {
   "agentSettings.folders.inShared": "{folder} está en la carpeta compartida, así que {agent} ya puede modificarla",
   "agentSettings.folders.inFolder": "{folder} está en {parent}, que ya está añadida",
   "agentSettings.folders.protected":
-    "No puedes añadir {folder}: contiene datos de dani-dex o archivos de otros agentes",
+    "No puedes añadir {folder}: contiene datos de Dani Dex o archivos de otros agentes",
   "agentSettings.folders.missing": "{folder} no es una carpeta de este equipo",
   "agentSettings.folders.limit": {
     one: "Puedes añadir {count} carpeta como máximo",
     other: "Puedes añadir {count} carpetas como máximo",
   },
   "agentSettings.folders.browse.places": "Ir a",
+  "agentSettings.folders.browse.path": "Ruta de la carpeta",
   "agentSettings.folders.browse.home": "Carpeta de inicio",
   "agentSettings.folders.browse.parent": "Subir a {folder}",
   "agentSettings.folders.browse.failed": "No se puede abrir esta carpeta.",
@@ -96,6 +97,7 @@ export const messages = {
   "agentSettings.backupModels.limited": "Límite de uso alcanzado · omitido",
   "agentSettings.backupModels.unavailable": "No disponible ahora · omitido",
   "agentSettings.backupModels.withAccount": "{model} · {account}",
+  "agentSettings.backupModels.withProvider": "{model} · {provider}",
   "agentSettings.backupModels.note":
     "Si un límite de uso detiene a {name} después de empezar a trabajar, {name} continúa el mismo trabajo con el primer modelo disponible del orden. Vuelve a {model} cuando termina el límite, o 10 minutos después de un error del proveedor.",
   "agentSettings.groups.brain": "Cerebro",
@@ -125,17 +127,7 @@ export const messages = {
   "agentSettings.avatar.replaceImage": "Reemplazar imagen",
   "agentSettings.avatar.uploadImage": "Subir imagen",
   "agentSettings.avatar.imageHint": "PNG, JPEG, GIF o WebP · recorte cuadrado",
-  "agentSettings.avatar.resetToId": "Restablecer según ID",
   "agentSettings.avatar.shape": "Forma",
-  "agentSettings.avatar.shuffle": "Cara al azar",
-  "agentSettings.avatar.style": "Estilo del avatar",
-  "agentSettings.avatar.stylePlush": "Peluche",
-  "agentSettings.avatar.styleFlat": "Plano",
-  "agentSettings.avatar.shapes": "Formas del avatar",
-  "agentSettings.avatar.shapeOption": "Forma {number}",
-  "agentSettings.avatar.eyes": "Ojos",
-  "agentSettings.avatar.eyesLabel": "Ojos del avatar",
-  "agentSettings.avatar.eyesOption": "Ojos {number}",
   "agentSettings.avatar.color": "Color",
   "agentSettings.avatar.colorLabel": "Color del avatar",
   "agentSettings.avatar.autoColor": "Color automático del avatar",
@@ -154,7 +146,7 @@ export const messages = {
   "agentSettings.runtime.fullAccessNote":
     "El agente se ejecuta con acceso completo al equipo desde su espacio de trabajo y la carpeta compartida.",
   "agentSettings.runtime.askNote":
-    "Te pregunta antes de usar una herramienta de dani-dex o publicar un sitio, y cuando su proveedor pide aprobación.",
+    "Te pregunta antes de usar una herramienta de Dani Dex o publicar un sitio, y cuando su proveedor pide aprobación.",
   "agentSettings.runtime.fullNote": "Actúa sin preguntar, salvo las preguntas que te haga.",
   "agentSettings.access.workspace": "Solo espacio de trabajo",
   "agentSettings.access.ask": "Preguntar antes",
@@ -188,9 +180,13 @@ export const messages = {
   "agentSettings.deleteHistory.button": "Eliminar",
   "agentSettings.deleteHistory.confirmTitle": "¿Eliminar el historial del chat con {name}?",
   "agentSettings.deleteHistory.confirmDescription":
-    "Todos los mensajes y archivos de este chat se eliminan de dani-dex y el agente los olvida. No se puede deshacer. Los hilos secundarios, las instrucciones, el modelo, las herramientas, las memorias, el espacio de trabajo y el navegador no cambian.",
+    "Todos los mensajes y archivos de este chat se eliminan de Dani Dex y el agente los olvida. No se puede deshacer. Los hilos secundarios, las instrucciones, el modelo, las herramientas, las memorias, el espacio de trabajo y el navegador no cambian.",
   "agentSettings.deleteHistory.confirm": "Eliminar historial",
   "agentSettings.deleteHistory.failed": "No se pudo eliminar el historial.",
+  "agentSettings.deleteAgent.title": "Eliminar agente",
+  "agentSettings.deleteAgent.description":
+    "El agente, su chat, sus recuerdos, sus rutinas y su espacio de trabajo se eliminan de dani-dex.",
+  "agentSettings.deleteAgent.button": "Eliminar",
   "agentSettings.fullAccess.title": "¿Dar acceso completo a este agente?",
   "agentSettings.fullAccess.askTitle": "¿Dejar que este agente trabaje fuera de su espacio de trabajo?",
   "agentSettings.fullAccess.description":
@@ -229,7 +225,7 @@ export const messages = {
   "agentSettings.runtime.workspaceEnforcedClaude":
     "Una edición de archivo fuera te pedirá permiso primero. Un comando no puede escribir fuera.",
   "agentSettings.runtime.workspaceUnlimited":
-    "El uso del equipo y el navegador de dani-dex no están limitados; puedes desactivar el uso del equipo a continuación.",
+    "El uso del equipo y el navegador de Dani Dex no están limitados; puedes desactivar el uso del equipo a continuación.",
   "agentSettings.computerUse.title": "Uso del equipo",
   "agentSettings.computerUse.description": "Permitir que este agente controle apps en este equipo",
   "agentSettings.automation.title": "Scripts locales",
@@ -240,7 +236,7 @@ export const messages = {
     "Permite que el agente inicie un chat nuevo cuando su chat sea largo. Antes guarda notas.",
   "agentSettings.quickAcknowledgement.title": "Mostrar el plan antes de tareas largas",
   "agentSettings.quickAcknowledgement.description": "Antes de una tarea larga, el agente muestra su plan.",
-  "agentSettings.builtinMemory.title": "Memoria de dani-dex",
+  "agentSettings.builtinMemory.title": "Memoria de Dani Dex",
   "agentSettings.builtinMemory.description":
     "El agente guarda y lee sus propios recuerdos. Desactívala para usar solo una app de memoria, como Mem0. Los recuerdos guardados se mantienen.",
   "agentSettings.browserProfile.label": "Perfil del navegador",

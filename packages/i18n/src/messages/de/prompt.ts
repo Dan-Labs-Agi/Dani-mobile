@@ -26,7 +26,7 @@ export const messages = {
   "prompt.approval.alwaysAllow": "Immer erlauben",
   "prompt.approval.deny": "Ablehnen",
   "prompt.approval.cut":
-    "Diese Karte zeigt nur den Anfang der Anfrage und bietet daher nur Ablehnen an. Wenn Erlauben nicht bald erscheint, aktualisiere dani-dex auf dem Server.",
+    "Diese Karte zeigt nur den Anfang der Anfrage und bietet daher nur Ablehnen an. Wenn Erlauben nicht bald erscheint, aktualisiere Dani Dex auf dem Server.",
   "prompt.approval.report.bugHeadline": "Einen Fehler gefunden? Lass ihn uns beheben.",
   "prompt.approval.report.ideaHeadline": "Eine Idee? Lass sie uns umsetzen.",
   "prompt.approval.report.dontSend": "Nicht jetzt",
@@ -45,7 +45,7 @@ export const messages = {
   "prompt.browser.title.pending": "Schließe den Schritt auf {host} ab",
   "prompt.browser.cancelled": "Abgebrochen",
   "prompt.browser.reload":
-    "dani-dex konnte das Passwort oder den Code nicht vollständig eingeben. Prüfe die Seite und gib ein, was fehlt. Schließe die Anmeldung ab und lade die Browserseite neu, bevor du „Fertig“ wählst. Die Seitenprüfung bleibt gesperrt, bis die Seite neu geladen wurde.",
+    "Dani Dex konnte das Passwort oder den Code nicht vollständig eingeben. Prüfe die Seite und gib ein, was fehlt. Schließe die Anmeldung ab und lade die Browserseite neu, bevor du „Fertig“ wählst. Die Seitenprüfung bleibt gesperrt, bis die Seite neu geladen wurde.",
   "prompt.browser.continuing": "{name} fährt fort.",
   "prompt.browser.cancelledBody": "Der Browserschritt wurde abgebrochen.",
   "prompt.browser.pendingBody":
@@ -58,7 +58,7 @@ export const messages = {
   "prompt.browser.signInBlocked.title": "{host} hat die Anmeldung von {server} blockiert",
   "prompt.browser.signInBlocked.cancelledTitle": "Anmeldung bei {host} abgebrochen",
   "prompt.browser.signInBlocked.body":
-    "Melde dich auf diesem Computer an. dani-dex sendet nur die Anmeldung für {host} an {server}, und {name} fährt fort.",
+    "Melde dich auf diesem Computer an. Dani Dex sendet nur die Anmeldung für {host} an {server}, und {name} fährt fort.",
   "prompt.browser.signInBlocked.desktopBody":
     "{host} akzeptiert keine Anmeldung vom Server. Öffne diesen Chat in der dani-dex-Desktop-App auf deinem Computer und melde dich dort an. Dann fährt {name} fort.",
   "prompt.browser.signInBlocked.cancelledBody": "Die Anmeldung wurde abgebrochen.",
@@ -66,4 +66,50 @@ export const messages = {
   "prompt.browser.signInBlocked.waitingButton": "Warten auf die Anmeldung…",
   "prompt.browser.signInBlocked.page": "{host} auf {server}",
   "prompt.inputRequiredAnnouncement": "Eingabe erforderlich. {question}",
+  "prompt.mediaApproval.imageTitle": "Bild erstellen",
+  "prompt.mediaApproval.videoTitle": "Video erstellen",
+  "prompt.mediaApproval.imageModel": "Bildmodell",
+  "prompt.mediaApproval.videoModel": "Videomodell",
+  "prompt.mediaApproval.duration": "Dauer",
+  "prompt.mediaApproval.seconds": "{count} s",
+  "prompt.mediaApproval.aspect": "Seitenverhältnis",
+  "prompt.mediaApproval.resolution": "Auflösung",
+  "prompt.mediaApproval.sound": "Ton",
+  "prompt.mediaApproval.noSound": "Kein Ton",
+  "prompt.mediaApproval.agentPick": "Wahl von {agent}",
+  "prompt.mediaApproval.agentPickUnnamed": "Wahl des Agenten",
+  "prompt.mediaApproval.default": "Standard",
+  "prompt.mediaApproval.setDefault": "Als Standard festlegen",
+  "prompt.mediaApproval.perImage": "pro Bild",
+  "prompt.mediaApproval.forSeconds": "für {count} s",
+  "prompt.mediaApproval.freeCredits": "Gratis-Credits",
+  "prompt.mediaApproval.paidOnly": "Nur bezahlte Credits",
+  "prompt.mediaApproval.defaultFailed": "Das Standardmodell konnte nicht gespeichert werden. Versuche es erneut.",
+  "prompt.creditsHold.needMore": "Ich brauche mehr Credits",
+  "prompt.creditsHold.cannotUse": "Ich kann keine Credits verwenden",
+  "prompt.creditsHold.thanks": "Danke!",
+  "prompt.creditsHold.ready": "Ich mache jetzt weiter.",
+  "prompt.creditsHold.imagesCost": {
+    one: "Dieses Bild kostet {cost}. Du hast {balance}.",
+    other: "Diese {count} Bilder kosten {cost}. Du hast {balance}.",
+  },
+  "prompt.creditsHold.videosCost": {
+    one: "Dieses Video kostet {cost}. Du hast {balance}.",
+    other: "Diese {count} Videos kosten {cost}. Du hast {balance}.",
+  },
+  "prompt.creditsHold.mixedCost": "Diese Bilder und Videos kosten {cost}. Du hast {balance}.",
+  "prompt.creditsHold.agentsOffAdmin":
+    "Agenten auf diesem Server können keine Credits verwenden. Schalte das ein, um fortzufahren.",
+  "prompt.creditsHold.agentsOffMember":
+    "Agenten auf diesem Server können keine Credits verwenden. Bitte einen Eigentümer oder Admin des Servers, es einzuschalten.",
+  "prompt.creditsHold.dontAsk": "Nicht mehr fragen",
+  "prompt.creditsHold.skip": "Überspringen",
+  "prompt.creditsHold.turnOn": "Einschalten",
+  "prompt.creditsHold.dontAskServer": "Agenten auf diesem Server fragen keine Mitglieder mehr nach Credits.",
+  "prompt.creditsHold.dontAskMember":
+    "Agenten fragen nur dich nicht mehr nach Credits. Andere Mitglieder bekommen diese Anfragen weiter.",
+  "prompt.creditsHold.mutedServer": "Agenten auf diesem Server fragen nicht mehr nach Credits",
+  "prompt.creditsHold.mutedServerUndo":
+    "Um diese Anfragen wieder zu bekommen, schalte „{setting}“ in den Servereinstellungen ein.",
+  "prompt.creditsHold.mutedMember": "Agenten fragen dich nicht mehr nach Credits",
 } as const satisfies PartialTranslation<typeof source>;

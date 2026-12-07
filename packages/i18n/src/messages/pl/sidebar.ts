@@ -37,6 +37,9 @@ export const messages = {
   "sidebar.filter.allFolders": "Wszystkie foldery",
   "sidebar.filter.clear": "Wyczyść filtry",
   "sidebar.filter.noMatch": "Żaden czat nie pasuje do tych filtrów",
+  "sidebar.tabs.label": "Karty czatów",
+  "sidebar.tabs.all": "Wszystkie",
+  "sidebar.tabs.edit": "Edytuj karty",
   "sidebar.order.title": "Sortuj czaty",
   "sidebar.order.manual": "Ręcznie",
   "sidebar.order.recent": "Ostatnia aktywność",
@@ -208,7 +211,7 @@ export const messages = {
   "sidebar.delete.pending": "Usuwanie…",
   "sidebar.delete.title": "Usunąć {name}?",
   "sidebar.delete.agentDescription":
-    "To usunie agenta i jego rozmowę dani-dex z aplikacji. Jego kolejka, wspomnienia, rutyny i obszar roboczy zostaną usunięte. Historia przechowywana osobno przez połączonego dostawcę CLI nie zostanie usunięta.",
+    "To usunie agenta i jego rozmowę Dani Dex z aplikacji. Jego kolejka, wspomnienia, rutyny i obszar roboczy zostaną usunięte. Historia przechowywana osobno przez połączonego dostawcę CLI nie zostanie usunięta.",
   "sidebar.delete.channelDescription":
     "To zatrzyma kanał. Jego historia zostanie w sekcji „Usunięte kanały” tylko do podglądu. Można go stamtąd przywrócić. Agenci należący do kanału zostaną zachowani.",
   "sidebar.delete.sectionDescription":
@@ -226,6 +229,9 @@ export const messages = {
   "sidebar.mobileApp.iphone": "iPhone",
   "sidebar.mobileApp.android": "Android",
   "sidebar.mobileApp.dismiss": "Zamknij ogłoszenie o aplikacji mobilnej",
+  "sidebar.chromeExtension.title": "Twoi agenci w Chrome",
+  "sidebar.chromeExtension.add": "Dodaj do Chrome",
+  "sidebar.chromeExtension.dismiss": "Zamknij ogłoszenie o rozszerzeniu Chrome",
   "sidebar.storage.lowTitle": "Pamięć prawie pełna",
   "sidebar.storage.fullTitle": "Pamięć pełna",
   "sidebar.storage.body": "Zajęto {used} z {total} na {server}.",
@@ -249,6 +255,6 @@ export const messages = {
   "sidebar.community.title": "Dosiądź się.",
   "sidebar.community.body": "W przyszłości AI jest miejsce dla Ciebie. Dołącz do społeczności na Discordzie i X.",
   "sidebar.community.joinDiscord": "Dołącz do Discorda",
-  "sidebar.community.followX": "Obserwuj dani-dex na X",
+  "sidebar.community.followX": "Obserwuj Dani Dex na X",
   "sidebar.community.dismiss": "Zamknij zaproszenie do społeczności",
 } as const satisfies PartialTranslation<typeof source>;

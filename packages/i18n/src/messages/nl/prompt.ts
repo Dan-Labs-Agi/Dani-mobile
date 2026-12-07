@@ -26,7 +26,7 @@ export const messages = {
   "prompt.approval.alwaysAllow": "Altijd toestaan",
   "prompt.approval.deny": "Weigeren",
   "prompt.approval.cut":
-    "Deze kaart toont alleen het begin van het verzoek en biedt daarom alleen Weigeren. Verschijnt Toestaan niet snel, werk dani-dex dan bij op de server.",
+    "Deze kaart toont alleen het begin van het verzoek en biedt daarom alleen Weigeren. Verschijnt Toestaan niet snel, werk Dani Dex dan bij op de server.",
   "prompt.approval.report.bugHeadline": "Een bug gevonden? Laten we hem oplossen.",
   "prompt.approval.report.ideaHeadline": "Een idee? Laten we het waarmaken.",
   "prompt.approval.report.dontSend": "Niet nu",
@@ -45,7 +45,7 @@ export const messages = {
   "prompt.browser.title.pending": "Voltooi de stap op {host}",
   "prompt.browser.cancelled": "Geannuleerd",
   "prompt.browser.reload":
-    "dani-dex kon het wachtwoord of de code niet helemaal invullen. Controleer de pagina en vul in wat ontbreekt. Rond het inloggen af en laad daarna de browserpagina opnieuw voordat je “Ik ben klaar” kiest. De pagina kan pas weer worden geïnspecteerd nadat ze opnieuw is geladen.",
+    "Dani Dex kon het wachtwoord of de code niet helemaal invullen. Controleer de pagina en vul in wat ontbreekt. Rond het inloggen af en laad daarna de browserpagina opnieuw voordat je “Ik ben klaar” kiest. De pagina kan pas weer worden geïnspecteerd nadat ze opnieuw is geladen.",
   "prompt.browser.continuing": "{name} gaat verder.",
   "prompt.browser.cancelledBody": "De browserstap is geannuleerd.",
   "prompt.browser.pendingBody":
@@ -58,7 +58,7 @@ export const messages = {
   "prompt.browser.signInBlocked.title": "{host} heeft het inloggen vanaf {server} geblokkeerd",
   "prompt.browser.signInBlocked.cancelledTitle": "Inloggen bij {host} geannuleerd",
   "prompt.browser.signInBlocked.body":
-    "Log in op deze computer. dani-dex stuurt alleen de inloggegevens van {host} naar {server}, en {name} gaat verder.",
+    "Log in op deze computer. Dani Dex stuurt alleen de inloggegevens van {host} naar {server}, en {name} gaat verder.",
   "prompt.browser.signInBlocked.desktopBody":
     "{host} accepteert geen aanmelding vanaf de server. Open deze chat in de dani-dex-desktopapp op je computer en log daar in. Daarna gaat {name} verder.",
   "prompt.browser.signInBlocked.cancelledBody": "Het inloggen is geannuleerd.",
@@ -66,4 +66,50 @@ export const messages = {
   "prompt.browser.signInBlocked.waitingButton": "Wachten op inloggen…",
   "prompt.browser.signInBlocked.page": "{host} op {server}",
   "prompt.inputRequiredAnnouncement": "Input vereist. {question}",
+  "prompt.mediaApproval.imageTitle": "Afbeelding maken",
+  "prompt.mediaApproval.videoTitle": "Video maken",
+  "prompt.mediaApproval.imageModel": "Afbeeldingsmodel",
+  "prompt.mediaApproval.videoModel": "Videomodel",
+  "prompt.mediaApproval.duration": "Duur",
+  "prompt.mediaApproval.seconds": "{count} s",
+  "prompt.mediaApproval.aspect": "Beeldverhouding",
+  "prompt.mediaApproval.resolution": "Resolutie",
+  "prompt.mediaApproval.sound": "Geluid",
+  "prompt.mediaApproval.noSound": "Geen geluid",
+  "prompt.mediaApproval.agentPick": "Keuze van {agent}",
+  "prompt.mediaApproval.agentPickUnnamed": "Keuze van de agent",
+  "prompt.mediaApproval.default": "Standaard",
+  "prompt.mediaApproval.setDefault": "Als standaard instellen",
+  "prompt.mediaApproval.perImage": "per afbeelding",
+  "prompt.mediaApproval.forSeconds": "voor {count} s",
+  "prompt.mediaApproval.freeCredits": "Gratis credits",
+  "prompt.mediaApproval.paidOnly": "Alleen betaalde credits",
+  "prompt.mediaApproval.defaultFailed": "Kan het standaardmodel niet opslaan. Probeer het opnieuw.",
+  "prompt.creditsHold.needMore": "Ik heb meer credits nodig",
+  "prompt.creditsHold.cannotUse": "Ik kan geen credits gebruiken",
+  "prompt.creditsHold.thanks": "Bedankt!",
+  "prompt.creditsHold.ready": "Ik ga nu verder.",
+  "prompt.creditsHold.imagesCost": {
+    one: "Deze afbeelding kost {cost}. Je hebt {balance}.",
+    other: "Deze {count} afbeeldingen kosten {cost}. Je hebt {balance}.",
+  },
+  "prompt.creditsHold.videosCost": {
+    one: "Deze video kost {cost}. Je hebt {balance}.",
+    other: "Deze {count} video's kosten {cost}. Je hebt {balance}.",
+  },
+  "prompt.creditsHold.mixedCost": "Deze afbeeldingen en video's kosten {cost}. Je hebt {balance}.",
+  "prompt.creditsHold.agentsOffAdmin":
+    "Agents op deze server kunnen geen credits gebruiken. Zet dit aan om door te gaan.",
+  "prompt.creditsHold.agentsOffMember":
+    "Agents op deze server kunnen geen credits gebruiken. Vraag een eigenaar of beheerder van de server om dit aan te zetten.",
+  "prompt.creditsHold.dontAsk": "Niet meer vragen",
+  "prompt.creditsHold.skip": "Overslaan",
+  "prompt.creditsHold.turnOn": "Aanzetten",
+  "prompt.creditsHold.dontAskServer": "Agents op deze server vragen geen enkel lid meer om credits.",
+  "prompt.creditsHold.dontAskMember":
+    "Agents vragen alleen jou niet meer om credits. Andere leden krijgen deze verzoeken nog wel.",
+  "prompt.creditsHold.mutedServer": "Agents op deze server vragen niet meer om credits",
+  "prompt.creditsHold.mutedServerUndo":
+    "Zet „{setting}” aan in de serverinstellingen om deze verzoeken weer te krijgen.",
+  "prompt.creditsHold.mutedMember": "Agents vragen jou niet meer om credits",
 } as const satisfies PartialTranslation<typeof source>;

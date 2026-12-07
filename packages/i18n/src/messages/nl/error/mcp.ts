@@ -11,17 +11,17 @@ export const messages = {
   "error.mcp.signInFileUnreadable": "Het MCP-inlogbestand is onleesbaar.",
   "error.mcp.signInFileTooLarge": "Het MCP-inlogbestand is te groot.",
   "error.mcp.unsupported": "Deze server ondersteunt geen MCP-servers.",
-  "error.mcp.signInOnHost": "Inloggen bij een MCP-server werkt alleen in dani-dex op de hostcomputer.",
+  "error.mcp.signInOnHost": "Inloggen bij een MCP-server werkt alleen in Dani Dex op de hostcomputer.",
   "error.mcp.signInPageOnServer":
     "Deze inlogpagina opent alleen op de server. Vraag een eigenaar of beheerder van de server om in te loggen.",
   "error.mcp.signInPageOnServerSwitch":
     "Deze inlogpagina opent alleen op de server. Wissel naar deze server en kies daarna opnieuw Inloggen.",
-  "error.mcp.signInAppUnsupported": "Deze server ondersteunt geen inlogapps. Werk dani-dex bij op de host.",
-  "error.mcp.redirectRelayed": "dani-dex heeft de inlog naar de server gestuurd. Je kunt dit venster sluiten.",
+  "error.mcp.signInAppUnsupported": "Deze server ondersteunt geen inlogapps. Werk Dani Dex bij op de host.",
+  "error.mcp.redirectRelayed": "Dani Dex heeft de inlog naar de server gestuurd. Je kunt dit venster sluiten.",
   "error.mcp.relayEnded": "Deze inlog is afgelopen. Start opnieuw.",
   "error.mcp.signInLinkNotReady": "De aanmeldpagina is nog niet open. Probeer het zo opnieuw.",
   "error.mcp.relayNoState":
-    "De inlogpagina van de server beschermt het terugkeeradres niet, dus dani-dex opent hem niet op deze computer.",
+    "De inlogpagina van de server beschermt het terugkeeradres niet, dus Dani Dex opent hem niet op deze computer.",
   "error.mcp.relayAddressInvalid":
     "Dit is niet het adres aan het einde van deze inlog. Kopieer het volledige adres uit de browser.",
 } as const satisfies PartialTranslation<typeof source>;

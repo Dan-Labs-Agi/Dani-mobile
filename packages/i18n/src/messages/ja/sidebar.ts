@@ -27,6 +27,9 @@ export const messages = {
   "sidebar.filter.allFolders": "すべてのフォルダー",
   "sidebar.filter.clear": "フィルターをクリア",
   "sidebar.filter.noMatch": "このフィルターに一致するチャットはありません",
+  "sidebar.tabs.label": "チャットのタブ",
+  "sidebar.tabs.all": "すべて",
+  "sidebar.tabs.edit": "タブを編集",
   "sidebar.order.title": "チャットの並べ替え",
   "sidebar.order.manual": "手動",
   "sidebar.order.recent": "最近のアクティビティ",
@@ -138,7 +141,7 @@ export const messages = {
   "sidebar.delete.pending": "削除中…",
   "sidebar.delete.title": "{name} を削除しますか？",
   "sidebar.delete.agentDescription":
-    "エージェントとその dani-dex の会話をアプリから削除します。キュー、メモリー、ルーティン、ワークスペースも削除されます。接続した CLI プロバイダーが別に保存している履歴は削除されません。",
+    "エージェントとその Dani Dex の会話をアプリから削除します。キュー、メモリー、ルーティン、ワークスペースも削除されます。接続した CLI プロバイダーが別に保存している履歴は削除されません。",
   "sidebar.delete.channelDescription":
     "チャンネルを停止します。履歴は「削除済みのチャンネル」にプレビュー専用で残ります。そこから復元できます。メンバーのエージェントは残ります。",
   "sidebar.delete.sectionDescription":
@@ -156,6 +159,9 @@ export const messages = {
   "sidebar.mobileApp.iphone": "iPhone",
   "sidebar.mobileApp.android": "Android",
   "sidebar.mobileApp.dismiss": "モバイルアプリのお知らせを閉じる",
+  "sidebar.chromeExtension.title": "エージェントを Chrome で",
+  "sidebar.chromeExtension.add": "Chrome に追加",
+  "sidebar.chromeExtension.dismiss": "Chrome 拡張機能のお知らせを閉じる",
   "sidebar.storage.lowTitle": "ストレージがほぼいっぱいです",
   "sidebar.storage.fullTitle": "ストレージがいっぱいです",
   "sidebar.storage.body": "{server} で {total} 中 {used} を使用中です。",
@@ -181,6 +187,6 @@ export const messages = {
   "sidebar.community.title": "どうぞ、席へ。",
   "sidebar.community.body": "AI の未来に、あなたの居場所があります。Discord と X のコミュニティに参加しましょう。",
   "sidebar.community.joinDiscord": "Discord に参加",
-  "sidebar.community.followX": "X で dani-dex をフォロー",
+  "sidebar.community.followX": "X で Dani Dex をフォロー",
   "sidebar.community.dismiss": "コミュニティへの招待を閉じる",
 } as const satisfies PartialTranslation<typeof source>;

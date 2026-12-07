@@ -17,7 +17,7 @@ export const messages = defineMessages("menu", {
   "menu.quitHint": "Hold ⌘Q or press it twice to quit",
   "menu.closeWorkingTitle": { one: "{count} agent is still working", other: "{count} agents are still working" },
   "menu.closeWorkingBody":
-    "If you quit Dani Dex, the agents stop. Keep it running to let them finish. To show the window again, open dani-dex.",
+    "If you quit Dani Dex, the agents stop. Keep it running to let them finish. To show the window again, open Dani Dex.",
   "menu.closeKeepRunning": "Keep Running",
   "menu.trayOpen": "Open Dani Dex",
   "menu.trayQuit": "Quit Dani Dex",
