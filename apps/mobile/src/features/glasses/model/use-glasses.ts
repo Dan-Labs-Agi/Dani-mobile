@@ -1,5 +1,10 @@
-import { useCallback, useEffect, useState } from "react";
+import { useCallback, useEffect, useRef, useState } from "react";
 import { type Permission, PermissionsAndroid } from "react-native";
+import {
+  useMobileWorkspaceActions,
+  useMobileWorkspaceSelector,
+} from "@/features/workspace/context/mobile-workspace-context";
+import { showsOnline } from "@/features/workspace/model/server-status";
 import { type GlassesSettingsInput, type GlassesState, glassesNative } from "../glasses-native";
 
 const LOG_LINES = 150;
@@ -36,6 +41,31 @@ export function useGlasses(): GlassesController {
   const [level, setLevel] = useState(0);
   const [permissionsRefused, setPermissionsRefused] = useState(false);
   const attached = state?.attached === true;
+  const { askSideQuestion } = useMobileWorkspaceActions();
+  const target = useMobileWorkspaceSelector((workspace) => {
+    const server = workspace.servers.find((item) => showsOnline(item) && workspace.canAskSideQuestion(item.id));
+    const agent = server ? workspace.agents.find((item) => item.serverId === server.id) : undefined;
+    return server && agent ? { serverId: server.id, agentId: agent.id } : null;
+  });
+  const askRef = useRef({ target, askSideQuestion });
+  askRef.current = { target, askSideQuestion };
+
+  // The voice tool "ask my computer": the glasses voice asks, the Dani host answers, the voice reads it out.
+  useEffect(() => {
+    const native = glassesNative;
+    if (!native) return;
+    const subscription = native.addListener("onAskComputer", ({ id, text }) => {
+      const { target: host, askSideQuestion: ask } = askRef.current;
+      if (!host) {
+        void native.answerAsk(id, "Your computer is offline right now.");
+        return;
+      }
+      ask({ agentId: host.agentId, question: text, earlier: [] }, host.serverId)
+        .then((answer) => native.answerAsk(id, answer || "It had no answer."))
+        .catch(() => native.answerAsk(id, "Your computer could not answer."));
+    });
+    return () => subscription.remove();
+  }, []);
 
   useEffect(() => {
     const native = glassesNative;

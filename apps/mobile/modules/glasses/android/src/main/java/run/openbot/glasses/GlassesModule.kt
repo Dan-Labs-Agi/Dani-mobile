@@ -74,7 +74,7 @@ class GlassesModule : Module(), GlassesService.Ui {
   override fun definition() = ModuleDefinition {
     Name("OpenBotGlasses")
 
-    Events("onState", "onLog", "onLevel")
+    Events("onState", "onLog", "onLevel", "onAskComputer")
 
     Function("isSupported") { supported }
 
@@ -112,6 +112,8 @@ class GlassesModule : Module(), GlassesService.Ui {
     AsyncFunction("startLive") { service?.startLive(userStarted = true) ?: Unit }.runOnQueue(Queues.MAIN)
 
     AsyncFunction("stopLive") { service?.stopLive() ?: Unit }.runOnQueue(Queues.MAIN)
+
+    AsyncFunction("answerAsk") { id: String, text: String -> service?.completeAsk(id, text) ?: Unit }
 
     AsyncFunction("getSettings") { settings() }
 
@@ -257,6 +259,10 @@ class GlassesModule : Module(), GlassesService.Ui {
 
   override fun onStateChanged() {
     sendEvent("onState", snapshot())
+  }
+
+  override fun onAskComputer(id: String, text: String) {
+    sendEvent("onAskComputer", mapOf("id" to id, "text" to text))
   }
 
   /** The glasses report the loudness of the microphone, quiet at about 200 and speech above 2,000. */
