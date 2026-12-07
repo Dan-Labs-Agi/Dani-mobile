@@ -4,6 +4,9 @@ import type { messages as source } from "../../en/error/backend";
 export const messages = {
   "error.backend.eventsUnavailable": "Events zijn niet beschikbaar op deze host.",
   "error.backend.databaseIntegrity": "De database van dani-dex heeft de integriteitscontrole niet doorstaan.",
+  "error.backend.creditsHoldAdminOnly":
+    "Alleen een eigenaar of beheerder van deze server kan agents credits laten gebruiken.",
+  "error.backend.creditsHoldShort": "Er zijn nog niet genoeg credits.",
   "error.backend.webhookRouteLimit": "Een host kan maximaal {limit} webhookroutines hebben.",
   "error.backend.webhookSettingsInvalid": "Controleer de webhookinstellingen en probeer het opnieuw.",
   "error.backend.webhookSenderSecretInvalid":
@@ -18,8 +21,8 @@ export const messages = {
   "error.backend.browserViewLimit": "Er zijn te veel browserweergaven open op deze host.",
   "error.backend.browserViewEnded": "De live weergave van deze pagina is beëindigd.",
   "error.backend.browserViewFailed": "De live weergave van deze pagina is mislukt.",
-  "error.backend.windowTemporarilyUnavailable": "Het venster van dani-dex is tijdelijk niet beschikbaar.",
-  "error.backend.windowUnavailable": "Het venster van dani-dex is niet beschikbaar.",
+  "error.backend.windowTemporarilyUnavailable": "Het venster van Dani Dex is tijdelijk niet beschikbaar.",
+  "error.backend.windowUnavailable": "Het venster van Dani Dex is niet beschikbaar.",
   "error.backend.sunshineApiHttp": "Sunshine-API is mislukt met HTTP {status}.",
   "error.backend.sunshinePortsUnavailable": "Kan geen vrije Sunshine-poortgroep reserveren voor extern bureaublad.",
   "error.backend.moonlightPortsUnavailable":
@@ -35,7 +38,7 @@ export const messages = {
   "error.backend.moonlightRejectedPairing": "Moonlight heeft het koppelen met Sunshine geweigerd.",
   "error.backend.moonlightNoPin": "Moonlight heeft geen koppelpincode teruggegeven.",
   "error.backend.moonlightPairingIncomplete": "Koppelen met Moonlight is niet voltooid.",
-  "error.backend.moonlightWebNotEmbedded": "Moonlight Web is geen ingebouwde build van dani-dex.",
+  "error.backend.moonlightWebNotEmbedded": "Moonlight Web is geen ingebouwde build van Dani Dex.",
   "error.backend.moonlightEmptyResponse": "Moonlight gaf een leeg antwoord terug.",
   "error.backend.remoteDesktopTimeout": "Het verzoek voor extern bureaublad duurde te lang.",
   "error.backend.moonlightApiHttp": "Moonlight-API is mislukt met HTTP {status}.",
@@ -61,23 +64,35 @@ export const messages = {
     "dani-dex kon de pagina in het inlogvenster niet laden. Controleer de internetverbinding en open het inlogvenster daarna opnieuw.",
   "error.backend.browserSignInReadFailed": "dani-dex kon de inlog niet uit het venster lezen.",
   "error.backend.browserStopUnsupported": "Deze externe host kan het laden van een pagina niet stoppen.",
+  "error.backend.browserLocationFailed": "Kan de locatie voor de pagina niet instellen.",
+  "error.backend.browserPermissionsUnsupported": "Deze externe host kan geen locatieverzoeken beantwoorden.",
+  "error.backend.browserLocationRequired": "Stuur de locatie van het apparaat om het verzoek toe te staan.",
+  "error.backend.browserHttpSignInInactive":
+    "Deze site vraagt niet meer om in te loggen. Laad de pagina opnieuw om het nog eens te proberen.",
+  "error.backend.browserHttpSignInUnsupported": "Deze externe host kan geen login voor een site overnemen.",
   "error.backend.sharedDataLocalOnly": "Gedeelde gegevens worden beheerd op de computer waarop deze agents draaien.",
   "error.backend.browserUrlProtocol": "Alleen HTTP(S)-URL’s zijn toegestaan in de browser.",
   "error.backend.sunshineNotReady": "Sunshine is niet klaar geworden.",
   "error.backend.sunshineNotReadyReason": "Sunshine is niet klaar geworden. {reason}",
   "error.backend.channelLeadModelUnavailable": "Het model van de kanaalleider is niet beschikbaar.",
   "error.backend.contextCompactionIneffective":
-    "Comprimeren maakt deze chat niet kleiner: na twee keer comprimeren gebruikt hij nog {percent}% van het contextvenster van het model, dus dani-dex stopt met comprimeren. Tools en instructies gebruiken het grootste deel van het venster. Zet de MCP-servers of computerbediening uit die deze agent niet nodig heeft, of kies een model met een groter venster. Start daarna een nieuwe chat.",
+    "Comprimeren maakt deze chat niet kleiner: na twee keer comprimeren gebruikt hij nog {percent}% van het contextvenster van het model, dus Dani Dex stopt met comprimeren. Tools en instructies gebruiken het grootste deel van het venster. Zet de MCP-servers of computerbediening uit die deze agent niet nodig heeft, of kies een model met een groter venster. Start daarna een nieuwe chat.",
   "error.backend.contextCompactionStopped":
     "Twee compressies van deze chat zijn na elkaar mislukt, dus dani-dex comprimeert hem niet meer automatisch. Elke poging stuurt de hele chat naar het model en gebruikt je abonnementslimiet. Kies ‘Nu comprimeren’ om het opnieuw te proberen, of start een nieuwe chat.",
+  "error.backend.contextCompactionRetrying":
+    "De provider kon deze chat niet comprimeren en probeert het opnieuw. Nieuwe berichten in deze chat wachten tot het comprimeren klaar is. Als het niet snel klaar is, stopt dani-dex het en verstuurt je berichten.",
+  "error.backend.contextCompactionFailed":
+    "Het comprimeren van deze chat is mislukt. De chat is niet gewijzigd. Wachtende berichten gaan nu naar de agent.",
+  "error.backend.contextCompactionTimedOut":
+    "Het comprimeren van deze chat duurde te lang, dus dani-dex heeft het gestopt. De chat is niet gewijzigd. Wachtende berichten gaan nu naar de agent.",
   "error.backend.providerModelAtCapacity":
     "Het model zit aan zijn capaciteit. De provider probeert het over een paar minuten opnieuw. Stop de beurt en kies een ander model om nu door te gaan.",
   "error.backend.providerRetrying":
     "De provider kon dit verzoek {attempts} keer niet uitvoeren en probeert het opnieuw. Als de agent niet verdergaat, stop dan de beurt.",
   "error.backend.providerRetryingLargeContext":
-    "De provider kon dit verzoek {attempts} keer niet uitvoeren en probeert het opnieuw. Deze chat gebruikt {percent}% van het contextvenster van het model. Als de agent niet verdergaat, stop dan de beurt: dani-dex comprimeert de chat dan voor het volgende bericht.",
+    "De provider kon dit verzoek {attempts} keer niet uitvoeren en probeert het opnieuw. Deze chat gebruikt {percent}% van het contextvenster van het model. Als de agent niet verdergaat, stop dan de beurt: Dani Dex comprimeert de chat dan voor het volgende bericht.",
   "error.backend.sharedDataUnavailable": "Gedeelde gegevens zijn niet beschikbaar.",
-  "error.backend.shuttingDown": "dani-dex wordt afgesloten.",
+  "error.backend.shuttingDown": "Dani Dex wordt afgesloten.",
   "error.backend.channelUnconfirmedStart":
     "Het kanaal heeft een start van een opdracht die niet is bevestigd. Controleer het resultaat voordat je het verwijdert.",
   "error.backend.channelNotFound": "Kanaal niet gevonden.",
@@ -113,6 +128,30 @@ export const messages = {
   "error.backend.channelLeadTimedOut": "De kanaalleider reageerde niet op tijd. Kies een lid of probeer het opnieuw.",
   "error.backend.channelLeadFailed":
     "De kanaalleider kon dit bericht niet doorsturen. Kies een lid of probeer het opnieuw.",
+  "error.backend.channelLeadBusy":
+    "Het model van de kanaalleider is nu bezet. Probeer het over een paar minuten opnieuw, of kies een lid.",
+  "error.backend.channelLeadOffline":
+    "Het model van de kanaalleider verloor de verbinding. Probeer het opnieuw, of kies een lid.",
+  "error.backend.channelLeadSignIn":
+    "De aanmelding bij de provider van de kanaalleider is verlopen. Meld je opnieuw aan, of kies een lid.",
+  "error.backend.channelLeadModelGone":
+    "Het model van de kanaalleider is niet beschikbaar. Kies een ander model voor de leider, of kies een lid.",
+  "error.backend.channelLeadRefused":
+    "Het model van de kanaalleider weigerde dit verzoek. Kies een lid, of een ander model voor de leider.",
+  "error.backend.channelLeadNotPermitted":
+    "De provider van de kanaalleider weigerde toegang voor dit account. Controleer het account, of kies een lid.",
+  "error.backend.channelLeadBilling":
+    "Het account van de kanaalleider heeft geen tegoed, of het abonnement bevat dit model niet. Controleer het abonnement, of kies een lid.",
+  "error.backend.channelLeadUsageLimit":
+    "Het model van de kanaalleider heeft zijn gebruikslimiet bereikt. Kies een lid, of kies een ander model voor de leider.",
+  "error.backend.channelLeadBlocked":
+    "De provider van de kanaalleider blokkeerde dit verzoek. Wijzig het verzoek, of kies een lid.",
+  "error.backend.channelLeadNoAnswer":
+    "Het model van de kanaalleider gaf geen antwoord. Probeer het opnieuw, of kies een lid.",
+  "error.backend.channelLeadProviderError":
+    "De provider van de kanaalleider had een fout. Probeer het over een paar minuten opnieuw, of kies een lid.",
+  "error.backend.channelLeadStopped":
+    "Het model van de kanaalleider stopte voordat het antwoordde. Probeer het opnieuw, of kies een lid.",
   "error.backend.channelRequestMemberRequired": "Kies een lid voor dit verzoek.",
   "error.backend.channelDeliveryNotCreated": "De bezorging in het kanaal is niet gemaakt.",
   "error.backend.channelAssignmentStopped": "Deze kanaalopdracht is gestopt of vervangen.",
@@ -177,7 +216,7 @@ export const messages = {
   "error.backend.fileGone": "Het bestand bestaat niet of is al verwijderd.",
   "error.backend.managedAttachmentChanged": "Beheerde bijlage ontbreekt of is gewijzigd: {name}",
   "error.backend.mailboxStateCorrupt":
-    "De status van de postbus is beschadigd of komt van een nieuwere versie van dani-dex; dani-dex overschrijft deze niet.",
+    "De status van de postbus is beschadigd of komt van een nieuwere versie van Dani Dex; Dani Dex overschrijft deze niet.",
   "error.backend.recipientDeleting": "De ontvanger wordt verwijderd. Probeer het opnieuw als dit klaar is.",
   "error.backend.recipientHidden": "Deze agent is verborgen. Herstel de agent om berichten te sturen.",
   "error.backend.agentIdUnknown":
@@ -191,8 +230,10 @@ export const messages = {
   "error.backend.videoGenerationFailed": "Het maken van de video is mislukt.",
   "error.backend.videoGenerationNoVideo": "Het maken van de video gaf geen video terug.",
   "error.backend.videoGenerationInterrupted": "Het maken van de video is onderbroken.",
+  "error.backend.grokVideoNoQuota":
+    "Je Grok-account kan geen video's maken. Maak de video in plaats daarvan met credits.",
   "error.backend.attachmentNotRegularFile": "Alleen gewone bestanden kunnen worden bijgevoegd: {name}",
-  "error.backend.attachmentCopyFailed": "dani-dex kon {name} niet kopiëren.",
+  "error.backend.attachmentCopyFailed": "Dani Dex kon {name} niet kopiëren.",
   "error.backend.routineNameRequired": "Een naam voor de routine is verplicht.",
   "error.backend.routineNameTooLong": "De naam van de routine is te lang.",
   "error.backend.routineInstructionRequired": "Een instructie voor de routine is verplicht.",
@@ -215,7 +256,7 @@ export const messages = {
   "error.backend.routineWaitForAgent": "Wacht tot de bewerking van de agent klaar is voordat je een routine uitvoert.",
   "error.backend.routineRunStarting": "Deze run van de routine start nog. Probeer het opnieuw als de beurt is gestart.",
   "error.backend.routineRunNoSession":
-    "dani-dex kan de actieve run van de routine niet onderbreken, omdat de sessie bij de aanbieder niet beschikbaar is.",
+    "Dani Dex kan de actieve run van de routine niet onderbreken, omdat de sessie bij de aanbieder niet beschikbaar is.",
   "error.backend.interruptSelf": "Een agent kan zichzelf niet onderbreken.",
   "error.backend.interruptOtherWork":
     "Deze agent werkt aan een taak die jouw bericht niet heeft gestart. Alleen de gebruiker of de afzender van die taak kan deze stoppen.",
@@ -223,7 +264,7 @@ export const messages = {
     "De beurt van deze agent werkt aan je bericht en ook aan een bericht van de gebruiker of een andere agent. Alleen de gebruiker kan hem stoppen, met Agent stoppen in de chat van die agent.",
   "error.backend.interruptStarting": "Deze agent start nog een beurt. Probeer het opnieuw als de beurt is gestart.",
   "error.backend.interruptNoSession":
-    "dani-dex kan deze agent niet onderbreken, omdat de sessie bij de aanbieder niet beschikbaar is.",
+    "Dani Dex kan deze agent niet onderbreken, omdat de sessie bij de aanbieder niet beschikbaar is.",
   "error.backend.memoryTextRequired": "Tekst voor de herinnering is verplicht.",
   "error.backend.memoryTextTooLong": "De tekst van de herinnering is te lang.",
   "error.backend.mcpServerGone": "Deze MCP-server bestaat niet meer.",
@@ -258,7 +299,7 @@ export const messages = {
   "error.backend.messagePinLimit":
     "Deze chat heeft 50 vastgemaakte berichten. Maak er één los voordat je een ander vastmaakt.",
   "error.backend.routineFlowHandoffFailed": "De routine kon het werk niet aan deze agent doorgeven.",
-  "error.backend.mcpServerLimit": "dani-dex bewaart maximaal {limit} MCP-servers.",
+  "error.backend.mcpServerLimit": "Dani Dex bewaart maximaal {limit} MCP-servers.",
   "error.backend.mcpServerNameTaken": "Er bestaat al een MCP-server met de naam {name}.",
   "error.backend.mcpServerInvalid": "dani-dex kan deze MCP-serverconfiguratie niet opslaan.",
   "error.backend.mcpHeaderNameInvalid":
@@ -270,16 +311,18 @@ export const messages = {
   "error.backend.mcpSignInAccountRefused":
     "De server heeft het account geweigerd waarmee je bent ingelogd. Controleer of dit account de dienst mag gebruiken. Log uit en log opnieuw in om een ander account te gebruiken.",
   "error.backend.mcpSignInClientRefused":
-    "De inlogserver heeft dani-dex niet geaccepteerd bij het voltooien van de aanmelding. Meld je opnieuw aan: dani-dex registreert zich dan opnieuw bij de server.",
+    "De inlogserver heeft Dani Dex niet geaccepteerd bij het voltooien van de aanmelding. Meld je opnieuw aan: Dani Dex registreert zich dan opnieuw bij de server.",
   "error.backend.mcpSignInAppRefused":
     "De inlogserver heeft de inlog-app van deze server niet geaccepteerd. Controleer de client-ID en het clientgeheim van de inlog-app en log daarna opnieuw in.",
   "error.backend.mcpCommandNotFound": "Opdracht niet gevonden: {command}",
   "error.backend.mcpProviderLimit":
     "Deze agent kan maar een beperkt aantal MCP-servers gebruiken. Zet een MCP-server uit die de agent niet nodig heeft om deze server te gebruiken.",
   "error.backend.mcpRegistrationRefused":
-    "De inlogserver accepteert dani-dex nog niet als app. Dit ligt niet aan je account. Gebruik een andere manier om te verbinden, zoals een lokale MCP-server.",
+    "De inlogserver accepteert Dani Dex nog niet als app. Dit ligt niet aan je account. Gebruik een andere manier om te verbinden, zoals een lokale MCP-server.",
   "error.backend.mcpRegistrationUnavailable":
     "De inlogserver kan dani-dex niet als app registreren. Dit ligt niet aan je account. Sla deze server op in Marktplaats, Apps, en voeg er daarna een inlog-app aan toe om te verbinden.",
+  "error.backend.mcpSignInAppNeeded":
+    "De inlogserver kan dani-dex niet als app registreren. Dit ligt niet aan je account. Open deze server in Marktplaats, Apps, klik op Verbinding testen en voeg daarna een inlog-app toe om te verbinden.",
   "error.backend.mcpSignInAbandonedGeneric": "Het inloggen is afgebroken.",
   "error.backend.mcpSignInForgotten": "De MCP-inlog is vergeten terwijl deze bezig was.",
   "error.backend.mcpSignInAbandoned": "Het inloggen bij MCP is afgebroken.",
@@ -287,7 +330,7 @@ export const messages = {
   "error.backend.mcpSignInNotWebPage": "Het inlogadres is geen webpagina.",
   "error.backend.mcpSignInRequired":
     "Deze server vraagt je om in te loggen. Kies Inloggen om verder te gaan in je browser.",
-  "error.backend.mcpSignInOnHost": "Deze server vraagt om in te loggen. Log in via dani-dex op de hostcomputer.",
+  "error.backend.mcpSignInOnHost": "Deze server vraagt om in te loggen. Log in via Dani Dex op de hostcomputer.",
   "error.backend.mcpSignInNeedsHttps":
     "Deze server vraagt om in te loggen, en dani-dex logt alleen in via https. Wijzig de URL in {url}.",
   "error.backend.mcpSignInOtherAddress":
@@ -297,13 +340,17 @@ export const messages = {
   "error.backend.mcpSignInRefused": "De inlogpagina weigerde de toegang. Log opnieuw in.",
   "error.backend.mcpSignInResponseTimedOut": "Het antwoord op het inloggen kwam niet op tijd.",
   "error.backend.mcpSignInMetadataUnreadable":
-    "dani-dex kon de inloggegevens van deze server niet lezen. Controleer het serveradres en probeer het opnieuw.",
+    "Dani Dex kon de inloggegevens van deze server niet lezen. Controleer het serveradres en probeer het opnieuw.",
   "error.backend.mcpSignInAnswerUnreadable":
-    "De inlogserver stuurde een antwoord dat dani-dex niet kan lezen. Als de dienst je een API-sleutel of token geeft, voeg die dan toe aan de instellingen van deze server en test de verbinding opnieuw.",
+    "De inlogserver stuurde een antwoord dat Dani Dex niet kan lezen. Als de dienst je een API-sleutel of token geeft, voeg die dan toe aan de instellingen van deze server en test de verbinding opnieuw.",
   "error.backend.mcpServerExited":
     "De server is gestopt voordat hij antwoordde. Voer de opdracht uit in een terminal om de fout te zien.",
   "error.backend.mcpServerExitedWithOutput": "De server is gestopt voordat hij antwoordde. Hij schreef: {detail}",
+  "error.backend.mcpServerDownloadFailed":
+    "De server is niet gestart, omdat de download is mislukt. Controleer de internetverbinding en probeer het opnieuw.",
   "error.backend.mcpServerFailedToStart": "De server is niet gestart: {reason}",
+  "error.backend.mcpServerProgramMissing":
+    "dani-dex kon de MCP-server {name} niet starten, omdat het programma ervan niet is geïnstalleerd op de computer waarop dani-dex draait. Installeer de app die {name} levert op die computer, of zet {name} uit in Marktplaats, Apps.",
   "error.backend.mcpServerStartAbandoned":
     "{provider} stopte met wachten voordat de server was gestart, dus de agents ervan krijgen de tools van deze server niet.",
   "error.backend.mcpServerStoppedDuringCall": "De MCP-server stopte voordat hij op deze aanroep antwoordde.",
@@ -316,7 +363,7 @@ export const messages = {
   "error.backend.mcpServerFailedForProvider":
     "{provider} kon de MCP-server {name} niet starten. Open {name} in Marktplaats, Apps, en kies Verbinding testen om de oorzaak te zien.",
   "error.backend.mcpServerFailedInProvider":
-    "{provider} kon de MCP-server {name} niet starten. De tools ervan zijn niet beschikbaar voor {provider}. {provider} start de server zelf, dus de verbindingstest in dani-dex kan slagen. Begin een nieuwe chat om het opnieuw te proberen.",
+    "{provider} kon de MCP-server {name} niet starten. De tools ervan zijn niet beschikbaar voor {provider}. {provider} start de server zelf, dus de verbindingstest in Dani Dex kan slagen. Begin een nieuwe chat om het opnieuw te proberen.",
   "error.backend.mcpServerTimedOutInProvider":
     "{provider} kon de MCP-server {name} niet starten, omdat de server niet op tijd antwoordde. Begin een nieuwe chat om het opnieuw te proberen.",
   "error.backend.mcpServerUnavailableInProvider":
@@ -326,20 +373,22 @@ export const messages = {
   "error.backend.githubToolsNotStarted":
     "{provider} kon de GitHub-tools niet ophalen, omdat GitHub niet antwoordde. Open GitHub in Marktplaats, Apps, en verbind het opnieuw als daarom wordt gevraagd. Begin daarna een nieuwe chat om het opnieuw te proberen.",
   "error.backend.mcpOAuthProxyUnavailable":
-    "dani-dex kon de lokale inlogverbinding voor deze server niet starten. Start dani-dex opnieuw en probeer het nog eens.",
+    "Dani Dex kon de lokale inlogverbinding voor deze server niet starten. Start Dani Dex opnieuw en probeer het nog eens.",
   "error.backend.mcpOAuthSignInNeeded":
-    "De inlog bij deze MCP-server is verlopen. De gebruiker moet opnieuw inloggen in dani-dex.",
+    "De inlog bij deze MCP-server is verlopen. De gebruiker moet opnieuw inloggen in Dani Dex.",
   "error.backend.mcpOAuthRenewalFailed":
-    "dani-dex kon de aanmelding bij deze MCP-server nu niet vernieuwen. De aanmelding blijft bewaard en de volgende aanvraag probeert het opnieuw. Blijft deze fout, dan kan de gebruiker zich in dani-dex afmelden bij de server en opnieuw aanmelden.",
-  "error.backend.mcpServerUnreachable": "dani-dex kan de server niet bereiken. Controleer de URL en je netwerk.",
+    "Dani Dex kon de aanmelding bij deze MCP-server nu niet vernieuwen. De aanmelding blijft bewaard en de volgende aanvraag probeert het opnieuw. Blijft deze fout, dan kan de gebruiker zich in Dani Dex afmelden bij de server en opnieuw aanmelden.",
+  "error.backend.mcpServerUnreachable": "Dani Dex kan de server niet bereiken. Controleer de URL en je netwerk.",
   "error.backend.mcpLocalServerOff":
     "Er reageert geen server op {address} op deze computer. Start de server, of zet hem aan in de app die hem draait, en probeer het opnieuw.",
   "error.backend.mcpServerBlocked":
     "Deze computer heeft de verbinding met de server geblokkeerd. Controleer je firewall of beveiligingssoftware en probeer het opnieuw.",
   "error.backend.mcpServerIncompatible":
     "Er reageerde iets op dit adres, maar niet als MCP-server via Streamable HTTP. Controleer de URL en werk de app bij die de server draait.",
+  "error.backend.mcpServerKeyNotAccepted":
+    "De server heeft de API-sleutel niet geaccepteerd. Controleer de sleutel en probeer het opnieuw.",
   "error.backend.mcpRemoteBridge":
-    "{reason} Deze opdracht draait de mcp-remote-brug. Kies in plaats daarvan Streamable HTTP met de URL {url}, dan logt dani-dex je in.",
+    "{reason} Deze opdracht draait de mcp-remote-brug. Kies in plaats daarvan Streamable HTTP met de URL {url}, dan logt Dani Dex je in.",
   "error.backend.oauthNotHttps": "Het OAuth-endpoint {origin} is geen https, dus de inloggegevens zijn niet verstuurd.",
   "error.backend.oauthTooManyRedirects": "Het OAuth-endpoint heeft te vaak doorgestuurd.",
   "error.backend.oauthRedirectOrigin":
@@ -402,7 +451,7 @@ export const messages = {
   "error.backend.apiKeySaveFailed": "dani-dex kon de API-sleutel niet opslaan. Probeer het opnieuw.",
   "error.backend.apiKeySaving": "De API-sleutel wordt al opgeslagen.",
   "error.backend.apiKeyAnswerUnreadable":
-    "dani-dex kon de API-sleutel niet lezen. Voer een sleutel van maximaal 8.000 tekens in en kies wie hem mag gebruiken.",
+    "Dani Dex kon de API-sleutel niet lezen. Voer een sleutel van maximaal 8.000 tekens in en kies wie hem mag gebruiken.",
   "error.backend.vaultItemSaving": "Het Kluis-item wordt al opgeslagen.",
   "error.backend.authRequestInactive": "Dit beveiligde verificatieverzoek is niet meer actief.",
   "error.backend.secureAuthUnavailable": "Beveiligde verificatie is niet beschikbaar.",
@@ -427,6 +476,10 @@ export const messages = {
     "De proxy {name} heeft de aanmelding geweigerd, dus de pagina is niet geopend.",
   "error.backend.browserSystemProxyFailed":
     "De proxy in de instellingen van de computer waarop dani-dex draait reageert niet of heeft de verbinding geweigerd, dus de pagina is niet geopend. Controleer de proxy-instellingen van die computer.",
+  "error.backend.browserSystemProxyOrSiteClosed":
+    "De site of de proxy in de instellingen van de computer waarop dani-dex draait heeft de verbinding zonder antwoord gesloten, dus de pagina is niet geopend. Als geen enkele site opent, controleer dan de proxy-instellingen van die computer.",
+  "error.backend.browserProfileProxyOrSiteClosed":
+    "De site of de proxy van dit browserprofiel heeft de verbinding zonder antwoord gesloten, dus de pagina is niet geopend. Als geen enkele site opent, controleer dan de proxy van het profiel.",
   "error.backend.browserProxyComputerUnreachable":
     "De computer van dit profiel reageert niet, dus de pagina is niet geopend.",
   "error.backend.browserProxyComputerLocalAddress":
@@ -435,6 +488,8 @@ export const messages = {
     "Het beveiligingscertificaat van deze site wordt niet vertrouwd, dus de pagina is niet geopend.",
   "error.backend.browserLowMemory":
     "Deze server heeft weinig geheugen, dus de browser kan geen tabblad meer openen. Sluit een tabblad, of wacht tot andere agents klaar zijn.",
+  "error.backend.browserNoMemory":
+    "Deze server heeft bijna geen geheugen meer, dus de browser kan nu geen tabblad openen. Wacht tot andere agents klaar zijn en probeer het dan opnieuw.",
   "error.backend.browserOpenFailed": "Kan {url} niet openen: {reason}",
   "error.backend.popupSecureInput":
     "Pop-ups worden geblokkeerd tijdens beveiligde invoer. Rond de beveiligde invoer af of annuleer deze, en probeer het opnieuw vanaf de pagina.",
@@ -465,7 +520,7 @@ export const messages = {
   "error.backend.mcpSignInAppUrl": "De inlogapp heeft een geldige server-URL nodig.",
   "error.backend.mcpSignInAppClientId": "Voer de client-ID van de inlogapp in.",
   "error.backend.mcpSignInAppIssuerChanged":
-    "De inlogserver van deze MCP-server is gewijzigd, dus dani-dex heeft de inlogapp niet verstuurd. Als de wijziging klopt, verwijder je de inlogapp en voeg je deze opnieuw toe.",
+    "De inlogserver van deze MCP-server is gewijzigd, dus Dani Dex heeft de inlogapp niet verstuurd. Als de wijziging klopt, verwijder je de inlogapp en voeg je deze opnieuw toe.",
   "error.backend.mcpSignInAppNoServer": "Sla deze MCP-server op als URL-server voordat je een inlogapp toevoegt.",
   "error.backend.mcpSignInAppUnavailable": "Deze computer kan geen inlogapp bewaren.",
   "error.backend.taskMoveRefused":
@@ -498,6 +553,6 @@ export const messages = {
   "error.backend.taskOpenLimitReached":
     "Deze agent heeft {count} open taken. Sluit een taak en start of open dan een andere.",
   "error.backend.taskRemoteUnsupported": "Taken zijn alleen beschikbaar voor agents op deze computer.",
-  "error.backend.taskMessageFailed": "dani-dex kon het bericht niet naar de taak sturen. Probeer het later opnieuw.",
-  "error.backend.taskStartFailed": "dani-dex kon de taak niet starten. Doe het werk in plaats daarvan in deze beurt.",
+  "error.backend.taskMessageFailed": "Dani Dex kon het bericht niet naar de taak sturen. Probeer het later opnieuw.",
+  "error.backend.taskStartFailed": "Dani Dex kon de taak niet starten. Doe het werk in plaats daarvan in deze beurt.",
 } as const satisfies PartialTranslation<typeof source>;

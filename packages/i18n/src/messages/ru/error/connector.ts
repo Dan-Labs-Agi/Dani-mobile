@@ -2,7 +2,7 @@ import type { PartialTranslation } from "../../../message";
 import type { messages as source } from "../../en/error/connector";
 
 export const messages = {
-  "error.connector.githubUnavailable": "В этой сборке dani-dex нет GitHub App.",
+  "error.connector.githubUnavailable": "В этой сборке Dani Dex нет GitHub App.",
   "error.connector.githubDenied": "Вход через GitHub отклонён.",
   "error.connector.githubCodeExpired": "Срок действия кода GitHub истёк. Подключите GitHub заново.",
   "error.connector.githubDeviceFlowDisabled": "GitHub App не разрешает вход с устройства.",
@@ -14,21 +14,56 @@ export const messages = {
   "error.connector.githubExpired": "Подключение к GitHub истекло. Подключите GitHub заново.",
   "error.connector.githubFileUnreadable": "Файл подключения GitHub не читается.",
   "error.connector.githubFileTooLarge": "Файл подключения GitHub слишком большой.",
+  "error.connector.nearSignIn": "Войдите в dani-dex, чтобы пользоваться криптокошельком.",
+  "error.connector.nearServiceUnavailable": "Сервис криптокошелька недоступен. Попробуйте позже.",
+  "error.connector.nearWalletNotFound": "Этот кошелёк не относится к этому аккаунту dani-dex или серверу.",
+  "error.connector.nearWalletLimit": "Сегодня создано слишком много новых кошельков. Попробуйте завтра.",
+  "error.connector.nearProviderBusy": "NEAR Intents сейчас не отвечает. Попробуйте через несколько минут.",
+  "error.connector.nearNoWallet":
+    "Криптокошелёк не настроен. Настройте его в разделе «Настройки сервера > Vault > Крипто».",
+  "error.connector.nearWalletExists": "Криптокошелёк уже настроен.",
+  "error.connector.nearFrozen":
+    "Платежи из криптокошелька приостановлены. Возобновите их в разделе «Настройки сервера > Vault > Крипто».",
+  "error.connector.nearAgentNotAllowed":
+    "Этот агент не может платить из криптокошелька. Разрешите это в разделе «Настройки сервера > Vault > Крипто».",
+  "error.connector.nearGrantExpired":
+    "У dani-dex нет разрешения на платежи из криптокошелька. Продлите его в разделе «Настройки сервера > Vault > Крипто».",
+  "error.connector.nearUnknownAsset": "В криптокошельке нет актива {asset}.",
+  "error.connector.nearAmountInvalid": "{amount} — недопустимая сумма {asset}.",
+  "error.connector.nearRecipientInvalid": "{recipient} не является аккаунтом NEAR или адресом вида chain:address.",
+  "error.connector.nearRefused": "NEAR Intents Agent API отклонил запрос: {detail}",
+  "error.connector.nearUnexpected": "NEAR Intents Agent API прислал неожиданный ответ: {detail}",
+  "error.connector.nearUnreachable": "dani-dex не может связаться с NEAR Intents Agent API: {detail}",
+  "error.connector.nearFileUnreadable": "Не удаётся прочитать файл криптокошелька.",
+  "error.connector.nearFileTooLarge": "Файл криптокошелька слишком большой.",
+  "error.connector.nearSigningCanceled": "Подпись отменена.",
+  "error.connector.nearSigningExpired": "Подпись не пришла вовремя. Попробуйте снова.",
+  "error.connector.nearSigningInvalid": "Подпись из браузера недействительна.",
+  "error.connector.nearSigningBusy": "В браузере уже ждёт другая подпись. Сначала завершите или отмените её.",
+  "error.connector.nearPolicyCooldown": "Правила кошелька можно будет снова изменить с {time}.",
+  "error.connector.nearPolicyPending": "Изменение правил не завершилось. Попробуйте через несколько минут.",
+  "error.connector.nearDeclined": "Владелец отклонил платёж.",
+  "error.connector.nearUncertain":
+    "dani-dex не знает, был ли отправлен платёж. Не платите повторно. Владелец может проверить историю кошелька.",
+  "error.connector.nearPaymentFailed": "Платёж не удался: {detail}",
+  "error.connector.nearPaymentUnknown": "Этот платёж больше не ждёт ответа.",
+  "error.connector.nearRuleFull": "В правиле платежей может быть не более {limit} получателей.",
+  "error.connector.nearRulesFull": "В кошельке может быть не более {limit} правил платежей.",
   "error.connector.onePasswordCliMissing":
-    "dani-dex не находит CLI 1Password. Установите его и включите интеграцию в приложении 1Password либо используйте токен сервисного аккаунта.",
+    "Dani Dex не находит CLI 1Password. Установите его и включите интеграцию в приложении 1Password либо используйте токен сервисного аккаунта.",
   "error.connector.onePasswordCliInstallFailed":
-    "dani-dex не смог установить CLI 1Password. Проверьте подключение к интернету и повторите попытку.",
+    "Dani Dex не смог установить CLI 1Password. Проверьте подключение к интернету и повторите попытку.",
   "error.connector.onePasswordCliSignedOut":
     "В CLI 1Password не выполнен вход. Включите его интеграцию в приложении 1Password и подключитесь снова.",
   "error.connector.onePasswordAppUnreachable":
-    "dani-dex не может связаться с приложением 1Password. Откройте 1Password и разблокируйте его. В разделе «Настройки» > «Разработчик» проверьте, что параметр «Integrate with 1Password CLI» включён. Затем повторите попытку.",
+    "Dani Dex не может связаться с приложением 1Password. Откройте 1Password и разблокируйте его. В разделе «Настройки» > «Разработчик» проверьте, что параметр «Integrate with 1Password CLI» включён. Затем повторите попытку.",
   "error.connector.onePasswordCliFailed": "CLI 1Password завершился с ошибкой: {detail}",
   "error.connector.onePasswordCliForbidden":
     "Ваш аккаунт 1Password не позволяет вам создать общее хранилище или сервисный аккаунт. Попросите владельца или администратора аккаунта дать это разрешение или выдать токен сервисного аккаунта, затем нажмите «Использовать токен».",
   "error.connector.onePasswordUnexpected": "1Password прислал неожиданный ответ: {detail}",
   "error.connector.onePasswordTokenRejected": "1Password не принял токен сервисного аккаунта.",
   "error.connector.onePasswordUnreachable":
-    "dani-dex не смог подключиться к 1Password. Проверьте подключение к интернету и повторите попытку.",
+    "Dani Dex не смог подключиться к 1Password. Проверьте подключение к интернету и повторите попытку.",
   "error.connector.onePasswordRateLimited":
     "1Password получил слишком много запросов. Подождите несколько минут и повторите попытку.",
   "error.connector.onePasswordNoVault":
@@ -38,11 +73,11 @@ export const messages = {
   "error.connector.onePasswordFileUnreadable": "Файл подключения 1Password не читается.",
   "error.connector.onePasswordFileTooLarge": "Файл подключения 1Password слишком большой.",
   "error.connector.bitwardenFailed":
-    "Не удалось прочитать Bitwarden. Установите CLI bw, войдите, разблокируйте его и создайте одну папку с именем Shared with dani-dex. Подключитесь с новым ключом сессии.",
+    "Не удалось прочитать Bitwarden. Установите CLI bw, войдите, разблокируйте его и создайте одну папку с именем Shared with Dani Dex. Подключитесь с новым ключом сессии.",
   "error.connector.bitwardenCliMissing":
-    "dani-dex не находит Bitwarden CLI. Установите bw, проверьте, что он работает в новом терминале, и подключитесь снова.",
+    "Dani Dex не находит Bitwarden CLI. Установите bw, проверьте, что он работает в новом терминале, и подключитесь снова.",
   "error.connector.bitwardenFolderMissing":
-    "В Bitwarden должна быть ровно одна папка с именем Shared with dani-dex. Создайте её или удалите лишнюю, затем подключитесь снова.",
+    "В Bitwarden должна быть ровно одна папка с именем Shared with Dani Dex. Создайте её или удалите лишнюю, затем подключитесь снова.",
   "error.connector.bitwardenHostInput":
     "Введите адрес сервера HTTPS, client_id и client_secret ключа API и мастер-пароль.",
   "error.connector.bitwardenHostFailed":
@@ -53,8 +88,10 @@ export const messages = {
     "Не удалось разблокировать Bitwarden на этом сервере. Проверьте мастер-пароль, затем подключитесь снова.",
   "error.connector.bitwardenCliInstallFailed":
     "Не удалось установить Bitwarden CLI на этом сервере. Проверьте его сетевое подключение и подключитесь снова.",
+  "error.connector.bitwardenCliCannotStart":
+    "Bitwarden CLI не запустился на этом сервере. Подключитесь снова. Если он всё ещё не запускается, выберите Справка > Сообщить о проблеме.",
   "error.connector.bitwardenFileUnreadable": "Файл подключения Bitwarden не читается.",
-  "error.connector.passwordManagerUnknown": "dani-dex не знает этот менеджер паролей.",
+  "error.connector.passwordManagerUnknown": "Dani Dex не знает этот менеджер паролей.",
   "error.connector.passwordManagerMethod": "Этот менеджер паролей нельзя подключить таким способом.",
   "error.connector.passwordManagerNoSignIn": "Страница входа не открыта. Подключитесь снова.",
   "error.connector.protonPassFailed": "Не удалось подключить Proton Pass. Подключитесь снова.",
@@ -71,5 +108,5 @@ export const messages = {
   "error.connector.protonPassFileUnreadable": "Не удалось прочитать файл подключения Proton Pass.",
   "error.connector.protonPassSignInTimeout": "Вход в Proton занял слишком много времени. Подключитесь снова.",
   "error.connector.protonPassSetupFailed":
-    "Не удалось создать в Proton Pass хранилище Shared with dani-dex или его ключ доступа. Подключитесь снова.",
+    "Не удалось создать в Proton Pass хранилище Shared with Dani Dex или его ключ доступа. Подключитесь снова.",
 } as const satisfies PartialTranslation<typeof source>;

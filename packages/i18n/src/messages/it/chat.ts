@@ -181,8 +181,9 @@ export const messages = {
   "chat.usageLimit.failed": "Non è stato possibile cambiare il modello. Riprova.",
   "chat.marker.marketplaceSuggestion": "Ha suggerito un'app del Marketplace",
   "chat.marker.settingLink": "Ha mostrato un'impostazione",
-  "chat.settingLink.desktopOnly": "Aprila nell'app dani-dex sul tuo computer.",
+  "chat.settingLink.desktopOnly": "Aprila nell'app Dani Dex sul tuo computer.",
   "chat.settingLink.agentChatOnly": "Aprila nella tua chat con questo agente.",
+  "chat.settingLink.adminOnly": "Solo il proprietario del server o un amministratore può cambiare questa impostazione.",
   "chat.marker.skillSuggestion": "Ha suggerito una skill",
   "chat.marker.serverInstall": "Ha creato un comando per installare un server",
   "chat.marker.skill.created": "Skill creata",
@@ -491,7 +492,7 @@ export const messages = {
   "chat.suggestion.detailsNamed": "Apri {name} nel Marketplace",
   "chat.suggestion.dismissed": "Suggerimento {name} ignorato.",
   "chat.suggestion.undo": "Annulla",
-  "chat.suggestion.localOnly": "Connetti {name} in dani-dex sul tuo computer.",
+  "chat.suggestion.localOnly": "Connetti {name} in Dani Dex sul tuo computer.",
   "chat.suggestion.unavailable": "Questo server non può connettere {name}.",
   "chat.suggestion.notAllowed": "Solo il proprietario del server o un amministratore può connettere {name}.",
   "chat.mcpSignIn.notNeeded": "{name} ora funziona senza accesso.",
@@ -512,7 +513,7 @@ export const messages = {
   "chat.reference.open.thread": "Apri il thread {name}",
   "chat.feedbackSent.title": "Grazie per il tuo feedback 🙏",
   "chat.feedbackSent.badge": "Inviato",
-  "chat.feedbackSent.body": "Il team di dani-dex lo leggerà e se ne occuperà 💜",
+  "chat.feedbackSent.body": "Il team di Dani Dex lo leggerà e se ne occuperà 💜",
   "chat.feedbackSent.openNamed": "Apri la issue #{number} su GitHub",
   "chat.feedbackSent.remove": "Rimuovi",
   "chat.feedbackSent.removeConfirm":
@@ -528,17 +529,26 @@ export const messages = {
   "chat.feedbackSent.composerFilled": "La richiesta è nella casella del messaggio. Completala, poi inviala.",
   "chat.feedbackSent.keep": "Tienila",
   "chat.feedbackSent.removing": "Rimozione…",
-  "chat.feedbackSent.removeFailed": "dani-dex non è riuscito a rimuoverla. Controlla la connessione e riprova.",
-  "chat.feedbackSent.removeSignedOut": "Accedi a dani-dex per rimuoverla.",
+  "chat.feedbackSent.removeFailed": "Dani Dex non è riuscito a rimuoverla. Controlla la connessione e riprova.",
+  "chat.feedbackSent.removeSignedOut": "Accedi a Dani Dex per rimuoverla.",
   "chat.feedbackSent.removeNotYours":
-    "dani-dex non può rimuovere questa segnalazione. È stata inviata prima che fosse possibile rimuoverle, o con un altro account.",
-  "chat.feedbackSent.removeUnavailable": "dani-dex non può rimuovere segnalazioni ora. Riprova più tardi.",
+    "Dani Dex non può rimuovere questa segnalazione. È stata inviata prima che fosse possibile rimuoverle, o con un altro account.",
+  "chat.feedbackSent.removeUnavailable": "Dani Dex non può rimuovere segnalazioni ora. Riprova più tardi.",
   "chat.feedbackSent.removeLimited": "Troppi tentativi. Attendi un minuto, poi riprova.",
-  "chat.feedbackSent.removeNotFound": "dani-dex non trova questa segnalazione nella chat.",
+  "chat.feedbackSent.removeNotFound": "Dani Dex non trova questa segnalazione nella chat.",
   "chat.feedbackSent.removeMoved":
-    "dani-dex non può rimuovere questa segnalazione. È stata spostata in un'altra posizione su GitHub. Chiedi al team di dani-dex di rimuoverla.",
+    "Dani Dex non può rimuovere questa segnalazione. È stata spostata in un'altra posizione su GitHub. Chiedi al team di Dani Dex di rimuoverla.",
   "chat.feedbackWithdrawn.title": "Segnalazione rimossa",
   "chat.feedbackWithdrawn.badge": "Rimossa",
   "chat.feedbackWithdrawn.body":
     "La tua segnalazione non è più su GitHub. Per inviarne una corretta, chiedilo all’agente.",
+  "chat.remoteContent.pictureNotLoaded":
+    "Immagine da {host}. Non è stata caricata perché i contenuti remoti sono disattivati su questo server.",
+  "chat.remoteContent.loadPicture": "Carica immagine",
+  "chat.remoteContent.diagramNotDrawn":
+    "Questo diagramma può caricare un'immagine da un altro sito. Non è stato disegnato perché i contenuti remoti sono disattivati su questo server.",
+  "chat.remoteContent.loadDiagram": "Carica diagramma",
+  "chat.remoteContent.pageStatic":
+    "Mostrata senza script e contenuti remoti, perché i contenuti remoti sono disattivati su questo server.",
+  "chat.remoteContent.runPage": "Avvia pagina",
 } as const satisfies PartialTranslation<typeof source>;

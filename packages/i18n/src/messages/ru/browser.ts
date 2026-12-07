@@ -40,6 +40,7 @@ export const messages = {
   "browser.tab.closeUnnamed": "Закрыть вкладку браузера",
   "browser.newTab": "Новая вкладка браузера",
   "browser.backToChat": "Вернуться в чат",
+  "browser.fullView.open": "Открыть в полном виде",
   "browser.goBack": "Назад",
   "browser.goForward": "Вперёд",
   "browser.reload": "Перезагрузить страницу",
@@ -58,10 +59,10 @@ export const messages = {
   "browser.pip.reattach": "Вернуть браузер в правую боковую панель",
   "browser.pip.reattachTitle": "Вернуть браузер",
   "browser.pip.close": "Закрыть окно браузера",
-  "browser.pip.reattachFailed": "dani-dex не удалось вернуть браузер в боковую панель.",
-  "browser.pip.closeFailed": "dani-dex не удалось закрыть окно браузера.",
+  "browser.pip.reattachFailed": "Dani Dex не удалось вернуть браузер в боковую панель.",
+  "browser.pip.closeFailed": "Dani Dex не удалось закрыть окно браузера.",
   "browser.window.open": "Открыть браузер в новом окне",
-  "browser.window.openFailed": "dani-dex не удалось открыть окно браузера.",
+  "browser.window.openFailed": "Dani Dex не удалось открыть окно браузера.",
   "browser.popupBlocked.title": "Всплывающее окно заблокировано",
   "browser.popupBlocked.dismiss": "Скрыть сообщение о всплывающем окне",
   "browser.liveView.label": "Страница на сервере в реальном времени",
@@ -73,6 +74,10 @@ export const messages = {
   "browser.liveView.copyFailed": "Не удалось скопировать текст. Нажмите на страницу и повторите попытку.",
   "browser.liveView.pageCopied":
     "Страница скопировала текст. Выберите «Копировать», чтобы поместить его в буфер обмена.",
+  "browser.liveView.dialog.site": "Сообщение от {site}",
+  "browser.liveView.dialog.page": "Сообщение от страницы",
+  "browser.liveView.dialog.waiting": "Страница ждёт вашего ответа.",
+  "browser.liveView.dialog.ok": "ОК",
   "browser.previews.label": "Превью браузера",
   "browser.previews.resize": "Изменить размер правой панели",
   "browser.previews.empty": "Нет вкладок браузера",
@@ -99,17 +104,17 @@ export const messages = {
   "browser.secret.failed": "Не удалось выполнить запрос. Проверьте соединение и повторите попытку.",
   "browser.secret.ended": "Этот запрос на вход завершён. Попросите агента повторить попытку.",
   "browser.secret.vaultSkip.agentScript":
-    "dani-dex не использовал ваши сохранённые учётные данные, потому что агент запустил скрипт на этой странице. Чтобы их использовать, попросите агента перезагрузить страницу и попробовать снова.",
+    "Dani Dex не использовал ваши сохранённые учётные данные, потому что агент запустил скрипт на этой странице. Чтобы их использовать, попросите агента перезагрузить страницу и попробовать снова.",
   "browser.secret.vaultSkip.fieldKind":
-    "dani-dex не использовал ваши сохранённые учётные данные, потому что агент выбрал не то поле на странице.",
+    "Dani Dex не использовал ваши сохранённые учётные данные, потому что агент выбрал не то поле на странице.",
   "browser.secret.vaultSkip.loginChoice":
-    "dani-dex не использовал сохранённые учётные данные, потому что агент не выбрал ни одни из учётных данных, сохранённых для этого сайта. Скажите агенту, какой аккаунт использовать.",
+    "Dani Dex не использовал сохранённые учётные данные, потому что агент не выбрал ни одни из учётных данных, сохранённых для этого сайта. Скажите агенту, какой аккаунт использовать.",
   "browser.secret.vaultSkip.noPassword":
-    "dani-dex не использовал ваши сохранённые учётные данные, потому что в них нет пароля для этого сайта.",
+    "Dani Dex не использовал ваши сохранённые учётные данные, потому что в них нет пароля для этого сайта.",
   "browser.secret.vaultSkip.noAuthenticatorKey":
-    "dani-dex не использовал ваши сохранённые учётные данные, потому что в них нет ключа аутентификатора.",
+    "Dani Dex не использовал ваши сохранённые учётные данные, потому что в них нет ключа аутентификатора.",
   "browser.secret.vaultSkip.vaultUnreadable":
-    "dani-dex не использовал сохранённые учётные данные, потому что не смог прочитать ваш менеджер паролей.",
+    "Dani Dex не использовал сохранённые учётные данные, потому что не смог прочитать ваш менеджер паролей.",
   "browser.error.openAddress": "Не удалось открыть адрес в этой вкладке.",
   "browser.error.channelNoBrowserMember": "Ни один участник не может открыть новую вкладку в этом канале.",
   "browser.error.closeTab": "Не удалось закрыть вкладку браузера.",
@@ -172,20 +177,26 @@ export const messages = {
   "browser.signIn.local": "Войти на этом компьютере",
   "browser.signIn.title": "Вход в {site}",
   "browser.signIn.description":
-    "Некоторые сайты отклоняют вход с сервера. Войдите на этом компьютере, и dani-dex отправит вход в {site} на {server}. Все агенты и участники на {server} смогут использовать его в браузере.",
+    "Некоторые сайты отклоняют вход с сервера. Войдите на этом компьютере, и Dani Dex отправит вход в {site} на {server}. Все агенты и участники на {server} смогут использовать его в браузере.",
   "browser.signIn.windowOpen":
-    "Войдите в открывшемся окне. dani-dex отправит вход, когда он будет выполнен. Если окно останется открытым, выберите «Готово».",
+    "Войдите в открывшемся окне. Dani Dex отправит вход, когда он будет выполнен. Если окно останется открытым, выберите «Готово».",
   "browser.signIn.windowClosed":
     "Окно входа закрыто. Выберите «Готово», чтобы отправить вход, или откройте окно снова.",
   "browser.signIn.reopen": "Открыть окно входа",
   "browser.signIn.sending": "Отправка на {server}…",
   "browser.signIn.sent": "Выполнен вход в {site} на {server}",
-  "browser.signIn.notFound": "dani-dex не нашёл вход в {site}. Войдите в окне, затем выберите «Готово».",
+  "browser.signIn.notFound": "Dani Dex не нашёл вход в {site}. Войдите в окне, затем выберите «Готово».",
   "browser.signIn.stillSignedOut": "{server} всё ещё показывает страницу входа в {site}. Завершите вход в окне.",
   "browser.signIn.failed": "dani-dex не удалось отправить вход.",
+  "browser.httpSignIn.title": "Вход в {site}",
+  "browser.httpSignIn.description": "Этот сайт запрашивает собственное имя пользователя и пароль.",
+  "browser.httpSignIn.refused": "Сайт не принял это имя пользователя или пароль.",
+  "browser.httpSignIn.username": "Имя пользователя",
+  "browser.httpSignIn.password": "Пароль",
+  "browser.httpSignIn.submit": "Войти",
   "browser.profiles.title": "Профили браузера",
   "browser.profiles.subtitle":
-    "Каждый профиль хранит свои входы в аккаунты, cookie и данные сайтов на компьютере, где работает dani-dex.",
+    "Каждый профиль хранит свои входы в аккаунты, cookie и данные сайтов на компьютере, где работает Dani Dex.",
   "browser.profiles.label": "Профили браузера",
   "browser.profiles.newName": "Имя профиля",
   "browser.profiles.create": "Добавить",
@@ -214,8 +225,8 @@ export const messages = {
   "browser.profiles.deleteDescription":
     "Это удалит входы в аккаунты, cookie и данные сайтов этого профиля. Его открытые вкладки закроются.",
   "browser.profiles.deleteAgents": "Эти агенты перейдут на общий профиль: {agents}.",
-  "browser.profiles.failed": "dani-dex не удалось изменить профили браузера.",
-  "browser.profiles.loadFailed": "dani-dex не удалось загрузить профили браузера.",
+  "browser.profiles.failed": "Dani Dex не удалось изменить профили браузера.",
+  "browser.profiles.loadFailed": "Dani Dex не удалось загрузить профили браузера.",
   "browser.profiles.tabLabel": "Профиль: {name}",
   "browser.profiles.tabLabelProxy": "Профиль: {name} · Прокси: {proxy}",
   "browser.profiles.agentTabLabel": "Собственный профиль агента",
@@ -235,7 +246,7 @@ export const messages = {
   "browser.proxies.addTitle": "Добавить прокси",
   "browser.proxies.editTitle": "Изменить «{name}»",
   "browser.proxies.dialogDescription":
-    "Используйте socks5, http или https. Имя пользователя и пароль необязательны для любого типа. Пароль хранится в зашифрованном виде на компьютере, где работает dani-dex.",
+    "Используйте socks5, http или https. Имя пользователя и пароль необязательны для любого типа. Пароль хранится в зашифрованном виде на компьютере, где работает Dani Dex.",
   "browser.proxies.address": "Адрес",
   "browser.proxies.addressPlaceholder": "socks5://user:password@host:1080",
   "browser.proxies.deleteUsed": {
@@ -247,7 +258,7 @@ export const messages = {
   "browser.proxies.deleteUnused": "Ни один профиль не использует этот прокси.",
   "browser.proxies.failing": "{name} не отвечает",
   "browser.proxies.signInRefused": "{name} отклонил вход",
-  "browser.proxies.unsupported": "Этот сервер не может использовать прокси. Обновите dani-dex на этом сервере.",
+  "browser.proxies.unsupported": "Этот сервер не может использовать прокси. Обновите Dani Dex на этом сервере.",
   "browser.proxies.yourComputer": "Ваш компьютер",
   "browser.proxies.memberComputer": "Компьютер участника {name}",
   "browser.proxies.unknownComputer": "Компьютер участника",
@@ -258,7 +269,7 @@ export const messages = {
   "browser.proxies.offlineBadge": "{name} не в сети",
   "browser.proxies.shareTitle": "Поделиться подключением этого компьютера?",
   "browser.proxies.shareDescription":
-    "Профили, которые используют ваш компьютер, открывают общедоступные сайты через интернет-подключение этого компьютера. Это работает, только пока dani-dex открыт здесь. Сервер не может открывать адреса в вашей локальной сети.",
+    "Профили, которые используют ваш компьютер, открывают общедоступные сайты через интернет-подключение этого компьютера. Это работает, только пока Dani Dex открыт здесь. Сервер не может открывать адреса в вашей локальной сети.",
   "browser.proxies.share": "Поделиться",
   "browser.proxies.stopSharing": "Перестать делиться",
   "browser.proxies.closesTabs": {
@@ -269,4 +280,11 @@ export const messages = {
   },
   "browser.proxies.changeTitle": "Изменить прокси профиля {name}?",
   "browser.proxies.change": "Изменить прокси",
+  "browser.location.title": "{site} хочет узнать ваше местоположение",
+  "browser.location.description": "Разрешайте только надежным сайтам.",
+  "browser.location.block": "Блокировать",
+  "browser.location.allow": "Разрешить",
+  "browser.location.allowAlways": "Разрешать всегда",
+  "browser.location.unavailable": "Не удалось получить местоположение этого устройства.",
+  "browser.location.answerFailed": "Не удалось ответить на запрос местоположения.",
 } as const satisfies PartialTranslation<typeof source>;

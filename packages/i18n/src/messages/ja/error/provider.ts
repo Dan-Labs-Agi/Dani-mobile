@@ -3,29 +3,29 @@ import type { messages as source } from "../../en/error/provider";
 
 export const messages = {
   "error.provider.mcpConfig":
-    "dani-dex は Codex の設定に MCP サーバーを登録できませんでした。Codex の config.toml が有効で書き込み可能であることを確認してから、dani-dex を再起動してください。",
+    "Dani Dex は Codex の設定に MCP サーバーを登録できませんでした。Codex の config.toml が有効で書き込み可能であることを確認してから、Dani Dex を再起動してください。",
   "error.provider.computerUseConfig":
-    "dani-dex は Codex の設定に Computer Use を登録できませんでした。Codex の config.toml が有効で書き込み可能であることを確認してから、dani-dex を再起動してください。Computer Use なしで続行するには、エージェントの設定で Computer Use をオフにできます。",
-  "error.provider.codexUnresponsive": "Codex が応答しなくなったため、dani-dex がそのプロセスを終了しました。",
-  "error.provider.acpUnresponsive": "{provider} が時間内に応答しなかったため、dani-dex がそのプロセスを終了しました。",
+    "Dani Dex は Codex の設定に Computer Use を登録できませんでした。Codex の config.toml が有効で書き込み可能であることを確認してから、Dani Dex を再起動してください。Computer Use なしで続行するには、エージェントの設定で Computer Use をオフにできます。",
+  "error.provider.codexUnresponsive": "Codex が応答しなくなったため、Dani Dex がそのプロセスを終了しました。",
+  "error.provider.acpUnresponsive": "{provider} が時間内に応答しなかったため、Dani Dex がそのプロセスを終了しました。",
   "error.provider.acpSignInLost":
-    "{provider} のサインインが失われたため、dani-dex がそのプロセスを終了しました。メッセージをもう一度送信してください。",
+    "{provider} のサインインが失われたため、Dani Dex がそのプロセスを終了しました。メッセージをもう一度送信してください。",
   "error.provider.acpRefusedUntilRestart":
-    "{provider} がメッセージを拒否したため、dani-dex がそのプロセスを終了しました。メッセージをもう一度送信してください。",
+    "{provider} がメッセージを拒否したため、Dani Dex がそのプロセスを終了しました。メッセージをもう一度送信してください。",
   "error.provider.acpServerLost": "{provider} の接続が切れました。メッセージをもう一度送信してください。",
-  "error.provider.acpServerLostEnded": "{provider} の接続が切れたため、dani-dex がそのプロセスを終了しました。",
+  "error.provider.acpServerLostEnded": "{provider} の接続が切れたため、Dani Dex がそのプロセスを終了しました。",
   "error.provider.acpSettingsTimedOut":
     "{provider} が時間内に応答しませんでした。しばらくしてからもう一度お試しください。",
   "error.provider.acpPlanUsedUp":
     "{provider} のプランの利用上限に達しました。別のモデルを選ぶか、{provider} のプランをアップグレードしてください。",
   "error.provider.acpMcpNotLoaded":
-    "{provider} が dani-dex のツールを読み込まなかったため、このエージェントはツールを使えず、チームメイトにも連絡できません。{provider} のチームポリシーがローカル MCP サーバーをブロックしている可能性があります。チーム管理者に許可を依頼してから、もう一度お試しください。",
+    "{provider} が Dani Dex のツールを読み込まなかったため、このエージェントはツールを使えず、チームメイトにも連絡できません。{provider} のチームポリシーがローカル MCP サーバーをブロックしている可能性があります。チーム管理者に許可を依頼してから、もう一度お試しください。",
   "error.provider.acpToolsNotLoaded":
-    "{provider} が dani-dex のツールなしでこのメッセージを実行したため、エージェントはチームメイトへの連絡、ブラウザの使用、ファイルの添付ができませんでした。もう一度お試しください。",
+    "{provider} が Dani Dex のツールなしでこのメッセージを実行したため、エージェントはチームメイトへの連絡、ブラウザの使用、ファイルの添付ができませんでした。もう一度お試しください。",
   "error.provider.acpOwnMcpServerFailed":
-    "{provider} が MCP サーバー {name} を起動できなかったため、応答が止まりました。このサーバーは dani-dex ではなく、ご自身の {provider} の設定にあります。そこでサーバーを削除するか修復してから、新しいチャットを始めてください。",
+    "{provider} が MCP サーバー {name} を起動できなかったため、応答が止まりました。このサーバーは Dani Dex ではなく、ご自身の {provider} の設定にあります。そこでサーバーを削除するか修復してから、新しいチャットを始めてください。",
   "error.provider.endpointsReadOnly":
-    "保存されたエンドポイントは新しいバージョンの dani-dex で書き込まれたか、ファイルを読み取れません。変更するには dani-dex を更新してください。",
+    "保存されたエンドポイントは新しいバージョンの Dani Dex で書き込まれたか、ファイルを読み取れません。変更するには Dani Dex を更新してください。",
   "error.provider.endpointNoSecureStorage":
     "このコンピューターには安全なストレージがないため、API キーやヘッダーを保存できません。それらを削除するか、認証情報が不要なエンドポイントを使用してください。",
   "error.provider.endpointDuplicate":
@@ -36,7 +36,7 @@ export const messages = {
   "error.provider.endpointSecretUnreadable":
     "このコンピューターは保存済みの API キーとヘッダーを読み取れません。失われないように、API キーとヘッダーをもう一度入力してください。",
   "error.provider.discoveryTimeout": "{host} から時間内に応答がありませんでした。",
-  "error.provider.discoveryUnreachable": "dani-dex は {host} に接続できませんでした。",
+  "error.provider.discoveryUnreachable": "Dani Dex は {host} に接続できませんでした。",
   "error.provider.discoveryRedirect":
     "{host} がリダイレクトを返しました。サーバーの最終的なアドレスを入力してください。",
   "error.provider.discoveryRefused": "{host} がリクエストを拒否しました。API キーとヘッダーを確認してください。",
@@ -44,7 +44,7 @@ export const messages = {
   "error.provider.discoveryTooLarge": "{host} のモデル一覧が大きすぎます。",
   "error.provider.discoveryInvalid": "{host} は OpenAI 互換のモデル一覧を返しませんでした。",
   "error.provider.detectionSettingsReadOnly":
-    "検出の設定は新しいバージョンの dani-dex で書き込まれたか、ファイルを読み取れません。変更するには dani-dex を更新してください。",
+    "検出の設定は新しいバージョンの Dani Dex で書き込まれたか、ファイルを読み取れません。変更するには Dani Dex を更新してください。",
   "error.provider.detectionEntryInvalid":
     "アドレスはパスワードを含まない http:// または https:// の URL に、フォルダーは絶対パスにしてください。",
   "error.provider.detectionEntriesTooMany": "アドレスまたはフォルダーが多すぎます。",
@@ -53,7 +53,7 @@ export const messages = {
   "error.provider.environmentNameInvalid":
     "{name} は有効な変数名ではありません。英字、数字、_ を使い、数字で始めないでください。",
   "error.provider.environmentNameReserved":
-    "dani-dex はこのプロバイダーの {name} を設定します。この変数を削除してください。",
+    "Dani Dex はこのプロバイダーの {name} を設定します。この変数を削除してください。",
   "error.provider.environmentNameDuplicate": "{name} がリストに複数あります。",
   "error.provider.environmentValueTooLong": "{name} の値が長すぎます。",
   "error.provider.environmentTooMany": "プロバイダーの変数は最大 {limit} 個です。",
@@ -72,6 +72,16 @@ export const messages = {
   "error.provider.opencodePackageMismatch": "OpenCode パッケージがランタイムカタログと一致しません。",
   "error.provider.opencodeChecksum": "OpenCode ランタイムのチェックサムが一致しません。",
   "error.provider.opencodeLicenseChecksum": "OpenCode ライセンスのチェックサムが一致しません。",
+  "error.provider.kilocodeArchivePath": "KiloCode アーカイブのパスが想定外です。",
+  "error.provider.kilocodePackageMismatch": "KiloCode パッケージがランタイムカタログと一致しません。",
+  "error.provider.kilocodeChecksum": "KiloCode ランタイムのチェックサムが一致しません。",
+  "error.provider.kilocodeLicenseChecksum": "KiloCode ライセンスのチェックサムが一致しません。",
+  "error.provider.kilocodeNotStarted":
+    "KiloCode を起動できませんでした。ターミナルで `kilo --version` を実行してください。",
+  "error.provider.kilocodeMissing":
+    "KiloCode がダウンロードされていません。続行するには Dani Dex でダウンロードしてください。",
+  "error.provider.kilocodeVersionUnreadable": "Kilo Code CLI のバージョンを読み取れません。",
+  "error.provider.kilocodeNoModels": "KiloCode がモデルを提示しませんでした。Dani Dex は代替モデルを推測しません。",
   "error.provider.grokChecksum": "Grok ランタイムのチェックサムが一致しません。",
   "error.provider.grokLicenseChecksum": "Grok ライセンスのチェックサムが一致しません。",
   "error.provider.grokNoticesChecksum": "Grok 通知ファイルのチェックサムが一致しません。",
@@ -81,15 +91,15 @@ export const messages = {
   "error.provider.bunLicenseChecksum": "Bun ライセンスのチェックサムが一致しません。",
   "error.provider.bunxDamaged": "Bun パッケージマネージャーの実行ツールが見つからないか、破損しています。",
   "error.provider.releaseSourcesUnreachable":
-    "dani-dex はプロバイダーのリリース元に接続できませんでした。接続を確認して、もう一度お試しください。",
+    "Dani Dex はプロバイダーのリリース元に接続できませんでした。接続を確認して、もう一度お試しください。",
   "error.provider.runtimesUnsupported": "このプラットフォームではプロバイダーのランタイムを使用できません。",
-  "error.provider.closing": "dani-dex を終了しています。",
+  "error.provider.closing": "Dani Dex を終了しています。",
   "error.provider.removeWhileOn": "ダウンロードを削除する前に、プロバイダーをオフにしてください。",
   "error.provider.removeWhileDownloading": "ダウンロードが終わってから削除してください。",
   "error.provider.removeIncomplete":
     "この CLI のファイルを別のプログラムが使用しています。閉じてから、もう一度お試しください。",
   "error.provider.removeDownloadsFailed": "{providers} の CLI のダウンロードを削除できませんでした。",
-  "error.provider.cliOverride": "dani-dex で更新する前に、明示的な CLI パスの指定を削除してください。",
+  "error.provider.cliOverride": "Dani Dex で更新する前に、明示的な CLI パスの指定を削除してください。",
   "error.provider.runtimeUpdateIncomplete": "ランタイムの更新が完了しませんでした。",
   "error.provider.downloadHttp": "ランタイムのダウンロードが HTTP {status} で失敗しました。",
   "error.provider.downloadNoData": "ランタイムのダウンロードでデータが返されませんでした。",
@@ -106,7 +116,7 @@ export const messages = {
   "error.provider.unexpectedVersion": "プロバイダーのランタイムが予期しないバージョンを返しました。",
   "error.provider.metadataNoData": "ランタイムのメタデータのダウンロードでデータが返されませんでした。",
   "error.provider.metadataTooLarge": "ランタイムのメタデータが大きすぎます。",
-  "error.provider.requestFailed": "dani-dex は {url} をダウンロードできませんでした。{reason}",
+  "error.provider.requestFailed": "Dani Dex は {url} をダウンロードできませんでした。{reason}",
   "error.provider.installRecordMismatch": "ランタイムのインストール記録が一致しません。",
   "error.provider.runtimeChecksum": "プロバイダーのランタイムのチェックサムが一致しません。",
   "error.provider.codexReleaseShape": "Codex のリリース情報の形式が予期しないものです。",
@@ -152,31 +162,31 @@ export const messages = {
   "error.provider.acpNoModels": "ACP CLI が ACP モデルを通知しませんでした。dani-dex は代替モデルを推測しません。",
   "error.provider.endpointRemoveBusy":
     "このエンドポイントを削除する前に、実行中のターンとキューが終わるまでお待ちください。",
-  "error.provider.codexOutdated": "Codex CLI {version} は古すぎます。dani-dex には 0.156.0 以降が必要です。",
+  "error.provider.codexOutdated": "Codex CLI {version} は古すぎます。Dani Dex には 0.156.0 以降が必要です。",
   "error.provider.codexNotStarted": "Codex CLI は見つかりましたが、起動できませんでした。",
   "error.provider.codexNotStartedHint":
     "Codex CLI は見つかりましたが、起動できませんでした。新しいターミナルで `codex --version` を実行してください。",
   "error.provider.codexManagedNotStarted":
-    "ChatGPT はダウンロード済みですが、起動できませんでした。dani-dex でもう一度ダウンロードしてください。",
+    "ChatGPT はダウンロード済みですが、起動できませんでした。Dani Dex でもう一度ダウンロードしてください。",
   "error.provider.codexMissing":
-    "ChatGPT はダウンロードされていません。続けるには dani-dex でダウンロードしてください。",
-  "error.provider.claudeOutdated": "Claude Code {version} は古すぎます。dani-dex には 2.1.232 以降が必要です。",
+    "ChatGPT はダウンロードされていません。続けるには Dani Dex でダウンロードしてください。",
+  "error.provider.claudeOutdated": "Claude Code {version} は古すぎます。Dani Dex には 2.1.232 以降が必要です。",
   "error.provider.claudeNotStarted": "Claude CLI は見つかりましたが、起動できませんでした。",
   "error.provider.claudeNotStartedHint":
     "Claude CLI は見つかりましたが、起動できませんでした。新しいターミナルで `claude --version` を実行してください。",
   "error.provider.claudeManagedNotStarted":
-    "Claude はダウンロード済みですが、起動できませんでした。dani-dex でもう一度ダウンロードしてください。",
+    "Claude はダウンロード済みですが、起動できませんでした。Dani Dex でもう一度ダウンロードしてください。",
   "error.provider.claudeMissing":
-    "Claude はダウンロードされていません。続けるには dani-dex でダウンロードしてください。",
-  "error.provider.grokOutdated": "Grok CLI {version} は古すぎます。dani-dex には 1.0.5 以降が必要です。",
+    "Claude はダウンロードされていません。続けるには Dani Dex でダウンロードしてください。",
+  "error.provider.grokOutdated": "Grok CLI {version} は古すぎます。Dani Dex には 1.0.5 以降が必要です。",
   "error.provider.grokNotStarted": "Grok CLI は見つかりましたが、起動できませんでした。",
   "error.provider.grokNotStartedHint":
     "Grok CLI は見つかりましたが、起動できませんでした。新しいターミナルで `grok --version` を実行してください。",
-  "error.provider.grokMissing": "Grok はダウンロードされていません。続けるには dani-dex でダウンロードしてください。",
+  "error.provider.grokMissing": "Grok はダウンロードされていません。続けるには Dani Dex でダウンロードしてください。",
   "error.provider.opencodeNotStarted":
     "OpenCode を起動できませんでした。ターミナルで `opencode --version` を実行してください。",
   "error.provider.opencodeMissing":
-    "OpenCode はダウンロードされていません。続けるには dani-dex でダウンロードしてください。",
+    "OpenCode はダウンロードされていません。続けるには Dani Dex でダウンロードしてください。",
   "error.provider.codexVersionUnreadable": "Codex CLI のバージョンを読み取れません。",
   "error.provider.claudeVersionUnreadable": "Claude CLI のバージョンを読み取れません。",
   "error.provider.grokVersionUnreadable": "Grok CLI のバージョンを読み取れません。",
@@ -185,7 +195,7 @@ export const messages = {
   "error.provider.connectBeforeProfile": "プロフィールを生成する前に、選択したプロバイダーに接続してください。",
   "error.provider.cliNotReady": "{provider} CLI の準備ができていないか、サインインしていません。",
   "error.provider.cliTimedOut":
-    "{provider} が時間内に応答しませんでした。コンピューターの負荷が高い可能性があります。dani-dex が再試行します。",
+    "{provider} が時間内に応答しませんでした。コンピューターの負荷が高い可能性があります。Dani Dex が再試行します。",
   "error.provider.cliTimedOutRefresh":
     "{provider} が時間内に応答しませんでした。コンピューターの負荷が高い可能性があります。プロバイダーを更新して再試行してください。",
   "error.provider.stoppedBeforeStart":
@@ -195,7 +205,7 @@ export const messages = {
   "error.provider.sessionResumeTimedOut":
     "{provider} が時間内にこのチャットを開けなかったため、このメッセージは開始されませんでした。dani-dex を実行しているコンピューターでプロバイダーを開き、{provider} を選択して再起動をクリックしてください。その後、もう一度お試しください。",
   "error.provider.serviceUnreachable":
-    "{provider} がサービスに接続できません。インターネット接続を確認してください。dani-dex が再試行します。",
+    "{provider} がサービスに接続できません。インターネット接続を確認してください。Dani Dex が再試行します。",
   "error.provider.serviceUnreachableRefresh":
     "{provider} がサービスに接続できません。インターネット接続を確認してから、プロバイダーを更新してください。",
   "error.provider.acpStartTimedOut":
@@ -203,9 +213,9 @@ export const messages = {
   "error.provider.acpModelsTimedOut":
     "{provider} が {seconds} 秒以内にモデルを一覧表示しませんでした。コンピューターの負荷が高い可能性があります。",
   "error.provider.startStopped":
-    "{provider} の起動に続けて何度も失敗したため、dani-dex は再試行を停止しました。プロバイダーを更新して再試行してください。",
+    "{provider} の起動に続けて何度も失敗したため、Dani Dex は再試行を停止しました。プロバイダーを更新して再試行してください。",
   "error.provider.startPaused":
-    "{provider} の起動に続けて何度も失敗しました。dani-dex は次のメッセージまたはルーティンで再試行します。今すぐ試すには、プロバイダーを更新してください。",
+    "{provider} の起動に続けて何度も失敗しました。Dani Dex は次のメッセージまたはルーティンで再試行します。今すぐ試すには、プロバイダーを更新してください。",
   "error.provider.tempDiskSpace":
     "{provider} の起動には 1 GB 以上の空きディスク容量が必要です。空き容量を確保してから、プロバイダーを更新してください。",
   "error.provider.noCodeSignIn": "{provider} にはコードでサインインできません。",
@@ -217,18 +227,18 @@ export const messages = {
   "error.provider.codeLoginUnsupported":
     "このサーバーでは、貼り付けたコードでサインインできません。サーバーのコンピューターのブラウザーでサインインしてください。",
   "error.provider.claudeLoginNotSaved":
-    "Claude は Mac にサインイン情報を保存できませんでした。dani-dex を実行している Mac を再起動してから、Claude をもう一度接続してください。",
+    "Claude は Mac にサインイン情報を保存できませんでした。Dani Dex を実行している Mac を再起動してから、Claude をもう一度接続してください。",
   "error.provider.cliBusyRetry": "{provider} CLI はターンを処理中です。終わるまで待ってから、もう一度お試しください。",
   "error.provider.cliSigningIn":
     "{provider} CLI はサインイン中です。サインインを完了するかキャンセルしてから更新してください。",
   "error.provider.cliBusyUpdate": "{provider} CLI はターンを処理中です。終わるまで待ってから更新してください。",
-  "error.provider.cliSelectFailed": "dani-dex はインストール済みの管理対象 CLI を選択できませんでした。",
+  "error.provider.cliSelectFailed": "Dani Dex はインストール済みの管理対象 CLI を選択できませんでした。",
   "error.provider.noAuthenticatedAccount": "{provider} は認証済みのアカウントを返しませんでした。",
   "error.provider.codexModelProvider":
     "このコンピューターの Codex は別のモデルプロバイダーを使用しています。このプロバイダーは ChatGPT のサインインや OpenAI API キーを使用しません。ChatGPT エージェントは今すぐこのプロバイダーを使用できます。ChatGPT アカウントを使用するには、Codex のモデルプロバイダーを OpenAI に戻してください。",
   "error.provider.signInExpired":
     "{provider} のサインインの有効期限が切れました。続けるには、もう一度サインインしてください。",
-  "error.provider.cliActivateFailed": "dani-dex は管理対象 CLI を有効にできませんでした。",
+  "error.provider.cliActivateFailed": "Dani Dex は管理対象 CLI を有効にできませんでした。",
   "error.provider.noMainlandChinaSignIn": "{provider} には中国本土向けのログインがありません。",
   "error.provider.cliNewVersionNotStarted": "新しいバージョンが起動しませんでした。",
   "error.provider.cliBusyReconnect": "{provider} CLI はターンを処理中です。終わるまで待ってから再接続してください。",
@@ -255,6 +265,8 @@ export const messages = {
     "OpenCode の API キーの有効期限が切れました。OpenCode Console で新しいキーを作成し、OpenCode の設定に貼り付けてから、もう一度お試しください。",
   "error.provider.opencodeKeyRefused":
     "OpenCode Go が保存済みの API キーを拒否しました。キーの有効期限が切れている可能性があります。OpenCode Console で新しいキーを作成し、OpenCode の設定に貼り付けてから、もう一度お試しください。",
+  "error.provider.opencodeOwnGoKeyRefused":
+    "OpenCode は dani-dex に保存したキーを使いませんでした。OpenCode が自身で保持している別の OpenCode Go キーを使い、OpenCode Go がそのキーを拒否しました。そのキーを削除するには、エージェントを実行しているコンピューターのターミナルで `opencode auth logout opencode-go` を実行し、そのキーを選んでください。その後、もう一度お試しください。",
   "error.provider.opencodeGoRequestRefused":
     "OpenCode Go がリクエストを拒否しました。新しい API キーでは解決しません。OpenCode Go のプランが有効でないか、OpenCode Go がお使いのネットワークをブロックしている可能性があります。一部のサービスは VPN、プロキシ、または一部の国をブロックします。OpenCode Console でプランが有効か確認するか、VPN をオフにしてから、もう一度お試しください。別のモデルを選ぶこともできます。",
   "error.provider.opencodeServiceFailure":
@@ -268,11 +280,11 @@ export const messages = {
   "error.provider.opencodeInvalidUpload":
     "OpenCode のモデルプロバイダーが無効なアップロードリクエストを報告しました。別のモデルを選択して続行してください。ルーティンをもう一度作成する前に、保存済みのルーティンを確認してください。\n{detail}",
   "error.provider.opencodeUnreadableContent":
-    "このモデルは、このチャット内のファイルまたは画像を読み取れません。dani-dex はチャット履歴を引き継いだ新しい OpenCode セッションを開始しました。ファイルを外してメッセージをもう一度送信するか、ファイルを読み取れるモデルを選択してください。このモデルをカスタムプロバイダーに追加した場合は、その設定の「入力」で「画像」をオフにしてください。",
+    "このモデルは、このチャット内のファイルまたは画像を読み取れません。Dani Dex はチャット履歴を引き継いだ新しい OpenCode セッションを開始しました。ファイルを外してメッセージをもう一度送信するか、ファイルを読み取れるモデルを選択してください。このモデルをカスタムプロバイダーに追加した場合は、その設定の「入力」で「画像」をオフにしてください。",
   "error.provider.opencodeOutOfMemory":
-    "モデルサーバーのメモリーがこのチャットには足りません。新しいチャットを開始するか、より小さいコンテキスト長でモデルを読み込み、dani-dex のプロバイダー設定に同じウィンドウを入力してください。",
+    "モデルサーバーのメモリーがこのチャットには足りません。新しいチャットを開始するか、より小さいコンテキスト長でモデルを読み込み、Dani Dex のプロバイダー設定に同じウィンドウを入力してください。",
   "error.provider.opencodeContextTooSmall":
-    "このチャットはモデルのコンテキストウィンドウに収まりません。Ollama または LM Studio で、より大きいコンテキスト長でモデルを読み込み、dani-dex のプロバイダー設定に同じウィンドウを入力してください。または、より大きいモデルを選んでください。",
+    "このチャットはモデルのコンテキストウィンドウに収まりません。Ollama または LM Studio で、より大きいコンテキスト長でモデルを読み込み、Dani Dex のプロバイダー設定に同じウィンドウを入力してください。または、より大きいモデルを選んでください。",
   "error.provider.opencodeFreeLimit":
     "OpenCode の無料モデルが使用量の上限に達しました。この上限はすべての無料モデルで共有されます。続けるには、OpenCode の設定に OpenCode Go のキーを貼り付けるか、別のプロバイダーのモデルを選択してください。",
   "error.provider.opencodeProviderFailed":
@@ -292,15 +304,19 @@ export const messages = {
   "error.provider.opencodeSafetyBlocked":
     "モデルのプロバイダーが安全ルールによりこのメッセージをブロックしました。別の言葉でもう一度リクエストを送ってください。次のメッセージもブロックされる場合は、新しいチャットを始めるか、別のモデルを選んでください。",
   "error.provider.opencodeNetwork":
-    "OpenCode がモデルプロバイダーに接続できませんでした。dani-dex を実行しているコンピューターのネットワーク接続を確認してから、もう一度お試しください。\n{detail}",
+    "OpenCode がモデルプロバイダーに接続できませんでした。Dani Dex を実行しているコンピューターのネットワーク接続を確認してから、もう一度お試しください。\n{detail}",
   "error.provider.codexStateBusy":
     "ChatGPT は前回の起動後、まだローカル履歴を準備しています。数分待ってから、もう一度お試しください。",
   "error.provider.codexThreadInUse":
     "別の Codex アプリ (Codex デスクトップアプリ、Codex CLI、IDE 拡張機能など) がこのチャットを開いています。Codex のチャットに書き込めるアプリは一度に 1 つだけです。そのアプリでチャットを閉じてから、メッセージをもう一度送信してください。",
   "error.provider.realtimeLimitZero":
-    "dani-dex のリアルタイム CPU 制限が 0 のため、Linux がプロバイダーを停止しました。この制限はシステムから来ています。rtkit をインストールして起動し (`rtkit-daemon`)、`systemctl --user restart xdg-desktop-portal` を実行してから dani-dex を再起動してください。rtkit がない間は、xdg-desktop-portal を再起動するだけでは解決しません。",
+    "Dani Dex のリアルタイム CPU 制限が 0 のため、Linux がプロバイダーを停止しました。この制限はシステムから来ています。rtkit をインストールして起動し (`rtkit-daemon`)、`systemctl --user restart xdg-desktop-portal` を実行してから Dani Dex を再起動してください。rtkit がない間は、xdg-desktop-portal を再起動するだけでは解決しません。",
   "error.provider.cpuUnsupported":
     "このコンピューターのプロセッサーでは、このプロバイダーを実行できません。別のプロバイダーを使用してください。",
+  "error.provider.largeMemoryPages":
+    "この Linux カーネルは 4 KiB より大きいメモリーページを使用しているため、このプロバイダーを実行できません（Raspberry Pi 5 や Asahi Linux など）。4 KiB ページのカーネルか、別のプロバイダーを使用してください。",
+  "error.provider.ipv6Missing":
+    "このプロバイダーには IPv6 が必要ですが、このコンピューターでは IPv6 がオフになっています。IPv6 をオンにしてから、もう一度お試しください。WSL では、.wslconfig から ipv6.disable=1 を削除し、wsl --shutdown を実行してください。",
   "error.provider.windowsBlocked":
     "スマート アプリ コントロールなどの Windows のセキュリティ設定により、このプロバイダーを起動できませんでした。別のプロバイダーを使ってください。",
   "error.provider.opencodeDatabaseNewer":
@@ -311,8 +327,12 @@ export const messages = {
     "OpenCode のモデルが、回答がないままターンを終了しました。もう一度お試しいただくか、別のモデルを選択してください。",
   "error.provider.opencodeReasoningWithoutAnswer":
     "OpenCode のモデルが、推論のあと回答がないままターンを終了しました。もう一度お試しいただくか、別のモデルを選択してください。",
+  "error.provider.opencodeToolCallsAsText":
+    "OpenCode のモデルが操作をテキストとして書き、実行しませんでした。もう一度お試しいただくか、別のモデルを選択してください。",
   "error.provider.acpNoAnswer":
     "{provider} が回答なしでターンを終了しました。メッセージをもう一度送信するか、新しいチャットを開始してください。",
+  "error.provider.teammateResultsNoAnswer":
+    "{provider} はチームメイトから結果を受け取りましたが、回答なしでターンを終了しました。エージェントに続けるよう頼んでください。",
   "error.provider.noAnswerAfterSteps":
     "{provider} はいくつかのステップを実行した後、回答せずにターンを終了しました。同じ依頼をもう一度送る前に、エージェントに何をしたか尋ねてください。",
   "error.provider.acpRefusedNoReason": "{provider} は回答せずに停止しました。メッセージをもう一度送信してください。",
@@ -324,16 +344,16 @@ export const messages = {
   "error.provider.claudeTurnActive": "コンテキストを更新する前に、実行中の Claude のターンが終わるまでお待ちください。",
   "error.provider.codexLoginRequired":
     "Codex には ChatGPT サブスクリプションでのサインインが必要です。`codex login` を実行してください。",
-  "error.provider.cliUpdateFailed": "dani-dex は {provider} CLI を更新できませんでした。{reason}",
+  "error.provider.cliUpdateFailed": "Dani Dex は {provider} CLI を更新できませんでした。{reason}",
   "error.provider.tryAgain": "もう一度お試しください。",
   "error.provider.noAgentProcess": "{provider} には、このエージェント用に実行中のプロセスがありません。",
   "error.provider.stoppedBeforeAgentProcess": "エージェントのプロセスが開始する前に {provider} が停止しました。",
   "error.provider.archiveUnreadable": "ランタイムのアーカイブを読み取れないか、対応していない形式です。",
   "error.provider.antigravityMissing":
-    "Gemini はダウンロードされていません。続けるには dani-dex でダウンロードしてください。",
+    "Gemini はダウンロードされていません。続けるには Dani Dex でダウンロードしてください。",
   "error.provider.antigravityNotStarted": "Gemini サーバーは見つかりましたが、バージョンを読み取れません。",
   "error.provider.antigravityOverrideInvalid":
-    "OPENBOT_ANTIGRAVITY_PATH の Gemini サーバーが見つからないか、実行できません。パスを修正するか変数を削除してから、dani-dex を再起動してください。",
+    "OPENBOT_ANTIGRAVITY_PATH の Gemini サーバーが見つからないか、実行できません。パスを修正するか変数を削除してから、Dani Dex を再起動してください。",
   "error.provider.antigravityVersionUnreadable": "Gemini サーバーのバージョンを読み取れません。",
   "error.provider.antigravitySignIn": "Gemini を使うには Google でサインインしてください。",
   "error.provider.antigravityModelAtCapacity":
@@ -353,11 +373,13 @@ export const messages = {
   "error.provider.antigravityNetwork":
     "Gemini と Google の接続が切れました。メッセージをもう一度送信してください。({cause})",
   "error.provider.antigravitySessionRejected":
-    "Gemini がこのリクエストを拒否しましたが、原因は示されていません。エージェントが開いた画像など、チャット履歴内の項目が原因の場合があります。dani-dex はチャット履歴を引き継いだ新しい Gemini セッションを開始しました。もう一度お試しください。エラーが続く場合は、別のモデルを選んでください。",
+    "Gemini がこのリクエストを拒否しましたが、原因は示されていません。エージェントが開いた画像など、チャット履歴内の項目が原因の場合があります。Dani Dex はチャット履歴を引き継いだ新しい Gemini セッションを開始しました。もう一度お試しください。エラーが続く場合は、別のモデルを選んでください。",
   "error.provider.antigravityHistoryUnreadable":
-    "Gemini はこのチャットの保存済みの履歴を読み取れませんでした。dani-dex はチャット履歴を引き継いで新しい Gemini セッションを開始しました。メッセージをもう一度送信してください。",
+    "Gemini はこのチャットの保存済みの履歴を読み取れませんでした。Dani Dex はチャット履歴を引き継いで新しい Gemini セッションを開始しました。メッセージをもう一度送信してください。",
   "error.provider.acpTurnStuck":
     "{provider} は前のターンを終了しなかったため、このメッセージを受け付けませんでした。dani-dex はチャット履歴を引き継いで新しい {provider} セッションを開始しました。メッセージをもう一度送信してください。",
+  "error.provider.antigravityLicenseRefused":
+    "Google によると、このアカウントにはこのモデルを使用するライセンスがありません。別のモデルを選んでから、メッセージをもう一度送信してください。\n{detail}",
   "error.provider.antigravityLocationUnsupported":
     "Google は、このエージェントを実行しているコンピューターのネットワーク上の場所からの Gemini の利用を許可していません。別のコンピューターで Gemini を使うか、このエージェントに別のプロバイダーを選んでください。\n{detail}",
   "error.provider.antigravityTurnStopped":
@@ -374,26 +396,28 @@ export const messages = {
   "error.provider.cursorChecksum": "Cursor ランタイムのチェックサムが一致しません。",
   "error.provider.cursorReleaseShape": "Cursor のリリースの形式が予期しないものです。",
   "error.provider.cursorMissing":
-    "Cursor はダウンロードされていません。続けるには dani-dex でダウンロードしてください。",
+    "Cursor はダウンロードされていません。続けるには Dani Dex でダウンロードしてください。",
   "error.provider.cursorNotStarted": "Cursor エージェントは見つかりましたが、バージョンを読み取れません。",
   "error.provider.cursorVersionUnreadable": "Cursor エージェントのバージョンを読み取れません。",
   "error.provider.cursorSignIn": "Cursor を使うには Cursor でサインインするか、CURSOR_API_KEY を設定してください。",
   "error.provider.cursorSignInUnusable":
     "Cursor がサインイン情報でサーバーに接続できませんでした。インターネット接続を確認してから、もう一度 Cursor にサインインしてください。",
+  "error.provider.cursorNoModels":
+    "Cursor からモデルの一覧が届きませんでした。「接続」を選んで、もう一度 Cursor にサインインしてください。このメッセージが消えない場合は、Cursor のプランでモデルを使えるか確認してください。",
   "error.provider.clineArchivePath": "Cline のアーカイブに予期しないパスがあります。",
   "error.provider.clinePackageMismatch": "Cline のパッケージがランタイムカタログと一致しません。",
   "error.provider.clineChecksum": "Cline ランタイムのチェックサムが一致しません。",
   "error.provider.clineLicenseChecksum": "Cline のライセンスのチェックサムが一致しません。",
-  "error.provider.clineMissing": "Cline はダウンロードされていません。続けるには dani-dex でダウンロードしてください。",
-  "error.provider.clineOutdated": "Cline CLI {version} は古すぎます。dani-dex には 3.0.68 以降が必要です。",
+  "error.provider.clineMissing": "Cline はダウンロードされていません。続けるには Dani Dex でダウンロードしてください。",
+  "error.provider.clineOutdated": "Cline CLI {version} は古すぎます。Dani Dex には 3.0.68 以降が必要です。",
   "error.provider.clineNotStarted": "Cline を起動できませんでした。ターミナルで `cline --version` を実行してください。",
   "error.provider.clineVersionUnreadable": "Cline CLI のバージョンを読み取れません。",
   "error.provider.clineSignIn": "Cline を使うには Cline でサインインするか、CLINE_API_KEY を設定してください。",
   "error.provider.kimiArchivePath": "Kimi のアーカイブに予期しないパスがあります。",
   "error.provider.kimiChecksum": "Kimi ランタイムのチェックサムが一致しません。",
   "error.provider.kimiLicenseChecksum": "Kimi のライセンスのチェックサムが一致しません。",
-  "error.provider.kimiMissing": "Kimi はダウンロードされていません。続けるには dani-dex でダウンロードしてください。",
-  "error.provider.kimiOutdated": "Kimi CLI {version} は古すぎます。dani-dex には 1.52.0 以降が必要です。",
+  "error.provider.kimiMissing": "Kimi はダウンロードされていません。続けるには Dani Dex でダウンロードしてください。",
+  "error.provider.kimiOutdated": "Kimi CLI {version} は古すぎます。Dani Dex には 1.52.0 以降が必要です。",
   "error.provider.kimiNotStarted": "Kimi を起動できませんでした。ターミナルで `kimi --version` を実行してください。",
   "error.provider.kimiVersionUnreadable": "Kimi CLI のバージョンを読み取れません。",
   "error.provider.kimiSignIn": "Kimi を使うには Kimi Code でサインインしてください。",
@@ -412,57 +436,71 @@ export const messages = {
   "error.provider.hermesTurnFailed":
     "Hermes はこのターンを完了できませんでした。返信に理由が書かれている場合は、その指示に従ってください。書かれていない場合は、このエージェントの MCP サーバーが利用できない可能性があります。マーケットプレイス、アプリで確認してから、メッセージをもう一度送信してください。",
   "error.provider.hermesRefused":
-    "Hermes は開始前にこのメッセージを拒否しました。もう一度送信してください。Hermes がすべてのメッセージを拒否する場合は、このエージェントを実行しているコンピューターで dani-dex を再起動してください。",
+    "Hermes は開始前にこのメッセージを拒否しました。もう一度送信してください。Hermes がすべてのメッセージを拒否する場合は、このエージェントを実行しているコンピューターで Dani Dex を再起動してください。",
   "error.provider.hermesConnectionLost":
     "このメッセージの処理中に Hermes の接続が切れたため、作業が完了したかどうかわかりません。メッセージをもう一度送信する前に、エージェントが行ったことを確認してください。",
   "error.provider.copilotThinkingRejected":
     "GitHub Copilot はこのモデルを使用できませんでした。モデルが思考の設定を受け付けませんでした。このエージェントに別のモデルを選択してから、メッセージをもう一度送信してください。",
+  "error.provider.copilotAnswerIncomplete":
+    "モデルが回答を完了する前に停止しました。メッセージをもう一度送信するか、このエージェントに別のモデルを選択してください。",
   "error.provider.usageLimitReached": "アカウントが使用量の上限に達しました。",
   "error.provider.claudeContextFull":
-    "このチャットは Claude には長くなりすぎました。dani-dex はチャット履歴を引き継いだ新しい Claude Code セッションを開始しました。もう一度お試しください。",
+    "このチャットは Claude には長くなりすぎました。Dani Dex はチャット履歴を引き継いだ新しい Claude Code セッションを開始しました。もう一度お試しください。",
   "error.provider.claudeApiKeyNoCredit":
     "Anthropic API キーに API クレジットがありません。Claude のプランは API キーでのリクエストには使われません。Anthropic Console でクレジットを追加するか、設定で Claude にサインインして、エージェントのモデルメニューで Claude アカウントを選択してください。",
   "error.provider.claudeAccountNoCredit":
     "Claude アカウントのクレジット残高が不足しています。高速モードなど一部のリクエストは、Claude のプランに使用量が残っていても使用クレジットを使います。Claude アカウントで使用クレジットを追加するか、エージェントのモデルメニューで別のモデルを選択してください。",
+  "error.provider.claudeCustomEndpointBilling":
+    "Claude Code は Anthropic ではなく {host} にリクエストを送っています。Claude Code の設定または環境変数でこの API アドレスが指定されています。{host} はアカウント残高のためにリクエストを拒否しました。Claude のプランの問題ではありません。{host} のアカウントに残高を追加するか、エージェントのモデルメニューで別のモデルを選択してください。\n{detail}",
   "error.provider.claudeServiceBlocked":
     "Claude のサービスがこのリクエストをブロックしました。通常は Claude 側の一時的な問題で、アカウントの問題ではありません。数分後にもう一度メッセージを送信してください。",
   "error.provider.foreignReasoning":
-    "別のアカウントまたは API キーが受け取ったため、{provider} はこのチャットの以前の推論を受け付けませんでした。dani-dex はチャット履歴を引き継いだ新しい {provider} セッションを開始しました。もう一度お試しください。",
+    "別のアカウントまたは API キーが受け取ったため、{provider} はこのチャットの以前の推論を受け付けませんでした。Dani Dex はチャット履歴を引き継いだ新しい {provider} セッションを開始しました。もう一度お試しください。",
   "error.provider.blankHistoryText":
-    "保存された履歴に空のメッセージがあるため、モデルはこのチャットを受け付けませんでした。dani-dex はチャット履歴を引き継いだ新しい {provider} セッションを開始しました。もう一度お試しください。",
+    "保存された履歴に空のメッセージがあるため、モデルはこのチャットを受け付けませんでした。Dani Dex はチャット履歴を引き継いだ新しい {provider} セッションを開始しました。もう一度お試しください。",
   "error.provider.codexHistoryItemMissing":
-    "保存された履歴の項目が見つからないため、Codex はこのチャットを続行できませんでした。dani-dex はチャット履歴を引き継いだ新しい Codex セッションを開始しました。もう一度お試しください。",
+    "保存された履歴の項目が見つからないため、Codex はこのチャットを続行できませんでした。Dani Dex はチャット履歴を引き継いだ新しい Codex セッションを開始しました。もう一度お試しください。",
   "error.provider.codexRequestRefused":
-    "{provider} がこのチャットのリクエストを拒否しましたが、原因は示されていません。画像の多い長いチャットで起こることがあります。dani-dex はチャット履歴を引き継いだ新しい {provider} セッションを開始しました。もう一度お試しください。",
+    "{provider} がこのチャットのリクエストを拒否しましたが、原因は示されていません。画像の多い長いチャットで起こることがあります。Dani Dex はチャット履歴を引き継いだ新しい {provider} セッションを開始しました。もう一度お試しください。",
   "error.provider.codexSafetyBlocked":
     "{provider} が安全ルールによりこのメッセージをブロックしました: {reason} エージェントにはこのメッセージが見えなくなったため、次のメッセージは止まりません。別の言葉でもう一度リクエストを送ってください。",
   "error.provider.codexSafetyBlockedKept":
     "{provider} が安全ルールによりこのメッセージをブロックしました: {reason} 次のメッセージも {provider} にブロックされる場合は、新しいチャットを開始してください。",
   "error.provider.codexAudioRefused":
     "このモデルは音声を聞けないため、このチャットの音声を受け付けませんでした。dani-dex はチャット履歴を引き継いだ新しい Codex セッションを開始しました。続けるには、リクエストをもう一度送信し、音声を使わずに作業するようエージェントに頼んでください。音声を確認するには、エージェントのモデルメニューで音声を聞けるモデルを選択してください。",
+  "error.provider.codexAccountSettingsUnreadable":
+    "Codex が ChatGPT アカウントの設定を読み込めなかったため、エージェントが停止しました。もう一度お試しください。再び停止する場合は、サーバー設定 → プロバイダーで ChatGPT の「再接続」を選択してください。",
   "error.provider.imageTooSmall":
-    "画像が小さすぎるため、モデルはこのチャットの画像を受け付けませんでした。dani-dex はチャット履歴を引き継いだ新しい {provider} セッションを開始しました。もう一度お試しください。",
+    "画像が小さすぎるため、モデルはこのチャットの画像を受け付けませんでした。Dani Dex はチャット履歴を引き継いだ新しい {provider} セッションを開始しました。もう一度お試しください。",
   "error.provider.imageTooLarge":
-    "画像が大きすぎるため、モデルはこのチャットの画像を受け付けませんでした。dani-dex はチャット履歴を引き継いだ新しい {provider} セッションを開始しました。もう一度お試しください。",
+    "画像が大きすぎるため、モデルはこのチャットの画像を受け付けませんでした。Dani Dex はチャット履歴を引き継いだ新しい {provider} セッションを開始しました。もう一度お試しください。",
   "error.provider.imageCountLimit":
     "画像が多すぎるため、モデルはこのチャットを受け付けませんでした。dani-dex はチャット履歴を引き継いだ新しい {provider} セッションを開始しました。もう一度お試しください。",
+  "error.provider.imageCountLimitRepeated":
+    "画像が多すぎるため、モデルはこのチャットをまた受け付けませんでした。1 つのタスクがこのモデルの上限より多くの画像を開くため、新しいセッションでは解決しません。「新しいチャット」を選択し、各ステップで開く画像を減らすようエージェントに頼むか、より多くの画像を受け付けるモデルを選択してください。",
   "error.provider.imageUnreadable":
-    "モデルはこのチャット内の画像を読み取れませんでした。dani-dex はチャット履歴を引き継いだ新しい {provider} セッションを開始しました。もう一度お試しください。画像を送った場合は、別の画像を送ってください。",
+    "モデルはこのチャット内の画像を読み取れませんでした。Dani Dex はチャット履歴を引き継いだ新しい {provider} セッションを開始しました。もう一度お試しください。画像を送った場合は、別の画像を送ってください。",
   "error.provider.requestTooLarge":
-    "このチャットは大きくなりすぎて、モデルに送信できません。多くの場合、チャット内の画像が原因です。dani-dex はチャット履歴を引き継いだ新しい {provider} セッションを開始しました。もう一度お試しください。",
+    "このチャットは大きくなりすぎて、モデルに送信できません。多くの場合、チャット内の画像が原因です。Dani Dex はチャット履歴を引き継いだ新しい {provider} セッションを開始しました。もう一度お試しください。",
   "error.provider.opencodeSessionRejected":
     "OpenCode がリクエストを拒否しましたが、原因は示されていません。長いチャットやモデルの変更後に起こることがあります。dani-dex はチャット履歴を引き継いだ新しい OpenCode セッションを開始しました。もう一度お試しください。エラーが続く場合は、別のモデルを選ぶか推論レベルを下げてください。",
   "error.provider.opencodeInputRefused":
     "モデルがこのチャットの内容を拒否しましたが、原因は示されていません。PDF や画像など、チャット内のファイルが原因のことがあります。dani-dex はチャット履歴を引き継いだ新しい OpenCode セッションを開始しました。ファイルを外してもう一度メッセージを送るか、別のモデルを選んでください。",
   "error.provider.opencodeCompactionFailed":
-    "モデルがこの長いチャットを要約できず、コンテキストウィンドウに空きを作れませんでした。dani-dex はチャット履歴を引き継いだ新しい OpenCode セッションを開始しました。もう一度お試しください。エラーが続く場合は、より高性能なモデルを選んでください。",
+    "モデルがこの長いチャットを要約できず、コンテキストウィンドウに空きを作れませんでした。Dani Dex はチャット履歴を引き継いだ新しい OpenCode セッションを開始しました。もう一度お試しください。エラーが続く場合は、より高性能なモデルを選んでください。",
   "error.provider.museMcpStartupFault":
-    "Muse が MCP サーバーを起動できず、このセッションで MCP をブロックしました。dani-dex はチャット履歴を引き継いだ新しい Muse セッションを開始しました。もう一度お試しください。エラーが続く場合は、このエージェントの Computer Use または失敗した MCP サーバーをオフにしてください。",
+    "Muse が MCP サーバーを起動できず、このセッションで MCP をブロックしました。Dani Dex はチャット履歴を引き継いだ新しい Muse セッションを開始しました。もう一度お試しください。エラーが続く場合は、このエージェントの Computer Use または失敗した MCP サーバーをオフにしてください。",
   "error.provider.claudeSessionMissing":
     "Claude Code はこのチャットの保存済みセッションを見つけられませんでした。dani-dex はチャット履歴を引き継いだ新しい Claude Code セッションを開始しました。もう一度お試しください。",
+  "error.provider.opencodeSessionMissing":
+    "OpenCode はこのチャットの保存済みセッションを見つけられませんでした。dani-dex はチャット履歴を引き継いだ新しい OpenCode セッションを開始しました。もう一度お試しください。",
   "error.provider.grokSignIn": "Grok を使うには `grok login` を実行するか、XAI_API_KEY を設定してください。",
+  "error.provider.acpSignInNoStart":
+    "プロバイダーが起動しなかったため、ログインを開始できませんでした。もう一度お試しいただくか、dani-dex を再起動してください。",
   "error.provider.acpSignInTimedOut": "サインインがタイムアウトしました。",
   "error.provider.acpSignInStopped": "サインインが完了する前に停止しました。",
+  "error.provider.geminiNoBrowserUseCode":
+    "このコンピューターには Google ログイン用のブラウザーがありません。「コードでログイン」を選び、任意のデバイスでリンクを開いてから、コードを貼り付けてください。",
   "error.provider.geminiBrowserUnavailable":
     "Gemini はサインインページを開けませんでした。ブラウザーと xdg-utils をインストールしてから、このホストのデスクトップセッションで接続してください。デスクトップのないサーバーではこのサインインを完了できません。",
   "error.provider.geminiBrowserOpenFailed":
@@ -470,7 +508,7 @@ export const messages = {
   "error.provider.acpSignInFailed": "サインインが完了しませんでした。",
   "error.provider.acpSignInFailedReason": "サインインが完了しませんでした: {reason}",
   "error.provider.acpSignInNetwork":
-    "サインインでプロバイダーのサーバーに接続できませんでした。dani-dex を実行しているコンピューターのネットワーク接続と DNS 設定を確認してから、もう一度お試しください。",
+    "サインインでプロバイダーのサーバーに接続できませんでした。Dani Dex を実行しているコンピューターのネットワーク接続と DNS 設定を確認してから、もう一度お試しください。",
   "error.provider.acpSignOutFailed": "サインアウトが完了しませんでした。",
   "error.provider.acpSignOutFailedReason": "サインアウトが完了しませんでした: {reason}",
   "error.provider.acpSignInMethodMissing":
@@ -485,7 +523,7 @@ export const messages = {
   "error.provider.geminiAccountSettingsUnreadable":
     "Gemini がこのアカウントの設定ファイルを開けないため、サインインできません。このアカウントを削除してから、もう一度追加してください。",
   "error.provider.geminiSettingsUnreadable":
-    "Gemini がこのコンピューターで設定ファイルを開けないため、サインインできません。Gemini を使うほかのアプリを終了してから、dani-dex を終了してもう一度開いてください。",
+    "Gemini がこのコンピューターで設定ファイルを開けないため、サインインできません。Gemini を使うほかのアプリを終了してから、Dani Dex を終了してもう一度開いてください。",
   "error.provider.geminiVerificationRequired":
     "Gemini が応答するには、Google でアカウントの確認が必要です。ブラウザーで Google アカウントを確認してから、もう一度メッセージを送信してください。",
   "error.provider.keyProviderRefused":
@@ -499,7 +537,7 @@ export const messages = {
   "error.provider.modelServiceRefusedReason":
     "モデルサービスがリクエストを拒否しました: {reason}。別のモデルを選択するか、サービスでこのモデルへのアクセス権を確認してください。",
   "error.provider.messageTooLarge":
-    "{limit} MB を超えるメッセージを送信したため、dani-dex は {provider} を停止しました。",
+    "{limit} MB を超えるメッセージを送信したため、Dani Dex は {provider} を停止しました。",
   "error.provider.customAgentIdInvalid":
     "エージェント ID には英小文字、数字、`-` のみを使用してください。組み込みプロバイダーの ID は使用できません。",
   "error.provider.customAgentEnvInvalid":
@@ -511,11 +549,11 @@ export const messages = {
   "error.provider.customAgentWindowsScript":
     ".cmd または .bat のコマンドの引数には、英字、数字、および - _ . , : = @ + / \\ のみを使用できます。",
   "error.provider.customAgentNotFound":
-    "dani-dex は {command} を見つけられません。コマンドの完全なパスを入力してください。",
+    "Dani Dex は {command} を見つけられません。コマンドの完全なパスを入力してください。",
   "error.provider.customAgentCheckTimedOut": "エージェントは 20 秒以内に応答しませんでした。",
   "error.provider.customAgentCheckStopped": "エージェントは応答する前に停止しました。",
   "error.provider.customAgentProtocolVersion":
-    "このエージェントは ACP バージョン {version} を使用しています。dani-dex はバージョン 1 を使用します。",
+    "このエージェントは ACP バージョン {version} を使用しています。Dani Dex はバージョン 1 を使用します。",
   "error.provider.customAgentCheckFailed": "エージェントは ACP エージェントとして応答しませんでした。",
   "error.provider.customAgentRemoveBusy":
     "このカスタムエージェントを削除する前に、実行中のターンとキューが終わるまでお待ちください。",
@@ -523,7 +561,7 @@ export const messages = {
   "error.provider.customAgentMissing": "このカスタムエージェントは現在保存されていません。別のモデルを選んでください。",
   "error.provider.customAgentSignIn": "エージェント自身のコマンドでサインインしてから、もう一度お試しください。",
   "error.provider.customAgentsReadOnly":
-    "保存されたカスタムエージェントは新しいバージョンの dani-dex で書き込まれたか、ファイルを読み取れません。変更するには dani-dex を更新してください。",
+    "保存されたカスタムエージェントは新しいバージョンの Dani Dex で書き込まれたか、ファイルを読み取れません。変更するには Dani Dex を更新してください。",
   "error.provider.customAgentNoSecureStorage":
     "このコンピューターには安全なストレージがないため、環境変数の値を保存できません。値を削除して、もう一度お試しください。",
   "error.provider.customAgentNotSaved":
@@ -532,17 +570,17 @@ export const messages = {
     "{reason}。「ワークスペースのみ」がこれをブロックしています。「フルアクセス」をお試しください。",
   "error.provider.customAgentTooMany": "保存できるカスタムエージェントは最大 {count} 個です。",
   "error.provider.customAgentEnvValueMissing": "{name} の値を入力してください。",
-  "error.provider.off": "{provider} は dani-dex でオフになっています。まずプロバイダーの設定でオンにしてください。",
+  "error.provider.off": "{provider} は Dani Dex でオフになっています。まずプロバイダーの設定でオンにしてください。",
   "error.provider.inUse":
     "エージェントが {provider} を使用しています。このプロバイダーをオフにする前に、そのエージェントのモデルを変更してください。",
   "error.provider.useBusy": "プロバイダーの確認またはサインインが終わるまで待ってから、もう一度お試しください。",
   "error.provider.useSettingsReadOnly":
-    "保存されたプロバイダーの設定を読み取れません。変更する前に dani-dex を更新してください。",
-  "error.provider.useChangeFailed": "dani-dex はプロバイダーの設定を変更できませんでした。",
+    "保存されたプロバイダーの設定を読み取れません。変更する前に Dani Dex を更新してください。",
+  "error.provider.useChangeFailed": "Dani Dex はプロバイダーの設定を変更できませんでした。",
   "error.provider.accountsUnsupported": "{provider} で使えるアカウントは 1 つだけです。",
   "error.provider.accountNeedsConnection": "別のアカウントを追加する前に {provider} に接続してください。",
   "error.provider.usageResetUnsupported": "{provider} は使用量の上限をリセットできません。",
-  "error.provider.signOutUnsupported": "dani-dex は {provider} のサインインを切断できません。",
+  "error.provider.signOutUnsupported": "Dani Dex は {provider} のサインインを切断できません。",
   "error.provider.usageResetNotConnected":
     "使用量をリセットする前に、この {provider} アカウントにもう一度サインインしてください。",
   "error.provider.accountLimit": "{provider} で使えるアカウントは最大 {limit} 個です。",
@@ -553,7 +591,7 @@ export const messages = {
   "error.provider.accountUsesKey":
     "この {provider} アカウントは保存された API キーを使うため、サインインはありません。キーはサーバーの設定 → プロバイダーで変更してください。",
   "error.provider.accountNeedsKey":
-    "新しい {provider} アカウントには API キーが必要です。このデバイスの dani-dex を更新してから、もう一度アカウントを追加してください。",
+    "新しい {provider} アカウントには API キーが必要です。このデバイスの Dani Dex を更新してから、もう一度アカウントを追加してください。",
   "error.provider.accountKeyRefused":
     "{provider} はこの API キーを受け付けませんでした。キーを確認して、もう一度お試しください。",
   "error.provider.accountKeyUnreachable":
@@ -563,7 +601,7 @@ export const messages = {
   "error.provider.accountInUse":
     "このアカウントを使うエージェントが作業中です。エージェントが停止してからもう一度お試しください。",
   "error.provider.accountsReadOnly":
-    "保存されたプロバイダーのアカウントを読み取れません。変更する前に dani-dex を更新してください。",
+    "保存されたプロバイダーのアカウントを読み取れません。変更する前に Dani Dex を更新してください。",
   "error.provider.accountSignedOut":
     "この {provider} アカウントはサインアウトしています。もう一度サインインしてください。",
   "error.provider.sessionSettingUnavailable": "この設定は現在のプロバイダーセッションでは利用できません。",
@@ -574,11 +612,16 @@ export const messages = {
   "error.provider.piOutdated":
     "Pi {version} は古すぎます。ネイティブ RPC と MCP に対応するには、Pi 1.1.0 以降をインストールしてください。",
   "error.provider.nativeMissing": "{provider} CLI がインストールされていません。設定でダウンロードしてください。",
-  "error.provider.nativeNotStarted": "{provider} CLI を起動できませんでした。",
+  "error.provider.nativeNotStarted":
+    "dani-dex はインストール済みの {provider} を見つけましたが、起動しませんでした。{provider} を更新するか再インストールしてから、もう一度お試しください。",
+  "error.provider.nativeManagedNotStarted":
+    "このサーバーを実行するコンピューターで {provider} が起動しませんでした。そのコンピューターで dani-dex を再起動してください。それでも起動しない場合は、ヘルプ > 問題を報告 を選んでください。",
   "error.provider.nativeVersionUnreadable": "{provider} CLI のバージョンを読み取れませんでした。",
   "error.provider.piSessionBusy": "現在の Pi のターンが終わるまでお待ちください。",
   "error.provider.acpSessionBusy":
     "{provider} は停止したターンをまだ終了しています。少し待ってからもう一度お試しください。",
+  "error.provider.acpSettingsConflict":
+    "dani-dex が設定を適用している間に {provider} がこのチャットを変更しました。もう一度お試しください。",
   "error.provider.acpSessionStale":
     "{provider} はこのチャットの最新の状態を読み込めませんでした。もう一度メッセージを送信してください。",
   "error.provider.acpModelNotOffered":
@@ -610,7 +653,7 @@ export const messages = {
   "error.provider.museConnectionFailed":
     "Muse への接続に失敗しました。保存された履歴を復元するには、会話を再開してください。",
   "error.provider.museUnknownSession": "不明な Muse セッションです。",
-  "error.provider.museInvalidToolResult": "dani-dex ツールの結果が無効です。",
+  "error.provider.museInvalidToolResult": "Dani Dex ツールの結果が無効です。",
   "error.provider.museMcpRequired": "Muse はセッションの MCP サーバーに対応している必要があります。",
   "error.provider.museSessionMismatch": "Muse が別のセッションを返しました。",
   "error.provider.museCompactRejected": "Muse が圧縮を受け付けませんでした。",

@@ -32,7 +32,7 @@ export const messages = defineMessages("update", {
   "update.provider.showDetails": "Show details",
   "update.provider.hideDetails": "Hide details",
 
-  "update.scheduled.title": "{name} scheduled a Dani Dex update",
+  "update.scheduled.title": "{name} scheduled an Dani Dex update",
   "update.scheduled.automaticTitle": "Dani Dex installs an update",
   "update.scheduled.whenIdle": "Dani Dex restarts when the agents are idle.",
   "update.scheduled.now": "Dani Dex restarts when the update is downloaded.",
@@ -44,6 +44,7 @@ export const messages = defineMessages("update", {
   "update.idleRestart.description": "New routine runs wait until the restart.",
   "update.idleRestart.waitingFor": "Waiting for {reasons}.",
   "update.idleRestart.cancel": "Cancel restart",
+  "update.idleRestart.openSettings": "Open update settings",
   "update.idleRestart.restartNow": "Restart now",
   "update.idleRestart.restartNowTitle": "Restart Dani Dex now?",
   "update.idleRestart.restartNowDescription": "Agent turns and routine runs that did not finish stop now.",
@@ -53,7 +54,7 @@ export const messages = defineMessages("update", {
   "update.idleRestart.failedTitle": "Dani Dex did not restart",
 
   "update.whatsNew.title": "What’s new in Dani Dex",
-  "update.whatsNew.description": "The new features and changes in this version of dani-dex.",
+  "update.whatsNew.description": "The new features and changes in this version of Dani Dex.",
   "update.whatsNew.version": "Version {version}",
   "update.whatsNew.updatedFrom": "Updated from {from} to {to}",
   "update.whatsNew.group.added": "New",

@@ -37,6 +37,9 @@ export const messages = {
   "sidebar.filter.allFolders": "Все папки",
   "sidebar.filter.clear": "Сбросить фильтры",
   "sidebar.filter.noMatch": "Нет чатов по этим фильтрам",
+  "sidebar.tabs.label": "Вкладки чатов",
+  "sidebar.tabs.all": "Все",
+  "sidebar.tabs.edit": "Изменить вкладки",
   "sidebar.order.title": "Сортировка чатов",
   "sidebar.order.manual": "Вручную",
   "sidebar.order.recent": "Недавняя активность",
@@ -208,7 +211,7 @@ export const messages = {
   "sidebar.delete.pending": "Удаление…",
   "sidebar.delete.title": "Удалить «{name}»?",
   "sidebar.delete.agentDescription":
-    "Агент и его диалог в dani-dex будут удалены из приложения вместе с очередью, памятью, регулярными задачами и рабочим пространством. История, которую отдельно хранит подключённый CLI-провайдер, не удаляется.",
+    "Агент и его диалог в Dani Dex будут удалены из приложения вместе с очередью, памятью, регулярными задачами и рабочим пространством. История, которую отдельно хранит подключённый CLI-провайдер, не удаляется.",
   "sidebar.delete.channelDescription":
     "Канал будет остановлен. Его история останется в разделе «Удалённые каналы» только для просмотра. Оттуда канал можно восстановить. Агенты-участники сохранятся.",
   "sidebar.delete.sectionDescription":
@@ -226,6 +229,9 @@ export const messages = {
   "sidebar.mobileApp.iphone": "iPhone",
   "sidebar.mobileApp.android": "Android",
   "sidebar.mobileApp.dismiss": "Закрыть объявление о мобильном приложении",
+  "sidebar.chromeExtension.title": "Ваши агенты в Chrome",
+  "sidebar.chromeExtension.add": "Установить в Chrome",
+  "sidebar.chromeExtension.dismiss": "Закрыть объявление о расширении Chrome",
   "sidebar.storage.lowTitle": "Хранилище почти заполнено",
   "sidebar.storage.fullTitle": "Хранилище заполнено",
   "sidebar.storage.body": "Занято {used} из {total} на {server}.",
@@ -250,6 +256,6 @@ export const messages = {
   "sidebar.community.title": "Присаживайтесь.",
   "sidebar.community.body": "В будущем ИИ есть место для вас. Присоединяйтесь к сообществу в Discord и X.",
   "sidebar.community.joinDiscord": "Войти в Discord",
-  "sidebar.community.followX": "Читать dani-dex в X",
+  "sidebar.community.followX": "Читать Dani Dex в X",
   "sidebar.community.dismiss": "Закрыть приглашение в сообщество",
 } as const satisfies PartialTranslation<typeof source>;

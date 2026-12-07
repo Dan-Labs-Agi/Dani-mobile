@@ -41,13 +41,14 @@ export const messages = {
   "agentSettings.folders.inWorkspace": "{folder} è nel workspace, quindi {agent} può già modificarla",
   "agentSettings.folders.inShared": "{folder} è nella cartella condivisa, quindi {agent} può già modificarla",
   "agentSettings.folders.inFolder": "{folder} è in {parent}, che è già aggiunta",
-  "agentSettings.folders.protected": "Non puoi aggiungere {folder}: contiene dati di dani-dex o i file di altri agenti",
+  "agentSettings.folders.protected": "Non puoi aggiungere {folder}: contiene dati di Dani Dex o i file di altri agenti",
   "agentSettings.folders.missing": "{folder} non è una cartella di questo computer",
   "agentSettings.folders.limit": {
     one: "Puoi aggiungere al massimo {count} cartella",
     other: "Puoi aggiungere al massimo {count} cartelle",
   },
   "agentSettings.folders.browse.places": "Vai a",
+  "agentSettings.folders.browse.path": "Percorso della cartella",
   "agentSettings.folders.browse.home": "Cartella Inizio",
   "agentSettings.folders.browse.parent": "Su a {folder}",
   "agentSettings.folders.browse.failed": "Impossibile aprire questa cartella.",
@@ -94,6 +95,7 @@ export const messages = {
   "agentSettings.backupModels.limited": "Limite di utilizzo raggiunto · saltato",
   "agentSettings.backupModels.unavailable": "Non disponibile ora · saltato",
   "agentSettings.backupModels.withAccount": "{model} · {account}",
+  "agentSettings.backupModels.withProvider": "{model} · {provider}",
   "agentSettings.backupModels.note":
     "Se un limite di utilizzo ferma {name} dopo l'inizio del lavoro, {name} continua lo stesso lavoro con il primo modello disponibile nell'ordine. Torna a {model} quando il limite termina, o 10 minuti dopo un errore del provider.",
   "agentSettings.groups.brain": "Cervello",
@@ -125,17 +127,7 @@ export const messages = {
   "agentSettings.avatar.replaceImage": "Sostituisci l'immagine",
   "agentSettings.avatar.uploadImage": "Carica un'immagine",
   "agentSettings.avatar.imageHint": "PNG, JPEG, GIF o WebP · ritaglio quadrato",
-  "agentSettings.avatar.resetToId": "Ripristina da ID",
   "agentSettings.avatar.shape": "Forma",
-  "agentSettings.avatar.shuffle": "Volto casuale",
-  "agentSettings.avatar.style": "Stile dell'avatar",
-  "agentSettings.avatar.stylePlush": "Peluche",
-  "agentSettings.avatar.styleFlat": "Piatto",
-  "agentSettings.avatar.shapes": "Forme dell’avatar",
-  "agentSettings.avatar.shapeOption": "Forma {number}",
-  "agentSettings.avatar.eyes": "Occhi",
-  "agentSettings.avatar.eyesLabel": "Occhi dell’avatar",
-  "agentSettings.avatar.eyesOption": "Occhi {number}",
   "agentSettings.avatar.color": "Colore",
   "agentSettings.avatar.colorLabel": "Colore dell'avatar",
   "agentSettings.avatar.autoColor": "Colore automatico dell'avatar",
@@ -155,7 +147,7 @@ export const messages = {
   "agentSettings.runtime.fullAccessNote":
     "L'agente gira con accesso completo al computer dal suo workspace e dalla cartella condivisa.",
   "agentSettings.runtime.askNote":
-    "Ti chiede prima di usare un tool di dani-dex o pubblicare un sito, e quando il suo provider chiede un'approvazione.",
+    "Ti chiede prima di usare un tool di Dani Dex o pubblicare un sito, e quando il suo provider chiede un'approvazione.",
   "agentSettings.runtime.fullNote": "Agisce senza chiedere, tranne per le domande che ti pone.",
 
   "agentSettings.access.workspace": "Solo workspace",
@@ -191,9 +183,13 @@ export const messages = {
   "agentSettings.deleteHistory.button": "Elimina",
   "agentSettings.deleteHistory.confirmTitle": "Eliminare la cronologia della chat con {name}?",
   "agentSettings.deleteHistory.confirmDescription":
-    "Tutti i messaggi e i file di questa chat vengono eliminati da dani-dex e l'agente li dimentica. Non puoi annullare. Thread secondari, istruzioni, modello, strumenti, memorie, spazio di lavoro e browser non cambiano.",
+    "Tutti i messaggi e i file di questa chat vengono eliminati da Dani Dex e l'agente li dimentica. Non puoi annullare. Thread secondari, istruzioni, modello, strumenti, memorie, spazio di lavoro e browser non cambiano.",
   "agentSettings.deleteHistory.confirm": "Elimina cronologia",
   "agentSettings.deleteHistory.failed": "Impossibile eliminare la cronologia.",
+  "agentSettings.deleteAgent.title": "Elimina agente",
+  "agentSettings.deleteAgent.description":
+    "L’agente, la sua chat, le memorie, le routine e il workspace vengono eliminati da dani-dex.",
+  "agentSettings.deleteAgent.button": "Elimina",
 
   "agentSettings.fullAccess.title": "Dare accesso completo a questo agente?",
   "agentSettings.fullAccess.askTitle": "Far lavorare questo agente fuori dal suo workspace?",
@@ -222,7 +218,7 @@ export const messages = {
   "agentSettings.runtime.workspaceEnforcedClaude":
     "Una modifica a un file all'esterno te la chiede prima. Un comando non può scrivere all'esterno.",
   "agentSettings.runtime.workspaceUnlimited":
-    "Il controllo del computer e il browser di dani-dex non sono limitati; puoi disattivare il controllo del computer qui sotto.",
+    "Il controllo del computer e il browser di Dani Dex non sono limitati; puoi disattivare il controllo del computer qui sotto.",
   "agentSettings.computerUse.title": "Controllo del computer",
   "agentSettings.computerUse.description": "Permetti a questo agente di controllare le app su questo computer",
   "agentSettings.automation.title": "Script locali",
@@ -233,7 +229,7 @@ export const messages = {
     "L'agente può avviare una nuova chat quando la sua diventa lunga. Prima salva delle note.",
   "agentSettings.quickAcknowledgement.title": "Mostra il piano prima delle attività lunghe",
   "agentSettings.quickAcknowledgement.description": "Prima di un'attività lunga, l'agente mostra il suo piano.",
-  "agentSettings.builtinMemory.title": "Memoria di dani-dex",
+  "agentSettings.builtinMemory.title": "Memoria di Dani Dex",
   "agentSettings.builtinMemory.description":
     "L'agente salva e legge le proprie memorie. Disattiva per usare solo un'app di memoria, come Mem0. Le memorie salvate restano.",
   "agentSettings.browserProfile.label": "Profilo del browser",

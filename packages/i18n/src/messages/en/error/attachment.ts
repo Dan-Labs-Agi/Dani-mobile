@@ -12,14 +12,14 @@ export const messages = defineMessages("error.attachment", {
     "No app on this computer opened this file. Download it, then open it from your file manager.",
   "error.attachment.tooMany": "Choose at most {limit} files.",
   "error.attachment.mediaUnsupported":
-    "This server does not support MP3 or MOV attachments. Update dani-dex on the host and retry.",
+    "This server does not support MP3 or MOV attachments. Update Dani Dex on the host and retry.",
   "error.attachment.emlUnsupported":
-    "This server does not support EML attachments. Update dani-dex on the host and retry.",
+    "This server does not support EML attachments. Update Dani Dex on the host and retry.",
   "error.attachment.zipUnsupported":
-    "This server does not support ZIP attachments. Update dani-dex on the host and retry.",
+    "This server does not support ZIP attachments. Update Dani Dex on the host and retry.",
   "error.attachment.mp4Unsupported":
-    "This server does not support MP4 attachments. Update dani-dex on the host and retry.",
+    "This server does not support MP4 attachments. Update Dani Dex on the host and retry.",
   "error.attachment.svgUnsupported":
-    "This server does not support SVG attachments. Update dani-dex on the host and retry.",
+    "This server does not support SVG attachments. Update Dani Dex on the host and retry.",
   "error.attachment.previewTooLarge": "The file exceeds the 100 MB limit.",
 });
