@@ -46,7 +46,7 @@
     --openbot-bg-grouped: #f2f2f2;
     --openbot-text-grouped-secondary: #69696e;
     --openbot-border-grouped: #dddddf;
-    --openbot-radius-grouped: 20px;
+    --openbot-radius-grouped: 16px;
     --openbot-bg-chrome-glass: rgba(250, 250, 252, 0.94);
     --openbot-border-chrome-glass: rgba(20, 20, 20, 0.1);
     --openbot-file-blue: #1f6fd1;
@@ -72,13 +72,13 @@
   @variant dark {
     /* biome-ignore lint/suspicious/noDuplicateCustomProperties: Theme variants intentionally share semantic token names. */
     --openbot-bg-canvas: #1a1a1a;
-    --openbot-bg-native-canvas: #0b0b0d;
-    --openbot-bg-native-sidebar: #0b0b0d;
+    --openbot-bg-native-canvas: #141414;
+    --openbot-bg-native-sidebar: #141414;
     --openbot-bg-sidebar: #1a1a1a;
     --openbot-bg-surface: #212121;
-    --openbot-bg-surface-raised: #16161a;
-    --openbot-bg-control: #1b1b20;
-    --openbot-bg-control-active: #25252b;
+    --openbot-bg-surface-raised: #242424;
+    --openbot-bg-control: #212121;
+    --openbot-bg-control-active: #2a2a2a;
     --openbot-bg-overlay: rgba(26, 26, 26, 0.92);
     --openbot-border: rgba(255, 255, 255, 0.035);
     --openbot-border-strong: rgba(255, 255, 255, 0.045);
@@ -112,11 +112,11 @@
     --openbot-shadow-overlay: 0 12px 32px rgba(0, 0, 0, 0.48);
     --openbot-tracking-tight: -0.1px;
     --openbot-tracking-wide: 0.02em;
-    --openbot-bg-sheet: #0b0b0d;
-    --openbot-bg-grouped: #16161a;
+    --openbot-bg-sheet: #141414;
+    --openbot-bg-grouped: #212121;
     --openbot-text-grouped-secondary: #96969b;
-    --openbot-border-grouped: #232329;
-    --openbot-radius-grouped: 20px;
+    --openbot-border-grouped: #333335;
+    --openbot-radius-grouped: 16px;
     --openbot-bg-chrome-glass: rgba(38, 38, 40, 0.96);
     --openbot-border-chrome-glass: rgba(255, 255, 255, 0.08);
     --openbot-file-blue: #74b9ff;
