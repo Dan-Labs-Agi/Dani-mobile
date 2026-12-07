@@ -1,5 +1,5 @@
 import { Button, Typography } from "heroui-native";
-import { useRef, useState } from "react";
+import { type ComponentRef, useRef, useState } from "react";
 import { KeyboardAvoidingView, Platform, ScrollView, TextInput, View } from "react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 import { useMobileSession } from "@/features/auth/context/mobile-session-context";
@@ -16,7 +16,7 @@ export function FreeChatScreen() {
   const [draft, setDraft] = useState("");
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<string | null>(null);
-  const scroll = useRef<ScrollView>(null);
+  const scroll = useRef<ComponentRef<typeof ScrollView>>(null);
 
   async function send() {
     const content = draft.trim();
