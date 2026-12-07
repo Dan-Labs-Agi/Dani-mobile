@@ -86,6 +86,11 @@ export function SupportSettingsScreen() {
           </SettingsRow>
         </SettingsSection>
       ) : null}
+      <SettingsSection title="Free chat" footer="Works without your computer. Free models may use chats to improve themselves.">
+        <SettingsRow onPress={() => router.push("/free-chat")}>
+          <Typography.Paragraph>Chat without your computer</Typography.Paragraph>
+        </SettingsRow>
+      </SettingsSection>
       <SettingsSection title={t("mobile.settings.support.help")} footer={t("mobile.settings.support.helpFooter")}>
         <SettingsRow onPress={() => open(mobileBugReportFormUrl({}, phoneFeedback()))}>
           <Typography.Paragraph>{t("mobile.settings.support.issues")}</Typography.Paragraph>
