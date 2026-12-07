@@ -110,7 +110,12 @@ export function useGlasses(): GlassesController {
       await native.disconnect();
       return;
     }
-    if (await ensurePermissions()) await native.connect();
+    if (!(await ensurePermissions())) return;
+    try {
+      await native.connect();
+    } catch {
+      // The phone refused to start the link. The log section shows why; do not crash the screen.
+    }
   }, [ensurePermissions]);
 
   const save = useCallback(async (patch: Partial<GlassesSettingsInput>) => {
