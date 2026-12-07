@@ -5,6 +5,9 @@ import * as Sharing from "expo-sharing";
 import { Typography } from "heroui-native";
 import { useState, useSyncExternalStore } from "react";
 import { Alert, Linking } from "react-native";
+import { currentBuildLabel } from "@/features/app-update/components/direct-update-banner";
+import { checkDirectUpdate, useDirectUpdateState } from "@/features/app-update/model/direct-update";
+import { installDirectApk } from "@/features/app-update/model/install-apk";
 import {
   SettingsContent,
   SettingsNote,
@@ -13,6 +16,7 @@ import {
 } from "@/features/settings/components/settings-content";
 import { supportLog } from "@/features/support/model/support-log";
 import { clearSupportLog, phoneFeedback, supportLogFileText } from "@/features/support/model/support-log-capture";
+import { isAndroid } from "@/shared/lib/platform";
 import { useText } from "@/shared/lib/text";
 
 export function SupportSettingsScreen() {
@@ -21,6 +25,7 @@ export function SupportSettingsScreen() {
   const [linkError, setLinkError] = useState<string | null>(null);
   const [saveError, setSaveError] = useState<string | null>(null);
   const [saving, setSaving] = useState(false);
+  const update = useDirectUpdateState();
 
   function open(url: string) {
     setLinkError(null);
@@ -59,6 +64,28 @@ export function SupportSettingsScreen() {
 
   return (
     <SettingsContent>
+      {isAndroid ? (
+        <SettingsSection title="App updates">
+          <SettingsRow
+            onPress={() => void (update.latest ? installDirectApk() : checkDirectUpdate(true))}
+            disabled={update.checking || update.progress !== null}
+            disclosure={false}
+            supportingText={`Build ${currentBuildLabel()}`}
+          >
+            <Typography.Paragraph>
+              {update.progress !== null
+                ? `Downloading ${Math.round(update.progress * 100)}%`
+                : update.checking
+                  ? "Checking"
+                  : update.latest
+                    ? `Update now to ${update.latest}`
+                    : update.failed
+                      ? "Could not check. Tap to try again"
+                      : "Check for updates"}
+            </Typography.Paragraph>
+          </SettingsRow>
+        </SettingsSection>
+      ) : null}
       <SettingsSection title={t("mobile.settings.support.help")} footer={t("mobile.settings.support.helpFooter")}>
         <SettingsRow onPress={() => open(mobileBugReportFormUrl({}, phoneFeedback()))}>
           <Typography.Paragraph>{t("mobile.settings.support.issues")}</Typography.Paragraph>
