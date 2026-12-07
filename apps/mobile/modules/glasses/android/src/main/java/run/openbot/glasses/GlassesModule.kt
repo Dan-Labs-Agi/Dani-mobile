@@ -97,9 +97,15 @@ class GlassesModule : Module(), GlassesService.Ui {
     AsyncFunction("getLog") { service?.logText().orEmpty() }
 
     /** Starts the foreground service, which finds the glasses and keeps the link. */
-    AsyncFunction("connect") {
-      context.startForegroundService(Intent(context, GlassesService::class.java).setAction(GlassesService.ACTION_CONNECT))
-      Unit
+    AsyncFunction("connect") { promise: Promise ->
+      // Android refuses the service when a permission is missing or the app is not in view.
+      // Report that to the screen instead of letting it crash the app.
+      try {
+        context.startForegroundService(Intent(context, GlassesService::class.java).setAction(GlassesService.ACTION_CONNECT))
+        promise.resolve(null)
+      } catch (e: Exception) {
+        promise.reject("E_START", "Could not start the glasses link: " + e.javaClass.simpleName, e)
+      }
     }.runOnQueue(Queues.MAIN)
 
     AsyncFunction("disconnect") {

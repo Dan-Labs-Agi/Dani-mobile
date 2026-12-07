@@ -138,7 +138,10 @@ class GlassesService : Service(), GlassesLink.Listener, GeminiLive.Listener {
     override fun onStartCommand(intent: Intent?, flags: Int, startId: Int): Int {
         when (intent?.action) {
             ACTION_STOP -> { stopEverything(); return START_NOT_STICKY }
-            ACTION_CONNECT -> { goForeground(); connectGlasses() }
+            ACTION_CONNECT -> {
+                try { goForeground(); connectGlasses() }
+                catch (e: Exception) { log("Could not start the glasses link: " + e.javaClass.simpleName); stopSelf() }
+            }
         }
         return START_NOT_STICKY
     }
